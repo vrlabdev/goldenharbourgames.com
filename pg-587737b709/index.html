@@ -28,7 +28,8 @@ h1,h2,h3{font-family:Oswald,Arial,sans-serif;text-transform:uppercase;line-heigh
 #why .row{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
 .col,.askcol,.whys,.refs{display:flex;flex-direction:column;gap:20px}.refs{gap:10px}
 .ref{background:#22304F;padding:12px 16px}.rn{color:#E8B04A;font-size:21px;text-transform:none}.rd{font-size:18px}
-.ways,.two,.four{display:grid;gap:26px}
+.ways,.two,.four,.three{display:grid;gap:26px}
+.wide{width:100%;height:auto;aspect-ratio:16/9;background:#0B101C;border:3px solid #E8B04A}.three{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}.note{color:#B9C2D6;font-size:17px;margin-top:22px}
 .ways{grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.four{grid-template-columns:repeat(4,minmax(0,1fr))}
 .way,.ln{display:flex;flex-direction:column;gap:10px}.wh,.lh,.yh{font-size:clamp(23px,2.2vw,31px)}.pn{font-size:24px}
 .line{font-size:clamp(19px,2vw,26px);margin-top:28px}
@@ -44,7 +45,7 @@ h1,h2,h3{font-family:Oswald,Arial,sans-serif;text-transform:uppercase;line-heigh
 .ct{line-height:1.7}
 .lang{position:absolute;right:16px;top:14px;background:#141B2E;color:#EFE6D2;padding:6px 14px;text-decoration:none;font-size:17px}
 a:focus-visible,video:focus-visible{outline:3px solid #E8B04A;outline-offset:3px}
-@media(max-width:820px){.row,#ask .row,#about .row,#why .row,.ways,.two{grid-template-columns:minmax(0,1fr)}.four,.gms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.row,#ask .row,#about .row,#why .row,.ways,.two,.three{grid-template-columns:minmax(0,1fr)}.four,.gms{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head><body>
 <section id="cover" class="dark bleed">
 <img class="full" src="m/key.jpg" alt="Key art: a server rack glowing over a war-room map of the world">
@@ -157,7 +158,20 @@ a:focus-visible,video:focus-visible{outline:3px solid #E8B04A;outline-offset:3px
 </div>
 </div>
 </section>
-<section id="ask" class="light" data-n="nMZi5VAvxhJZ8Mu9" data-c="pjz6b_l6UXvQ93bal05j-jJvj3ClEe__3C-a9HaL59xJHhYeIDWmU5Jlo5TthCOkFopKZpUYSWddpEvMQtY1kHcoZqs6uV3ANFZJ-FZ8hYywdMjHA1ofUWsevLvfSzMXcHaC5IFS2kRDW-BKh2hh8rZqxyiAabnydwnvvNPPqWHbIIGWy4uNwiSGs49YSCsplYmHSAkA6ky9GiSqZiIyT1wLcGH7nU__iPd3jb6OFKgCWDDRISbaP_WUO1H29FNRQcuKKuxRZ8SygoggPoeVxQhAAZaS4wMOOva-dRrl_tSacq1yXsQoObOJmjz7jT_UP42idw1RLZ3kLDVs1XlPvz4pO4z9_iF1B0E1G_u2h8xrYhkVJJbf7eYsdW0KOOFp5neS7KX27Q1-zoP-YoSA83WY2MMvhl2oELO1M33BQ8gqKn9qRtyPPF2xJvmsq_QR-tx3-E2xlaeXIW47KBe620sL_XmXO5VyJpNXJBrGpMOJz6tgjhl5FpEz5qHQpbOstYRlNecgM5WOWyG8ntk_KEjjqIHhdbHIzeo3TGwQWGQNC_1hlzeHtzPiBU2nL9tMkl4t7lS-6qdQMcraSKsfpZE4sLaFzw1zBlyPr9xmlEqcz_T3pnQmZ8TESm9Gg6VI3Vkrfo5bPSpybcgHIYNEl5wC7OcBEmja6RUrvV_67O2s1fGHHkHznDc-M9edGqbbW_YHSx1dxd1QP1UnX6j0wIxOMIpXVKpxoAaIX5hUGDwoQUpE87nTptU8aHveeFDy7txmcoaiX7ViURV5F7Hfgy_5FiuWDweT-jF9GZnxlpYbQZD-CVI1bStrf3AUlScSCJ5l8fyZGTHm8dQZpjV9EePSb87yOuAIl1sujK7NzM44KFah4LXivztqIsq3866JiSaMDCKGgm7zNECDZQJtR6tvH43vI3IDGAwCxH1OTPgjI8c1hDEjYcHhdARsSUjI7cbkMXKVJInnqTdY_r-nvp0K5STF_TokWHfJy1HLF2jvgY3uur4Mk1j13wRBAxy3Cf0O0a5sru6P61m8fKQb9xeO3y58W585NdbqaHSVoqP6sW0yWHL8O0zANLd9B_WLGsz5xOqA5vjtmqw9ZOvA8hg7K6SkzslSme68YLM2xhlnNvR-cAxc9CJiXsi4cr8qLU8S4O7O_RFsljl3imhpBG5VMMoDu1EgkODDrSFWJKzdaEWH6U0KJQ8BDW-5drfxAo2tSc6811UUd9EkzUa_2RRCkgtndvi3uDjOPMv5rwHXajMFuN2RTqU2a9-GIODdpK3rzp_eSAks5obaELb33VKrgP1cwBTnkn0LTbkWmyspL2J7cHvuh319bogXeJYVXmad-NeoYV0rqhT389ie1K7_VhtloVGD83MSFw-xQrRh-pqeAVvKjZwhe000jNhzt_-5zJCOZwjI41uHiNO0Wx9tCe7K1_lMDSyaHk7PasZGp6gdN3dTp2fBfVJ8HES48Vis3SSQZeJ6ayh86CAgyr_6byGXwuY2Vbul2ipNi-libnr0P8mQuGBwlRbWczdmHprbHzboZrmZZkUy71romPMQ3QyuxdAvRkYnG2iK6njnEY-2PKRKEDCyB8bogM6AwJLfkphKuziDUfsQ_yBF_2_ANd8mmmeTy7k6rKv8EJvzhkuAXUWzioRZ269hgHdPSr-5K9DGaSeG"><h2 class="h">What we are asking for</h2><p class="t">The budget is in the link we send to publishers. Write to <a href="mailto:contact@goldenharbourgames.com">contact@goldenharbourgames.com</a></p></section>
+<section id="spinoff" class="dark">
+<h2 class="h">Spin-off: Hearts of Silicon</h2>
+<div class="two">
+<div class="way"><video class="wide loop" muted loop playsinline preload="none" poster="m/hos_boot.jpg" src="m/hos_boot.mp4" aria-label="Hearts of Silicon: the AI picks the directive that shaped it"></video></div>
+<div class="way"><video class="wide loop" muted loop playsinline preload="none" poster="m/hos_map.jpg" src="m/hos_map.mp4" aria-label="Hearts of Silicon: the 2030 map and its blocs"></video></div>
+</div>
+<div class="three">
+<p class="t">A free total conversion for <span style="color:#4FE3DC">Hearts of Iron IV</span> that grew out of this game.</p>
+<p class="t">2030, ten blocs. An AI takes one government from inside, then <span style="color:#F2907E">the world goes to war</span> with it.</p>
+<p class="t">In development for the <span style="color:#E8B04A">Steam Workshop</span>, where grand strategy players will meet the setting.</p>
+</div>
+<p class="note">Non-commercial mod. Hearts of Iron IV belongs to Paradox Interactive, which is not involved.</p>
+</section>
+<section id="ask" class="light" data-n="O7UjvOog_fbOPsoc" data-c="dP7wmFT0Pwiqjj_IFefhfZ8AYXtiM3RSAcGMMhqmBL4Uo6eZu71o_TXGi41t_JAWQj1QG2Fogr5JKOIKlXJb93ZAtnnUjKwgTvXn2Lt15z17ov5XJyMhH68lNkiWDOOAcN-bb-xLXnwOpqkLJv6z53u6uICCgledZ2Dm93Lv8oKMFIF5oCDiSL-uerB9c-Jfl_cXEpnlOUlTqdcgnfcRvZN-_rc953aOX3rbdkLN7wsmy5g9mKn1Cy6Tpav1zwHnZrNeTFHKhlvkGO-ZIe3a3Nm7eVG_8T-lhDexh63G0gvmfQonnjJ5C2jlG9ZXdQj3zQ2tmizQ2rIeFluosM5ofi_Ezqwy0RAuGqBNwvNm1zGbj3GeNrmWQUpqxTpJ2BlMPZhmQcf3J3tTNfS9pP-3ZUk3KZCCyT-zs7ddFQTmAnJlI6Z7WXCZXRniichB3IcAQqMFm5m6klgIdOZAuVVEc8Y0S-SU8wtPsA98DcVw27tFUrhAxCRDo3NJmWJtmeZTARJbnPNHUS_lnhxJrigN5CNgmVBjh1Ht2DQp8RnbfbZUN0Kb3MM3L6VbWiQqHt8PWjF5gtb4dBPgBKAfvrCEHjlXXaMhMjEM3akF-n8aH3uiwnWcEJ3cqe222V4CGprH57h3dFgtJFJeEonizrdCV-DJ8HXJZTNWvJIlt_2oMuBVe1rFDOIa3ao5w8fwUr9COD-15fTT6KVZD1MsPG9yb6xdsiZS387BIjdmGfBoOvZyJwiwZ02eiHw8SnA187F52LQwt3MV-velXoUVKxUNf_c9wSC9XIrz8lVH-O3GGTF0rosA-Cwkxex-A6pImsaqA3No8HTLb9aHtlvQLBNkpei9ZAtXtVeYJuUmGDQvJlcgQ0jxjVORm6cbyqMOe1B6XNd4ADPQ2ytZQewZVKEDldVUdH2i4i9ungqVOstYnKK5PGaA0Ta8FAIXHaTiQpP6SKCQLFj9zblhbRcwlUAF--rKx1x13KktLFH_mVIOF_tJbWI-pgQjXh6mqdn0_TBURWcGQbHpdzt1zeI4eKcC7Pn3_JQ2Re_ah_L1XEtJC6CbiUKBVvFVE7RyKC7J42cAPmlTker64nSd6GKjzEuJtcKow8_H_6i_GSelCH9itv7fqHsUAmGbZMvB6mFegPvVFozpZcp2UuDhpA_wm3ybQW75ztsFZBcHuR0a4lVdNLGcUyzIL5zjEBtVIdK6I9g1MxT8TjJxiwzXoM5W3y-sYaggLhJBLs1pNt7cvHvJkWGe8zZA-4VWYy00PCPwRfpNx8ZJcwFdINT0dxF3WNkCHWgLfH9KCGpkIdcyVBlF1iEV4eknV0TBeRi36VdLmsLGLvGSSYstegTOvTfsrRojpmLyRa6cdld7jvqeSvUtsHsHAg82qRwY4AdLOrZXJRSCsDMTyOAP4TcXkoH6e9TTPg-9nRseoRtObzumcNbL17T4ZMYfB0UIR7k0ZWs2rHjPOSm2Of-dZ_etpqNASxffZTnACwqBn5X0sJOItCa_gYvU4ovlgDO9LikVjZbO6enanhOulXm0sNzpb-_8MkNneTZFjg2YSJVsxsDPZ1_6z5NH8ag4kw1go_UlfI14sIh3TqlNpzI-XhCC5mEpaMSPwbZrLbA1J_ApuZNp5bilhDzy_tpQD-x4VGt6eu-KpAI8Lqsdh3q0WuCt"><h2 class="h">What we are asking for</h2><p class="t">The budget is in the link we send to publishers. Write to <a href="mailto:contact@goldenharbourgames.com">contact@goldenharbourgames.com</a></p></section>
 <section id="roadmap" class="dark">
 <h2 class="h">Roadmap</h2>
 <div class="rm">
