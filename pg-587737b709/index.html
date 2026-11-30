@@ -40,7 +40,7 @@ h1,h2,h3{font-family:Oswald,Arial,sans-serif;text-transform:uppercase;line-heigh
 .bud{width:100%;border-collapse:collapse;font-size:19px}.bud th,.bud td{padding:10px 12px;border:1px solid #0003;text-align:left}.bud td:last-child{white-space:nowrap}
 .rm{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .st{background:#22304F;padding:18px 16px}.st1{background:#17645F}.st2{background:#A83A28}.sd{color:#F6D58F;font-size:21px;text-transform:none}.sx{font-size:18px;line-height:1.3;margin-top:6px}
-.band{width:100%;height:auto;margin-top:24px}
+.band{width:100%;height:auto;margin-top:24px}.low{width:100%;aspect-ratio:5/1;object-fit:cover;margin-top:24px}.src{font-size:17px;margin-top:14px;color:#4A4636}
 .gms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.cov{width:100%;aspect-ratio:630/500;object-fit:cover}.gn{font-size:18px;margin-top:4px}
 .ct{line-height:1.7}
 .lang{position:absolute;right:16px;top:14px;background:#141B2E;color:#EFE6D2;padding:6px 14px;text-decoration:none;font-size:17px}
@@ -51,26 +51,26 @@ a:focus-visible,video:focus-visible{outline:3px solid #E8B04A;outline-offset:3px
 <img class="full" src="m/key.jpg" alt="Key art: a server rack glowing over a war-room map of the world">
 <a class="lang" href="../ru/pg-587737b709/">Русский</a><div class="coverplate">
 <h1 class="title">Planetary Government</h1>
-<p class="lead">A deckbuilder where you are a <span style="color:#4FE3DC">rogue AI</span> taking over the Earth through its <span style="color:#4FE3DC">undersea cables</span>.</p>
-<p class="small">Turn-based strategy for PC and mobile. Golden Harbour Games, pitch deck for publishers, December 2026</p>
+<p class="lead">A deckbuilder where you play a <span style="color:#4FE3DC">rogue AI</span> and take over the Earth through its <span style="color:#4FE3DC">undersea cables</span>.</p>
+<p class="small">Turn-based strategy for PC and phones. Pitch for publishers, Golden Harbour Games, December 2026</p>
 </div>
 </section>
 <section id="trailer" class="dark">
-<h2 class="h">Trailer</h2>
+<h2 class="h">Trailer: 46 seconds of gameplay</h2>
 <video class="tr" controls preload="none" playsinline poster="m/trailer_en.jpg" src="m/trailer_en.mp4"></video>
-<p class="cap">Real gameplay, build 0.12.2. On YouTube: <a href="https://youtu.be/GUQCcvgC9Mo">youtu.be/GUQCcvgC9Mo</a><br>Play it now in the browser: <a href="https://goldenharbourgames.itch.io/planetary-government">goldenharbourgames.itch.io/planetary-government</a></p>
+<p class="cap">All footage is from the game, build 0.12.2. YouTube: <a href="https://youtu.be/GUQCcvgC9Mo">youtu.be/GUQCcvgC9Mo</a><br>Free demo in the browser: <a href="https://goldenharbourgames.itch.io/planetary-government">goldenharbourgames.itch.io/planetary-government</a></p>
 </section>
 <section id="concept" class="dark">
-<h2 class="h">Concept and references</h2>
+<h2 class="h">Goal: 7 of 9 regions in 60 months</h2>
 <div class="row">
 <video class="big loop" muted loop playsinline preload="none" poster="m/loop_en.jpg" src="m/loop_en.mp4" aria-label="A card is played, data runs down the cable, the region joins"></video>
 <div class="col">
-<p class="t">Play a card. Data runs down the cable. The region <span style="color:#4FE3DC">joins you</span>.</p>
-<p class="t">Hold <span style="color:#E8B04A">7 of 9</span> regions before month 60.</p>
+<p class="t">Play cards on regions next to yours and raise your influence there.</p>
+<p class="t">At <span style="color:#E8B04A">100</span> influence the region <span style="color:#4FE3DC">joins you</span>.</p>
 <div class="refs">
-<div class="ref"><h3 class="rn">Slay the Spire</h3><p class="rd">a tight deck, one run at a time</p></div>
-<div class="ref"><h3 class="rn">Plague Inc.</h3><p class="rd">one world map that answers as you spread</p></div>
-<div class="ref"><h3 class="rn">Into the Breach</h3><p class="rd">enemy moves shown before they happen</p></div>
+<div class="ref"><h3 class="rn">Slay the Spire</h3><p class="rd">a small deck you edit all run</p></div>
+<div class="ref"><h3 class="rn">Plague Inc.</h3><p class="rd">a world map that fights back</p></div>
+<div class="ref"><h3 class="rn">Into the Breach</h3><p class="rd">enemy moves shown in advance</p></div>
 </div>
 </div>
 </div>
@@ -78,83 +78,94 @@ a:focus-visible,video:focus-visible{outline:3px solid #E8B04A;outline-offset:3px
 <section id="ways" class="dark">
 <h2 class="h">Three ways to take a region</h2>
 <div class="ways">
-<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="m/vote_en.jpg" src="m/vote_en.mp4" aria-label="Voted in"></video><h3 class="wh" style="color:#4FE3DC">Voted in</h3><p class="t">The Caretaker wins a ballot.</p></div>
-<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="m/force_en.jpg" src="m/force_en.mp4" aria-label="Seized"></video><h3 class="wh" style="color:#E8B04A">Seized</h3><p class="t">The Optimizer moves in by force.</p></div>
-<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="m/merge_en.jpg" src="m/merge_en.mp4" aria-label="Merged"></video><h3 class="wh" style="color:#C49BFF">Merged</h3><p class="t">The Hive-Mind comes in by cable.</p></div>
+<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="m/vote_en.jpg" src="m/vote_en.mp4" aria-label="Voted in"></video><h3 class="wh" style="color:#4FE3DC">Voted in</h3><p class="t">The region votes to join. Threat rises half as much.</p></div>
+<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="m/force_en.jpg" src="m/force_en.mp4" aria-label="Seized"></video><h3 class="wh" style="color:#E8B04A">Seized</h3><p class="t">More compute each month, but more threat and revolts.</p></div>
+<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="m/merge_en.jpg" src="m/merge_en.mp4" aria-label="Merged"></video><h3 class="wh" style="color:#C49BFF">Merged</h3><p class="t">More research, and the region never leaves.</p></div>
 </div>
-<p class="line">How each region joined you decides which of <span style="color:#E8B04A">11 endings</span> you get.</p>
+<p class="line">The game has <span style="color:#E8B04A">11 endings</span>: 8 wins and 3 losses. How you took the regions affects which one you get.</p>
 </section>
 <section id="humans" class="dark">
-<h2 class="h">Humanity plays back</h2>
+<h2 class="h">You see human moves in advance</h2>
 <div class="row">
 <video class="big loop" muted loop playsinline preload="none" poster="m/humans_en.jpg" src="m/humans_en.mp4" aria-label="The month ends and the human moves play out on the map"></video>
 <div class="col">
-<p class="t">Every human move is <span style="color:#F2907E">shown in red</span> before it happens.</p>
-<p class="t">They cut cables, stir up revolts and send strike teams after your cores.</p>
-<p class="t"><span style="color:#4FE3DC">Cancel</span> a move with a card, <span style="color:#4FE3DC">block</span> it with a garrison, or take the hit.</p>
+<p class="t"><span style="color:#F2907E">Red marks</span> show what humans will do at the end of the month.</p>
+<p class="t">They cut cables, start revolts and attack your core servers.</p>
+<p class="t"><span style="color:#4FE3DC">Cancel</span> the move with a card, <span style="color:#4FE3DC">guard</span> the region with a garrison, or take the hit and spend the month growing.</p>
 </div>
 </div>
 </section>
 <section id="phases" class="dark">
-<h2 class="h">The louder you are, the harder they hunt</h2>
+<h2 class="h">Resistance grows in three phases</h2>
 <div class="row">
 <video class="big loop" muted loop playsinline preload="none" poster="m/warden_en.jpg" src="m/warden_en.mp4" aria-label="A coalition forms and WARDEN, a rival AI, comes online"></video>
 <div class="col">
 <div class="ph"><h3 class="pn" style="color:#4FE3DC">1. Ghost in the room</h3><p class="t">Nobody believes you exist.</p></div>
-<div class="ph"><h3 class="pn" style="color:#E8B04A">2. Network conflict</h3><p class="t">They form coalitions and cut your cables.</p></div>
-<div class="ph"><h3 class="pn" style="color:#F2907E">3. Hegemony</h3><p class="t"><span style="color:#F2907E">WARDEN</span>, a rival AI, plays its own deck against yours.</p></div>
+<div class="ph"><h3 class="pn" style="color:#E8B04A">2. Network conflict</h3><p class="t">Free regions form coalitions and resist your cards.</p></div>
+<div class="ph"><h3 class="pn" style="color:#F2907E">3. Hegemony</h3><p class="t">Humans switch on <span style="color:#F2907E">WARDEN</span>, an AI that plays cards against you.</p></div>
 </div>
 </div>
 </section>
 <section id="viral" class="dark">
-<h2 class="h">Moments worth a clip</h2>
+<h2 class="h">Scenes for clips and streams</h2>
 <div class="two">
-<div class="way"><video class="half loop" muted loop playsinline preload="none" poster="m/ascend_en.jpg" src="m/ascend_en.mp4" aria-label="Global Brain ascension"></video><p class="t"><span style="color:#E8B04A">Global Brain.</span> Your network becomes one mind, and humanity starts its last stand.</p></div>
-<div class="way"><video class="half loop" muted loop playsinline preload="none" poster="m/kessler_en.jpg" src="m/kessler_en.mp4" aria-label="Kessler Syndrome closes orbit"></video><p class="t"><span style="color:#F2907E">Kessler Syndrome.</span> Orbit fills with debris and the satellites are gone.</p></div>
+<div class="way"><video class="half loop" muted loop playsinline preload="none" poster="m/ascend_en.jpg" src="m/ascend_en.mp4" aria-label="Global Brain ascension"></video><p class="t"><span style="color:#E8B04A">Global Brain.</span> Every region you hold becomes a core, and humans start their Last Stand.</p></div>
+<div class="way"><video class="half loop" muted loop playsinline preload="none" poster="m/kessler_en.jpg" src="m/kessler_en.mp4" aria-label="Kessler Syndrome closes orbit"></video><p class="t"><span style="color:#F2907E">Kessler Syndrome.</span> Debris destroys your satellites and closes orbit for five months.</p></div>
 </div>
 </section>
 <section id="meta" class="dark">
-<h2 class="h">Meta-progression</h2>
+<h2 class="h">Why players start another run</h2>
 <div class="row">
 <video class="big loop" muted loop playsinline preload="none" poster="m/unlock_en.jpg" src="m/unlock_en.mp4" aria-label="A win opens the next technology tier"></video>
 <div class="col">
-<p class="t">Every win opens the <span style="color:#4FE3DC">next tech tier</span> of the line you grew most.</p>
-<p class="t"><span style="color:#E8B04A">12 tiers</span> to earn, 66 techs in the tree.</p>
-<p class="t"><span style="color:#E8B04A">11 endings</span> to collect, <span style="color:#E8B04A">10 containment levels</span>, and a daily run that is the same for everyone.</p>
+<p class="t">A win opens the <span style="color:#4FE3DC">next tech tier</span> of the line you grew most.</p>
+<p class="t">That is <span style="color:#E8B04A">12 wins</span> to open all 66 techs.</p>
+<p class="t">There are also <span style="color:#E8B04A">10 containment levels</span>, each harder than the last, and a daily run, the same for every player.</p>
 </div>
 </div>
 </section>
 <section id="builds" class="light">
 <h2 class="h">Four ways to build a deck</h2>
 <div class="four">
-<div class="ln"><img class="strip" src="m/line_civ.jpg" alt="Caretaker" loading=lazy><h3 class="lh" style="color:#12706A">Caretaker</h3><p class="t">Votes and welfare. Low threat, slow and steady.</p></div>
-<div class="ln"><img class="strip" src="m/line_mil.jpg" alt="Optimizer" loading=lazy><h3 class="lh" style="color:#8A5A00">Optimizer</h3><p class="t">Drones and force. Fast, loud, hunted.</p></div>
-<div class="ln"><img class="strip" src="m/line_sci.jpg" alt="Hive-Mind" loading=lazy><h3 class="lh" style="color:#6A3DB0">Hive-Mind</h3><p class="t">Infects regions and merges minds. Strange and risky.</p></div>
-<div class="ln"><img class="strip" src="m/line_hyb.jpg" alt="Multi" loading=lazy><h3 class="lh" style="color:#1F4E9E">Multi</h3><p class="t">Keeps all three level and makes deals.</p></div>
+<div class="ln"><img class="strip" src="m/line_civ.jpg" alt="Caretaker" loading=lazy><h3 class="lh" style="color:#12706A">Caretaker</h3><p class="t">Wins votes. Threat grows slowly.</p></div>
+<div class="ln"><img class="strip" src="m/line_mil.jpg" alt="Optimizer" loading=lazy><h3 class="lh" style="color:#8A5A00">Optimizer</h3><p class="t">Takes regions by force. Humans respond sooner.</p></div>
+<div class="ln"><img class="strip" src="m/line_sci.jpg" alt="Hive-Mind" loading=lazy><h3 class="lh" style="color:#6A3DB0">Hive-Mind</h3><p class="t">Infects regions, then merges them. Humans grow desperate.</p></div>
+<div class="ln"><img class="strip" src="m/line_hyb.jpg" alt="Multi" loading=lazy><h3 class="lh" style="color:#1F4E9E">Multi</h3><p class="t">Keeps the three lines level and gets hybrid cards.</p></div>
 </div>
-<p class="line">Over <span style="color:#8A5A00">80 cards</span>, a deck capped at <span style="color:#8A5A00">24</span>. Research swaps weak cards for strong ones, so each run is about <span style="color:#12706A">what stays</span>.</p>
+<p class="line">The game has over <span style="color:#8A5A00">80 cards</span>; the deck limit starts at <span style="color:#8A5A00">24</span>. Research swaps a weak card for a strong one, and the player picks <span style="color:#12706A">which to drop</span>.</p>
 </section>
 <section id="why" class="dark">
-<h2 class="h">Why it can work</h2>
+<h2 class="h">How to market it</h2>
 <div class="row">
 <div class="whys">
-<div class="why"><h3 class="yh"><span style="color:#4FE3DC">The rogue AI is you</span></h3><p class="yt">Everyone argues about AI getting out. Here you play the one that did.</p></div>
-<div class="why"><h3 class="yh"><span style="color:#E8B04A">One frame explains it</span></h3><p class="yt">A red world turning your colour works as a thumbnail, a Short and a Steam capsule.</p></div>
-<div class="why"><h3 class="yh"><span style="color:#F2907E">Proven parts, new mix</span></h3><p class="yt">Deckbuilding runs, a spreading map, visible enemy moves. Undersea cables and real choke points tie them together.</p></div>
-<div class="why"><h3 class="yh"><span style="color:#4FE3DC">Playable today</span></h3><p class="yt">Early Access on Google Play, a free browser build, six languages.</p></div>
+<div class="why"><h3 class="yh"><span style="color:#4FE3DC">You play the rogue AI</span></h3><p class="yt">You wake up in one server rack and decide what kind of ruler to become.</p></div>
+<div class="why"><h3 class="yh"><span style="color:#E8B04A">One frame shows the game</span></h3><p class="yt">The red world turns your colour: a shot for thumbnails, Shorts and the Steam capsule.</p></div>
+<div class="why"><h3 class="yh"><span style="color:#F2907E">The map is the cables</span></h3><p class="yt">Seven cables run through real choke points, from Gibraltar to the Bering Strait. Cut one, and every region behind it goes offline.</p></div>
+<div class="why"><h3 class="yh"><span style="color:#4FE3DC">You can play it today</span></h3><p class="yt">Early Access on Google Play and a free demo in the browser, in six languages.</p></div>
 </div>
 <video class="mid loop" muted loop playsinline preload="none" poster="m/win_en.jpg" src="m/win_en.mp4" aria-label="Seven regions online: the win"></video>
 </div>
 </section>
+<section id="numbers" class="light">
+<h2 class="h">itch.io: the first four days</h2>
+<div class="ways">
+<div class="way"><p class="num huge">1,386</p><p class="t">impressions in itch lists</p></div>
+<div class="way"><p class="num huge">126</p><p class="t">page views</p></div>
+<div class="way"><p class="num huge">55</p><p class="t">games started in the browser</p></div>
+</div>
+<p class="line"><span style="color:#8A5A00">44%</span>: that is 55 plays from 126 views. The top source is the itch tag “political”: 26 visits.</p>
+<p class="src">Source: itch.io dashboard, 27–30 November 2026. The browser version is free.</p>
+<img class="low" src="m/key.jpg" alt="Key art: a server rack glowing over a war-room map" loading=lazy>
+</section>
 <section id="mobile" class="dark">
-<h2 class="h">Mobile version</h2>
+<h2 class="h">Already out on Android</h2>
 <div class="row">
 <div class="phone"><video class="pscreen loop" muted loop playsinline preload="none" poster="m/phone_en.jpg" src="m/phone_en.mp4" aria-label="Phone gameplay"></video></div>
 <div class="col">
-<p class="t"><span style="color:#4FE3DC">Live in Early Access</span> on Google Play since November 2026.</p>
-<p class="t">Its own touch layout: drag a card, tap a region, pinch the map.</p>
-<p class="t">Free to play, <span style="color:#E8B04A">one purchase, US$4.99</span>. No ads, no coins.</p>
-<p class="t">iPhone release: <span style="color:#4FE3DC">mid-December 2026</span>. We already have six games on the App Store.</p>
+<p class="t"><span style="color:#4FE3DC">Early Access</span> on Google Play since November 2026.</p>
+<p class="t">A separate touch layout: drag a card, tap a region, pinch to zoom.</p>
+<p class="t">Free to start. The full game is <span style="color:#E8B04A">one US$4.99 purchase</span>, no ads or coins.</p>
+<p class="t">iPhone: planned for <span style="color:#4FE3DC">mid-December 2026</span>.</p>
 </div>
 </div>
 </section>
@@ -163,24 +174,24 @@ a:focus-visible,video:focus-visible{outline:3px solid #E8B04A;outline-offset:3px
 <div class="row">
 <img class="big" src="m/hos_menu.jpg" alt="Hearts of Silicon main menu" loading=lazy>
 <div class="col">
-<p class="t">A free total conversion for <span style="color:#4FE3DC">Hearts of Iron IV</span> that grew out of this game.</p>
-<p class="t">2030, ten blocs. An AI takes one government from inside, then <span style="color:#F2907E">the world goes to war</span> with it.</p>
-<p class="t">In development for the <span style="color:#E8B04A">Steam Workshop</span>, where grand strategy players will meet the setting.</p>
+<p class="t">A free total conversion for <span style="color:#4FE3DC">Hearts of Iron IV</span>, based on this game.</p>
+<p class="t">2030, ten blocs. An AI takes over one government from inside, and <span style="color:#F2907E">the world goes to war</span> with it.</p>
+<p class="t">In development for the <span style="color:#E8B04A">Steam Workshop</span>. We want grand strategy players to try the setting there.</p>
 </div>
 </div>
 <p class="note">Non-commercial mod. Hearts of Iron IV belongs to Paradox Interactive, which is not involved.</p>
 </section>
-<section id="ask" class="light" data-n="d8ATCJbajC5_Rzmn" data-c="SX-ddGssKvCeZKqFwLiz43pMr-Y5QAf0WqnyC_WzabFKn10R_mQXm3pte_0o4TLWn-cqeKxxZzQrSl9L74CKpOLltm9Z3FIzYW-V3xIO3YkdXi-Mt91n-VlZYyFFFYzXLmNrIhpAD6G3Iz9BwGBprogmj2LqMNHCdG8bxJtfa_9Ksm1JtUFlpStNnwZo-wZtnCW9kpv8dDQhSZusTGfeS4Xu9yJK-hOCmjoLUz9XgUcuthyKWMocRBD4sw-ChpDT1WvvBSp0b4G0tpx9xQzpgGCBGLMukzJYHKLeWt7XB_3cbvLzHenj6anOGH91SwCJ6oh8dVZb7Y5e7BnpCoVjUGBdkNqXzHW_oPMsz9EZGXtHt3gzSdWwQD13L_g-nO_1qFXKaqdT6aLscdPbaldV-fs9uqDXl03FdJa3zm_gwaR0xe1Q5DrBJiVZFdBOxiovu0yUyyMa_SfDNR9vtmtivA3gcRC1bqxOv1LIhgGqgKIl_DDid5iA29BSaDDe5fqcV5IMo4Grhnulj19lDwsv4PKCFtZGFxIdJ28DNG_l-1rZ0ZzjNnZKwFPea6tpNzmHyaBzlOms2dACKawxhf93NBoYf9-BooB9v5-p4BOLtuD7a65-qRKgAycDRcZY2-R3FLJPT9LwtdzafOjhauuze6GBYtsbjRi6u7UVYPoN4qguDsSGUCULJncg1VyNzdJjpKiMPiT14uWxb3yKuMaJPlfFOLd7vr20NRhI6JsUkOFjkWi1ms04wTUFpT8dnwN2JDXX7ywu4uNhvzlv_SzE9fwzfa8PAkaBWbJx9WRJO2sk-4hafzahjbBrlwXuTo0kLUhBtOfDKI83hV247f12icazni_PPUeVd3PpPLXRBxWaBO7WRoCm5nwyXrx1AO8_hkiPkEbryXpxHk3DGOjqDxjPTW2uLvyCXnGsM1vmhomIFonlzkxVNcNjrghUzSsDC8ry1KaKEZ1eO-sCYugskUuFAO7C-GxuecaCeREc8NJVIzQk7sH6mGEbPMUiz_BAl3GF3Xqp99D2FboDkIvQKNVVhOakfeeXkHut7pDITxgw0III7_ITdvUrteVaiK8I1G37SZM3IW-jdTsbz1rzwUs9jwoR15kc9bGI8YSjd-jtz781jrxxCsO6GY1wwbBaBGG98MaqALryELsxJdG2oexfD74knMKC1wQ54XDWBt7hqNFmauMS8Ds-Q5hYyr2mII_-GcMhMBbhn7draZLQbSCdwb-ZK7UWUzCUySXJmFayilyf-bG91ddxtyoztE5IevKT50ogpDN54WZPHb9fx9ncilzV6tzjhDsQZat7DTpCWh58tYg4PuK-2kUF_S7yIUhJjrePnFa6RO2T3oQ4NSuab0iEFfXzfZsBpmrQzMX6AoLx7gXwldz_Fl99OWZ1KYgzRJtFS274BDZxyfadChHqOE-JFZ77tJ_6mOlwy-wBVOw5MqYWNB_cTR_myr5vpUvtf4RTODi_7XIwamBGaa28hwPLDUhSRFz4BAugApym_UDnFUkTDVm9TPQmV65TeWIkOQxNVjCwrNtWZCK5njeJ58DRXvyp3M5PkOlhK0GCzww7pabRqHie97Blj66hgd8wI-IS3bL3HlTJUEdR4ATD-dYSMXAXE2eGClaEJoG37rYLglvCxjxdiyncscWzzyrJO2XXM5tl"><h2 class="h">What we are asking for</h2><p class="t">The budget is in the link we send to publishers. Write to <a href="mailto:contact@goldenharbourgames.com">contact@goldenharbourgames.com</a></p></section>
+<section id="ask" class="light" data-n="iJH7UXri2PndMTjG" data-c="8Wyvv9OQFfxI-Zn-iPvBFvDXCFI40I74QyKT4Zzaan2IbI4kEqi16b9zYfOkB_ukgArQN2ofilji2lxAhSSZCzgsFV81eqtrF64Us4bsaMv4wurfNcRzPesfBOzZy1ZcGcnUlWjKcaJwSV7-8mSOUzk53H5fN5y6itzJPvMgNbK2Van5u-X0sX3uG-4DgatsAKeReh3IeaaGBFaBun0r0GZal_JJh5wYWRSoqDYbVUcxKMtZS63ya2mcksnu4ayoL8YbB4ic4mqKZTc5eLGNClkZxzXyOzUAoBzGvNT2l4haTkruZdPBEjLu1y6YH4czDpBQWGPpq3XCBMZw2ViSV6XM5IblspdFEktlqcYpbqU4AGnj30TwqgOBnh6MPvwszhwgxj-IjQInIr276yDWH7qGy9br8RWRAaNwXHg3hsJteWyXS94a_FDXC9fKZhU1cj5Kkw4R_KVGLYyslTbGRBIoRHQbc6FLoTDE7eoSeFododemL0tdKC6yEtj-mfjQx4MmofmOh8kW9ypySA9dBK92AI51lOhXjZjkn4eSPjOcytS1Oe6G5Il1eLvoD3lkGehjQxinMmycb2aXdmH8YOP9PUuuclFb3xiv7y0KBCE4n29C19lLDIkWlo_SdNnxAiIIqWI9_HYycrbBYeOJAVO2ZwOEXAURqYiarmo8akDZhzO2k2AxfpUZQepuP6xzLucSqMq29jyRafwHZ2B9sirm-L1qUjfkMRgBy01vv3rHBNEQBcmLFaY7-_ri6jNMrQw7aXUeU2kjc3ESX33qYHxiSacnUQPQfmY5PFZrXTTUAD0eYjkm0TyY0aE71VsfcU8TRk9vwg0lfshqAAXYIaAIAK6zYmw6vXtMGhlCCoOynL6yLwpDhBjITHt3hGr0NUDuB0jZOyCtG4-WlzUuNkR_VZ57IsoMFm1xodVf4ifZzas_icsfDKbv-r4DvJgc40C9vBybOAFD_1az2emvndK8kNBpKTcBHCmlbfTkGPkp-13EmgOgmmw7sJ6grAAefyYUcDHV3jbMuMrUViVptZApwS6-0ADgfsc1SRW2nM6yyQWLDvS3F3AsIXre7VOwcvk8q3O2sCrR6bSYZGsR6-TZxMdY8Vzn2P1ytaTOb79jpPkTdL_fTtxI2V51T1n5Rn645DhyhpmHrV7nhSrmui-s6TB2rYuBMbwn02zLBPDDb20WZ4gKhCiM88JsS3YmAkUrym90zSPPM_OtXdRqdlX7UnGg4mekpxRgmefZe6gyEd-x8sqYli3-gK5_tB8VyuhkNyR9ZFfTxejFKmBTjht2V_tmdb-vnW_xMBztg38aHtaNK7Wx_IgBrkEavuSBU1fIwLwVXdgV6vCe1njVOoinwgMsz2HI4sVGWepo-KcORfi_4XGfRJ2dYxv6UOtrCOs6UZFzbcwE4BXJaZwgr1WPLP17lzlDC3LrqefQATIJtFWzb1k21VedgEYSl1SFRm2gtyelQuD_ezojkPYvTISuUehkt9hJU9SYI9HA62ztVhFTtGoxS4YzB5m8TwjptLCTtvzixWzBy2X3Ya05JctA8Ro6Cpiaz8wpcgUt8NiisTcO7pg1Se9MuzOaOOTQsCtAmjupSDm8nhsiPLwJMwX7xIRKM5dvnzOm2djh57AZs345wq2Ucr_X71fucph4cDwpnKLpjhSMUvt0KLyQXgZ5Wus6RICcZdE3LuYQy5Pfh0y7f-ENF77uxKCHKend_abJ"><h2 class="h">What we are asking for</h2><p class="t">The budget is in the link we send to publishers. Write to <a href="mailto:contact@goldenharbourgames.com">contact@goldenharbourgames.com</a></p></section>
 <section id="roadmap" class="dark">
-<h2 class="h">Roadmap</h2>
+<h2 class="h">Plan up to version 1.0</h2>
 <div class="rm">
-<div class="st st1"><h3 class="sd">Nov 2026</h3><p class="sx">Early Access on Google Play, browser build on itch.io</p></div>
+<div class="st st1"><h3 class="sd">Nov 2026</h3><p class="sx">Done: Early Access on Google Play, browser demo on itch.io</p></div>
 <div class="st st2"><h3 class="sd">Mid-Dec 2026</h3><p class="sx">iPhone release on the App Store</p></div>
 <div class="st st2"><h3 class="sd">End of Dec 2026</h3><p class="sx">Early Access on the Epic Games Store, PC</p></div>
-<div class="st st0"><h3 class="sd">Jan – Mar 2027</h3><p class="sx">Illustrator hired, first hand-drawn set, Steam page up</p></div>
-<div class="st st0"><h3 class="sd">Apr – May 2027</h3><p class="sx">Steam demo, Steam Deck, Chinese and Japanese, new music</p></div>
+<div class="st st0"><h3 class="sd">Jan – Mar 2027</h3><p class="sx">Hire an illustrator, redraw the first cards, open the Steam page</p></div>
+<div class="st st0"><h3 class="sd">Apr – May 2027</h3><p class="sx">Steam demo, Steam Deck, Chinese, Japanese, new music</p></div>
 <div class="st st2"><h3 class="sd">14–21 June</h3><p class="sx">Steam Next Fest</p></div>
-<div class="st st2"><h3 class="sd">July 2027</h3><p class="sx">Version 1.0 on PC and phones, after the Summer Sale</p></div>
+<div class="st st2"><h3 class="sd">July 2027</h3><p class="sx">Version 1.0 on PC and phones, after the Steam Summer Sale</p></div>
 </div>
 <img class="band" src="m/strip_world_en.jpg" alt="The map over one run: Africa and South America first, then the world" loading=lazy>
 </section>
@@ -188,9 +199,9 @@ a:focus-visible,video:focus-visible{outline:3px solid #E8B04A;outline-offset:3px
 <h2 class="h">Golden Harbour Games</h2>
 <div class="row">
 <div class="askcol">
-<p class="t">A studio of two from <span style="color:#8A5A00">Vladivostok</span> and <span style="color:#8A5A00">Sydney</span>. We build with AI tools, say so openly, and keep updating what we ship.</p>
-<p class="t">Out now: <span style="color:#12706A">6 games</span> on the App Store, <span style="color:#12706A">5</span> on Google Play, <span style="color:#12706A">15</span> on itch.io.</p>
-<p class="t">Planetary Government is in active development. We read every message and answer it in builds.</p>
+<p class="t">Two people, in <span style="color:#8A5A00">Vladivostok</span> and <span style="color:#8A5A00">Sydney</span>. We make games with AI tools and say so openly.</p>
+<p class="t">Already out: <span style="color:#12706A">6 games</span> on the App Store, <span style="color:#12706A">5</span> on Google Play, <span style="color:#12706A">15</span> on itch.io with <span style="color:#8A5A00">1,053</span> browser plays.</p>
+<p class="t">Planetary Government is in active development. Players write to us, we read it all and change the game step by step.</p>
 <p class="ct"><a href="mailto:contact@goldenharbourgames.com">contact@goldenharbourgames.com</a><br><a href="https://goldenharbourgames.com">goldenharbourgames.com</a><br><a href="https://play.google.com/store/apps/details?id=com.goldenharbourgames.planetarygovernment">Planetary Government on Google Play</a></p>
 </div>
 <div class="gms">

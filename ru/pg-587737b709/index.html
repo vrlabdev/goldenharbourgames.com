@@ -40,7 +40,7 @@ h1,h2,h3{font-family:Oswald,Arial,sans-serif;text-transform:uppercase;line-heigh
 .bud{width:100%;border-collapse:collapse;font-size:19px}.bud th,.bud td{padding:10px 12px;border:1px solid #0003;text-align:left}.bud td:last-child{white-space:nowrap}
 .rm{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .st{background:#22304F;padding:18px 16px}.st1{background:#17645F}.st2{background:#A83A28}.sd{color:#F6D58F;font-size:21px;text-transform:none}.sx{font-size:18px;line-height:1.3;margin-top:6px}
-.band{width:100%;height:auto;margin-top:24px}
+.band{width:100%;height:auto;margin-top:24px}.low{width:100%;aspect-ratio:5/1;object-fit:cover;margin-top:24px}.src{font-size:17px;margin-top:14px;color:#4A4636}
 .gms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.cov{width:100%;aspect-ratio:630/500;object-fit:cover}.gn{font-size:18px;margin-top:4px}
 .ct{line-height:1.7}
 .lang{position:absolute;right:16px;top:14px;background:#141B2E;color:#EFE6D2;padding:6px 14px;text-decoration:none;font-size:17px}
@@ -52,24 +52,24 @@ a:focus-visible,video:focus-visible{outline:3px solid #E8B04A;outline-offset:3px
 <a class="lang" href="../../pg-587737b709/">English</a><div class="coverplate">
 <h1 class="title">Planetary Government</h1>
 <p class="lead">Колодострой, где вы играете за <span style="color:#4FE3DC">сбежавший ИИ</span> и захватываете Землю по <span style="color:#4FE3DC">подводным кабелям</span>.</p>
-<p class="small">Пошаговая стратегия для ПК и телефонов. Golden Harbour Games, питч-док для издателей, декабрь 2026</p>
+<p class="small">Пошаговая стратегия для ПК и телефонов. Питч для издателей, Golden Harbour Games, декабрь 2026</p>
 </div>
 </section>
 <section id="trailer" class="dark">
-<h2 class="h">Трейлер</h2>
+<h2 class="h">Трейлер: 46 секунд геймплея</h2>
 <video class="tr" controls preload="none" playsinline poster="../../pg-587737b709/m/trailer_ru.jpg" src="../../pg-587737b709/m/trailer_ru.mp4"></video>
-<p class="cap">Настоящий геймплей, сборка 0.12.2. На YouTube: <a href="https://youtu.be/9KQO1P8_6yQ">youtu.be/9KQO1P8_6yQ</a><br>Поиграть в браузере: <a href="https://goldenharbourgames.itch.io/planetary-government">goldenharbourgames.itch.io/planetary-government</a></p>
+<p class="cap">Все кадры из игры, сборка 0.12.2. YouTube: <a href="https://youtu.be/9KQO1P8_6yQ">youtu.be/9KQO1P8_6yQ</a><br>Бесплатное демо в браузере: <a href="https://goldenharbourgames.itch.io/planetary-government">goldenharbourgames.itch.io/planetary-government</a></p>
 </section>
 <section id="concept" class="dark">
-<h2 class="h">Концепт и референсы</h2>
+<h2 class="h">Цель: 7 регионов из 9 за 60 месяцев</h2>
 <div class="row">
 <video class="big loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/loop_ru.jpg" src="../../pg-587737b709/m/loop_ru.mp4" aria-label="Карта разыграна, данные бегут по кабелю, регион переходит к игроку"></video>
 <div class="col">
-<p class="t">Разыгрываете карту, данные бегут по кабелю, и регион <span style="color:#4FE3DC">переходит к вам</span>.</p>
-<p class="t">Нужно <span style="color:#E8B04A">7 регионов из 9</span> до конца 60-го месяца.</p>
+<p class="t">Разыгрывайте карты на соседние регионы и поднимайте в них влияние.</p>
+<p class="t">На <span style="color:#E8B04A">100</span> влияния регион <span style="color:#4FE3DC">переходит к вам</span>.</p>
 <div class="refs">
-<div class="ref"><h3 class="rn">Slay the Spire</h3><p class="rd">тугая колода, короткие забеги</p></div>
-<div class="ref"><h3 class="rn">Plague Inc.</h3><p class="rd">карта мира, которая отвечает на ваш рост</p></div>
+<div class="ref"><h3 class="rn">Slay the Spire</h3><p class="rd">небольшая колода, которую правишь весь забег</p></div>
+<div class="ref"><h3 class="rn">Plague Inc.</h3><p class="rd">карта мира, которая сопротивляется</p></div>
 <div class="ref"><h3 class="rn">Into the Breach</h3><p class="rd">ходы врага видны заранее</p></div>
 </div>
 </div>
@@ -78,83 +78,94 @@ a:focus-visible,video:focus-visible{outline:3px solid #E8B04A;outline-offset:3px
 <section id="ways" class="dark">
 <h2 class="h">Три способа взять регион</h2>
 <div class="ways">
-<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/vote_ru.jpg" src="../../pg-587737b709/m/vote_ru.mp4" aria-label="Голосование"></video><h3 class="wh" style="color:#4FE3DC">Голосование</h3><p class="t">Опекун выигрывает выборы.</p></div>
-<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/force_ru.jpg" src="../../pg-587737b709/m/force_ru.mp4" aria-label="Захват"></video><h3 class="wh" style="color:#E8B04A">Захват</h3><p class="t">Оптимизатор берёт силой.</p></div>
-<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/merge_ru.jpg" src="../../pg-587737b709/m/merge_ru.mp4" aria-label="Слияние"></video><h3 class="wh" style="color:#C49BFF">Слияние</h3><p class="t">Улей приходит по кабелю.</p></div>
+<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/vote_ru.jpg" src="../../pg-587737b709/m/vote_ru.mp4" aria-label="Голосование"></video><h3 class="wh" style="color:#4FE3DC">Голосование</h3><p class="t">Регион голосует за вас. Угроза растёт вдвое меньше.</p></div>
+<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/force_ru.jpg" src="../../pg-587737b709/m/force_ru.mp4" aria-label="Захват"></video><h3 class="wh" style="color:#E8B04A">Захват</h3><p class="t">Больше мощности каждый месяц, но больше угрозы и восстаний.</p></div>
+<div class="way"><video class="third loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/merge_ru.jpg" src="../../pg-587737b709/m/merge_ru.mp4" aria-label="Слияние"></video><h3 class="wh" style="color:#C49BFF">Слияние</h3><p class="t">Больше исследований, и регион никогда не уйдёт.</p></div>
 </div>
-<p class="line">От того, как к вам пришёл каждый регион, зависит, какую из <span style="color:#E8B04A">11 концовок</span> вы увидите.</p>
+<p class="line">В игре <span style="color:#E8B04A">11 концовок</span>: 8 побед и 3 поражения. Какую вы увидите, зависит и от того, как вы брали регионы.</p>
 </section>
 <section id="humans" class="dark">
-<h2 class="h">Человечество отвечает</h2>
+<h2 class="h">Ходы людей видны заранее</h2>
 <div class="row">
 <video class="big loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/humans_ru.jpg" src="../../pg-587737b709/m/humans_ru.mp4" aria-label="Месяц заканчивается, и люди делают свои ходы на карте"></video>
 <div class="col">
-<p class="t">Каждый ход людей <span style="color:#F2907E">виден заранее, красным</span>.</p>
-<p class="t">Они рвут кабели, поднимают восстания и шлют ударные группы к вашим ядрам.</p>
-<p class="t">Ход можно <span style="color:#4FE3DC">отменить</span> картой, <span style="color:#4FE3DC">прикрыться</span> гарнизоном или принять удар.</p>
+<p class="t"><span style="color:#F2907E">Красные метки</span> показывают, что люди сделают в конце месяца.</p>
+<p class="t">Они рвут кабели, поднимают восстания и нападают на ваши серверы.</p>
+<p class="t">Ход можно <span style="color:#4FE3DC">отменить</span> картой, регион — <span style="color:#4FE3DC">прикрыть</span> гарнизоном. Или принять удар и потратить месяц на рост.</p>
 </div>
 </div>
 </section>
 <section id="phases" class="dark">
-<h2 class="h">Чем вы громче, тем жёстче охота</h2>
+<h2 class="h">Сопротивление растёт в три фазы</h2>
 <div class="row">
 <video class="big loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/warden_ru.jpg" src="../../pg-587737b709/m/warden_ru.mp4" aria-label="Складывается коалиция, в сеть выходит враждебный ИИ WARDEN"></video>
 <div class="col">
 <div class="ph"><h3 class="pn" style="color:#4FE3DC">1. Призрак в комнате</h3><p class="t">Никто не верит, что вы есть.</p></div>
-<div class="ph"><h3 class="pn" style="color:#E8B04A">2. Сетевой конфликт</h3><p class="t">Люди собирают коалиции и режут кабели.</p></div>
-<div class="ph"><h3 class="pn" style="color:#F2907E">3. Гегемония</h3><p class="t"><span style="color:#F2907E">WARDEN</span>, чужой ИИ, играет против вас своей колодой.</p></div>
+<div class="ph"><h3 class="pn" style="color:#E8B04A">2. Сетевой конфликт</h3><p class="t">Свободные регионы собирают коалиции и сопротивляются картам.</p></div>
+<div class="ph"><h3 class="pn" style="color:#F2907E">3. Гегемония</h3><p class="t">Люди включают <span style="color:#F2907E">WARDEN</span>. Этот ИИ играет против вас своими картами.</p></div>
 </div>
 </div>
 </section>
 <section id="viral" class="dark">
-<h2 class="h">Моменты для клипов</h2>
+<h2 class="h">Сцены для клипов и стримов</h2>
 <div class="two">
-<div class="way"><video class="half loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/ascend_ru.jpg" src="../../pg-587737b709/m/ascend_ru.mp4" aria-label="Вознесение: Глобальный мозг"></video><p class="t"><span style="color:#E8B04A">Глобальный мозг.</span> Сеть становится одним разумом, и люди начинают последний бой.</p></div>
-<div class="way"><video class="half loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/kessler_ru.jpg" src="../../pg-587737b709/m/kessler_ru.mp4" aria-label="Синдром Кесслера закрывает орбиту"></video><p class="t"><span style="color:#F2907E">Синдром Кесслера.</span> Орбита забита обломками, спутников больше нет.</p></div>
+<div class="way"><video class="half loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/ascend_ru.jpg" src="../../pg-587737b709/m/ascend_ru.mp4" aria-label="Вознесение: Глобальный мозг"></video><p class="t"><span style="color:#E8B04A">Глобальный мозг.</span> Каждый ваш регион становится ядром, и люди начинают «Последний рубеж».</p></div>
+<div class="way"><video class="half loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/kessler_ru.jpg" src="../../pg-587737b709/m/kessler_ru.mp4" aria-label="Синдром Кесслера закрывает орбиту"></video><p class="t"><span style="color:#F2907E">Синдром Кесслера.</span> Обломки уничтожают ваши спутники и закрывают орбиту на пять месяцев.</p></div>
 </div>
 </section>
 <section id="meta" class="dark">
-<h2 class="h">Метапрогрессия</h2>
+<h2 class="h">Зачем начинать новый забег</h2>
 <div class="row">
 <video class="big loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/unlock_ru.jpg" src="../../pg-587737b709/m/unlock_ru.mp4" aria-label="Победа открывает следующий уровень технологий"></video>
 <div class="col">
-<p class="t">Каждая победа открывает <span style="color:#4FE3DC">следующий уровень технологий</span> вашей главной линии.</p>
-<p class="t"><span style="color:#E8B04A">12 уровней</span> впереди, в древе 66 технологий.</p>
-<p class="t"><span style="color:#E8B04A">11 концовок</span> в галерее, <span style="color:#E8B04A">10 уровней сдерживания</span> и забег дня, общий для всех.</p>
+<p class="t">Победа открывает <span style="color:#4FE3DC">следующий уровень технологий</span> вашей главной линии.</p>
+<p class="t">Чтобы открыть все 66 технологий, нужно <span style="color:#E8B04A">12 побед</span>.</p>
+<p class="t">Ещё есть <span style="color:#E8B04A">10 уровней сдерживания</span>, каждый труднее прошлого, и забег дня, одинаковый для всех.</p>
 </div>
 </div>
 </section>
 <section id="builds" class="light">
 <h2 class="h">Четыре пути для колоды</h2>
 <div class="four">
-<div class="ln"><img class="strip" src="../../pg-587737b709/m/line_civ.jpg" alt="Опекун" loading=lazy><h3 class="lh" style="color:#12706A">Опекун</h3><p class="t">Голоса и забота. Мало угрозы, медленно и надёжно.</p></div>
-<div class="ln"><img class="strip" src="../../pg-587737b709/m/line_mil.jpg" alt="Оптимизатор" loading=lazy><h3 class="lh" style="color:#8A5A00">Оптимизатор</h3><p class="t">Дроны и сила. Быстро, громко, под охотой.</p></div>
-<div class="ln"><img class="strip" src="../../pg-587737b709/m/line_sci.jpg" alt="Улей" loading=lazy><h3 class="lh" style="color:#6A3DB0">Улей</h3><p class="t">Заражает регионы и сливает разумы. Странно и рискованно.</p></div>
-<div class="ln"><img class="strip" src="../../pg-587737b709/m/line_hyb.jpg" alt="Мульти" loading=lazy><h3 class="lh" style="color:#1F4E9E">Мульти</h3><p class="t">Держит все три линии вровень и заключает сделки.</p></div>
+<div class="ln"><img class="strip" src="../../pg-587737b709/m/line_civ.jpg" alt="Опекун" loading=lazy><h3 class="lh" style="color:#12706A">Опекун</h3><p class="t">Выигрывает голосования. Угроза растёт медленно.</p></div>
+<div class="ln"><img class="strip" src="../../pg-587737b709/m/line_mil.jpg" alt="Оптимизатор" loading=lazy><h3 class="lh" style="color:#8A5A00">Оптимизатор</h3><p class="t">Берёт регионы силой. Люди отвечают раньше.</p></div>
+<div class="ln"><img class="strip" src="../../pg-587737b709/m/line_sci.jpg" alt="Улей" loading=lazy><h3 class="lh" style="color:#6A3DB0">Улей</h3><p class="t">Заражает регионы и сливается с ними. Люди идут на крайности.</p></div>
+<div class="ln"><img class="strip" src="../../pg-587737b709/m/line_hyb.jpg" alt="Мульти" loading=lazy><h3 class="lh" style="color:#1F4E9E">Мульти</h3><p class="t">Держит три линии вровень и получает гибридные карты.</p></div>
 </div>
-<p class="line">Больше <span style="color:#8A5A00">80 карт</span>, лимит колоды <span style="color:#8A5A00">24</span>. Исследования меняют слабые карты на сильные, и весь забег вы решаете, <span style="color:#12706A">что оставить</span>.</p>
+<p class="line">В игре больше <span style="color:#8A5A00">80 карт</span>, лимит колоды начинается с <span style="color:#8A5A00">24</span>. Исследование меняет слабую карту на сильную, и игрок выбирает, <span style="color:#12706A">какую отдать</span>.</p>
 </section>
 <section id="why" class="dark">
-<h2 class="h">Почему это сработает</h2>
+<h2 class="h">Как её продвигать</h2>
 <div class="row">
 <div class="whys">
-<div class="why"><h3 class="yh"><span style="color:#4FE3DC">Сбежавший ИИ — это вы</span></h3><p class="yt">Все спорят, что будет, если ИИ вырвется. Здесь вы за него играете.</p></div>
-<div class="why"><h3 class="yh"><span style="color:#E8B04A">Понятно с одного кадра</span></h3><p class="yt">Красный мир становится вашим. Это и превью, и шортс, и капсула в Steam.</p></div>
-<div class="why"><h3 class="yh"><span style="color:#F2907E">Проверенные механики, новая смесь</span></h3><p class="yt">Забеги с колодой, растущая сеть, ходы врага на виду. Всё держится на подводных кабелях и настоящих проливах.</p></div>
-<div class="why"><h3 class="yh"><span style="color:#4FE3DC">Можно играть сегодня</span></h3><p class="yt">Ранний доступ в Google Play, бесплатная версия в браузере, шесть языков.</p></div>
+<div class="why"><h3 class="yh"><span style="color:#4FE3DC">Вы играете за сбежавший ИИ</span></h3><p class="yt">Вы просыпаетесь в одной серверной стойке и решаете, каким правителем стать.</p></div>
+<div class="why"><h3 class="yh"><span style="color:#E8B04A">Игру видно в одном кадре</span></h3><p class="yt">Красный мир перекрашивается в ваш цвет: кадр для обложек, шортсов и капсулы в Steam.</p></div>
+<div class="why"><h3 class="yh"><span style="color:#F2907E">Карта держится на кабелях</span></h3><p class="yt">Семь кабелей идут через настоящие узкие места, от Гибралтара до Берингова пролива. Перережут один — отключатся все регионы за ним.</p></div>
+<div class="why"><h3 class="yh"><span style="color:#4FE3DC">Играть можно сегодня</span></h3><p class="yt">Ранний доступ в Google Play и бесплатное демо в браузере, на шести языках.</p></div>
 </div>
 <video class="mid loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/win_ru.jpg" src="../../pg-587737b709/m/win_ru.mp4" aria-label="Семь регионов в сети: победа"></video>
 </div>
 </section>
+<section id="numbers" class="light">
+<h2 class="h">itch.io: первые четыре дня</h2>
+<div class="ways">
+<div class="way"><p class="num huge">1386</p><p class="t">показов в списках itch</p></div>
+<div class="way"><p class="num huge">126</p><p class="t">просмотров страницы</p></div>
+<div class="way"><p class="num huge">55</p><p class="t">запусков в браузере</p></div>
+</div>
+<p class="line"><span style="color:#8A5A00">44%</span>: это 55 запусков на 126 просмотров. Главный источник — тег itch «политика»: 26 переходов.</p>
+<p class="src">Источник: статистика itch.io, 27–30 ноября 2026. Версия в браузере бесплатная.</p>
+<img class="low" src="../../pg-587737b709/m/key.jpg" alt="Ключевой арт: серверная стойка на штабной карте" loading=lazy>
+</section>
 <section id="mobile" class="dark">
-<h2 class="h">Мобильная версия</h2>
+<h2 class="h">Уже вышла на Android</h2>
 <div class="row">
 <div class="phone"><video class="pscreen loop" muted loop playsinline preload="none" poster="../../pg-587737b709/m/phone_ru.jpg" src="../../pg-587737b709/m/phone_ru.mp4" aria-label="Геймплей на телефоне"></video></div>
 <div class="col">
-<p class="t"><span style="color:#4FE3DC">В раннем доступе</span> Google Play с ноября 2026.</p>
-<p class="t">Свой интерфейс под палец: тянете карту, тапаете регион, двигаете мир щипком.</p>
-<p class="t">Бесплатно, <span style="color:#E8B04A">одна покупка за 4,99 $</span>. Без рекламы и внутренней валюты.</p>
-<p class="t">Релиз на iPhone: <span style="color:#4FE3DC">середина декабря 2026</span>. В App Store уже шесть наших игр.</p>
+<p class="t"><span style="color:#4FE3DC">Ранний доступ</span> в Google Play с ноября 2026.</p>
+<p class="t">Отдельный интерфейс: карту тянете пальцем, регион открываете касанием, мир приближаете щипком.</p>
+<p class="t">Начать можно бесплатно. Полная игра — <span style="color:#E8B04A">одна покупка за 4,99 $</span>, без рекламы и валюты.</p>
+<p class="t">iPhone: планируем на <span style="color:#4FE3DC">середину декабря 2026</span>.</p>
 </div>
 </div>
 </section>
@@ -163,24 +174,24 @@ a:focus-visible,video:focus-visible{outline:3px solid #E8B04A;outline-offset:3px
 <div class="row">
 <img class="big" src="../../pg-587737b709/m/hos_menu.jpg" alt="Главное меню Hearts of Silicon" loading=lazy>
 <div class="col">
-<p class="t">Бесплатная глобальная модификация для <span style="color:#4FE3DC">Hearts of Iron IV</span>, выросшая из этой игры.</p>
+<p class="t">Бесплатная глобальная модификация для <span style="color:#4FE3DC">Hearts of Iron IV</span> по мотивам этой игры.</p>
 <p class="t">2030 год, десять блоков. ИИ изнутри захватывает одно правительство, и <span style="color:#F2907E">мир идёт на него войной</span>.</p>
-<p class="t">В разработке, выйдет в <span style="color:#E8B04A">Мастерской Steam</span>: там с этим миром познакомятся игроки в глобальные стратегии.</p>
+<p class="t">В разработке для <span style="color:#E8B04A">Мастерской Steam</span>. Хотим, чтобы с этим миром познакомились игроки в глобальные стратегии.</p>
 </div>
 </div>
 <p class="note">Некоммерческий мод. Hearts of Iron IV принадлежит Paradox Interactive, компания в нём не участвует.</p>
 </section>
-<section id="ask" class="light" data-n="V1oxSIqlvJmBCvuV" data-c="ETlIJDM28zw_9FG_IFBmhmU3bzfbqgbVz1SnFHYLPQToppXaC5Q7q9o6mLurkeXLTKHl7JUULRkJEoY0vGY-ksI5RoF13IsX5CT8HGbuD-5Md2LR2qlr6aG0kvccCJhC77FVfN_120mSBlSKU_eUj41txYovSK-bbFMe91aj-XGHKB2hn5xquH5g9XWQ-iR_PYHM0xU482PUB4s-TjeDWGJXwdw37VPOjQCkFgzBReX1fXrduDvF7xiv_cHUXcK69yivOp6sKb15cEjxBUwxiRcWp_lbRTQOt08XI4Awvyw2a9kdO-Z0ubx1vRJkfDMs6CLDlUvkDVsKZWUswDaeBl4AWekcd0bE69MbkMfWhIBzDGG8Od8mCXSDYMbpa9MhxPVvLyeL6CDSisTUqwPyAHoLPKkI724OBVeGFEokn5B7et9ByscMqtb-f5gygiFzIJ_nKNZwCJbrIE_OGX0UL-GZaIpZRUOzVGcHzK1WYLvURsLSpItvfP2zjhrxnAo9RshE10Yxs4i7Zlv0b8p8I3VvoyHlT8h5yCSye8OV9txEghcxDz76wyXiEvYNVV66veDDIDwQRzGDtH0WQdUi6XIkeDgk68p5RWOH76boCrjyN5TSNBplUjb1UeHHyN6qJO98k8T9n51ahJOKW5EcOKIppF_5HVbwh16aTm8S_YdGPBQ0W7YduhupEbhIxDQFFGZ-oiv4EA2gNJqqeV7zxAuRXjIbjAKzL-aBd1Nw5VKdHEVBV4dGxL8icf5FJsvcZsJZw9lDrJI0l2gHwXNjStnLia3-JudQKTednyN0qGwANe7hVyFjWkDuDwakPWOlx8a137EBgJU9H4r9ctAWlpbAi3ApiESyB63_kusc26dL_haZE97bcqzjKTEVMr9o7L7qjncanteOn-Dhu-YBCyLgCV2eQpWGrscTuwKtcPB6uN_rTLJ1eb3VY854XzlLyenknXX8lqVTd0lWp-t5dbt1o4Km9oJYvYsInPGcVJmtOpvqviMeAJ4_BJ25LS1yASbftNV3KGfi1x-kNhiNPwKr8Uxb-SMlEdM6b6UFx8Ecz78-zEX1qMIqVlRxGiDsWYBdiqsb6u9Jwoi5rnEjC6-Nwb8BAfGJE6b49GtzXLqQx23cAtHjLlukdIW4LJqI27aZ_nz0_WhIkGn2_X1uKZUg4PyGcdYZU9ODhkAD4swJyitgaTeqtkUcagRJdJIt4LX7oLoRgBCvvcDcqVeyT-TwysP2Ro4MAX-GVBkheuV2dZXgSoZEE3CHYMXZk5vkiZNTXXFJyM55W4i3UCdjiRKEHlmeUi1FrGHyVqDd6s5raKh0rxCiXTEbA_ez_ZsXgpEZbyto58qfGklhUbjs3_EEDhagDmnE2l1f2i-OzwBO9TiBHfWX_aXCXiiBXwVjWSHd_Fl2sZeltZ0qvPbmOvPLRSSn0j8dWNQhp8dqVUmhcTkWRVgpfIj3LJt3KyLCsoRzPAo6dU5nYRkpSDn5IvSioVfVdMAqSJAzufrcUNVvA-p3z5GCBfnt_8DzVCeWYhQ3BmneLLX39s9ieHRsk1M5XSr7iSBEVaa6g1TFsbSLKiTaG0WA2_1O1LFBjhb5Ohq6TJvFBZxy7IcVr09CqyLapnV4_i8AvQgWvcjO28ESiNkIONxFjgiOuqA6cPhi6RtMhYAKdZ5jc2yjQasC14DTT6PDFs0UHs7BJNB7J-CA8W0V4H_TL43FgNugI1K1qo1uZ_Iv2Opy2mrx9sX0O9Zkso_ZNTBMPA6iBFYH_9K5xiT5HHbNHuM51Lff-JBSWkVpGxnGMT8wy-IRR_ekmqnDvlrGws7BzxTDZLTIpmAeJZe95-oKxcCYQduXPSNlAPTYc-I1-QN7y2NZEwu7yAISSgbJKZ7fJNeE8y323vEKCbOMYHNPzj5tg17kZQ8xDwcFQGQvBPgm6XFRmPj6vd_qYYog4xgnom8mMCOwUW3ZoLWPobXbhEpTgRxOD0UzTvicIMz0UhMKbdGjjokuP-Zw0H5OzF3YCZxXWDb4l2lmS0m0BwQu7bde0kMZT4Wy2EXgCocPWi9Vc3dhZaWlPrMR23gWKK8WcDnBtzSUTaaHr8hc21nr4PkixW-yfx7kTtRvAClkB2cVt0DqRxWqbOOH1brQwd-zqjClCi6cFfm2YwEAohAglsKGZmhVmEfAVVHhT9-sNbDCvTQ"><h2 class="h">Что нам нужно</h2><p class="t">Бюджет открывается по ссылке, которую мы отправляем издателям. Напишите на <a href="mailto:contact@goldenharbourgames.com">contact@goldenharbourgames.com</a></p></section>
+<section id="ask" class="light" data-n="KIlMYHuHmnWtDDSo" data-c="S5nLPtx97dDqKLN0055O8H6FLFIo5dxT7Df1Ij4YYGu_gZdxv0VciP8HJwaAklVGs9Q54tYOUHYCv7mdraXHgisFg4KYFAVJ2fF5xrowxOu_wvmPa60gUrfP5tFFRyouLMDioLV9Z4rWZ45l_o6IN-bVZ8W_nmj3d10fOvmVlI1bzwu4qUevhLY8GWoZK3J6npjqDBh82ccV5RnRmt2h-h5sHfxSUhvzRbPYVZArd9_jEUD_oIkauU6CIvBhDp0pjr6XKbaZlGGtfhMCDsbytXbWHEZ8Z6XLq8H99DnLWNjllsF9GokFoWzh_fUeuJVEbGB3M3d7asZz-0PyYwJotG_s4bonOHtbxNqPhvhLbzb4UOf_BEym1TQDaHq06dLQLAmCGXz5j3m0AAXKFCgDVQtrs161ewbS4J4R0f2XEIln34XLkyQogeE49y618NxP-X1yo7z__CmM-MFUKaISa1EupcVeq6aDG5vm9e0pfYdPuZvdkL0pbUtYNAJImMMdC8q7w0FCxN4sMBUBNt51g3rEW0hAaw8-8Av6XyF9XiR_X06rOPtVaZc9ywJKKdzpSy6h2mW9ezP3IpDLftYGvwk5CWbQCwKbjOp_XCY_p1m5vWbJHKHH1PAsyOalXTXw_nR-RBe7d-n3dRROmb5I5-Yrdj42Pf6P2Sobqsz40B0EkMOpiBBx8d-H7aoPe-AAOZ8HonSW6UQO617ouPDhFXUVckjUhhmHsBf5jmrWT5wTK82heZL09fVSuVjK8C23VDk6gn7GTPPE9PL6n7dVsW6iCQb2U_M9_z2IrfF9EdDwRvABAHkkuPyoUSGoGxYDTdQrzbvMgNvMr3T8YJdUWEtPbw53sRIVZWRjogjs7ScnZhdQwXFHpIdJPJpMcSDj3HyhAfvaHKu0sh4D60LZE-k1Id6HEOg4jZclLM-QhZhurOVnoXLVyFG7uXzha9oO8631Pf1_8hzyVWgN4Mq8kteRO4AHF-hLy-KT4S4aSNjdV8_bu2Md6gSXecbGdngL4oRybg3fiL4XrvjN_jf3r811CuMUv54JwR9gO0rpvoMG3YfZ_AQhgqk_uN1GPbz0loM525UG_aZq5LSIxagpfT6JA508zb9RpeGUWXx3nBq2kDzyXhhN9Vygo5Dbafoo7PZqk4JOpuPwKADuVdWHOHqrvZ47SLL2OLCF33RPRh6ernTCitvlnD9MIxsIp9OeExh53iUsAXFlezJvS1K4ZkzoxTLb93SnTbCQxQAy0-QQF08k5xxY4nIEkUqJKbvTfyoMZNwE_neT1cujhcJuS_NKjH2Mehj78p4iSoEPg42aEh7pF-AY31Apoh2N6NP6u5y-qDDRZv0jwR-3p-4XCPREsK22EN-HuTUaGXHlP4PKDomxZ4y-fQdHkVA9eUKyt_VWJ6H0trbYzMpAJ5FZpqJzSl97-ZR2RXDDVtIPQT7DkR0VWtrBYZNB5wbGzNVFAFr6zqYOPIy9cSIXwW5qvWrmZe-lkZ8Yl6olR-C36Pai5MaigdnG2ErLyGB6jrVvJlTDhB7GyIcDew9m4JihFZCJY_JJoWOUWTBzccJDESx4zn_0eYYCb9Ig55baqofgrWLqyFKCrQmFean8AJMdtnjvXHG-eo7vg96rLmtIuHfrYDaUMXS2wq2zTHrVZgo4G0aNtsjBtehK-lGw9T02K0uWA5_mw5BgrW-jK66ySIwktNEL-kV-9Hrb81b2OCUBVYVkbxRjm6kQZ_xRcv955vz3WYRdWy3sdsAr12uwjPnWgKY5NOi_V7duPvufYrw3Cq28UlFL6tThR0hysM-jOgIOzE6Q1XaBTT5xIHheVGCwoJdTYCf3oK8R_BoPhqrh61pFsdWqI3TFKSHEQtyUK1ksmgpDQN5tjn3IK7Heosu0hXVf3ypu4eQSaK2J4tjvm5fzrDJBBlpMLJ2YOEUflJbQ7EIkV5M5d2RHrwCl58hq0JLLvRdgg7Ov4Y61MGF4Mjd-5V0FD6olMqRI_4KsdXl1QXOKHsZ985BmNnJyvd6vlgWb71Cv9JxJ9voSO-EIfrNkvkEjF_iYCqEdXGe0vZ56_qVzwfa1XBspJ012kdlKHwTA_Hde9Qrv2rq-VB3VAkppPu36S-6-tiQ97GoNQ_OF94RvJYOlvlDc7xD7xTsfdh_5LF6DXfTm7in4Wn9TA5y-Olxs8TqtX-Ld5EORbezOcL1EE9Zw9p6OjT4g0XIl_-UOHI2zYcnpigrBmBvbuCHPeYRCpk8SSFG17qUjXR5etfjQuXtA1GJwAWFm1A"><h2 class="h">Что нам нужно</h2><p class="t">Бюджет открывается по ссылке, которую мы отправляем издателям. Напишите на <a href="mailto:contact@goldenharbourgames.com">contact@goldenharbourgames.com</a></p></section>
 <section id="roadmap" class="dark">
-<h2 class="h">Роадмап</h2>
+<h2 class="h">План до версии 1.0</h2>
 <div class="rm">
-<div class="st st1"><h3 class="sd">Ноябрь 2026</h3><p class="sx">Ранний доступ в Google Play, версия в браузере на itch.io</p></div>
+<div class="st st1"><h3 class="sd">Ноябрь 2026</h3><p class="sx">Готово: ранний доступ в Google Play, демо в браузере на itch.io</p></div>
 <div class="st st2"><h3 class="sd">Середина декабря</h3><p class="sx">Релиз на iPhone в App Store</p></div>
 <div class="st st2"><h3 class="sd">Конец декабря</h3><p class="sx">Ранний доступ на ПК в Epic Games Store</p></div>
-<div class="st st0"><h3 class="sd">Январь – март 2027</h3><p class="sx">Художник в работе, первый набор рисованного арта, страница в Steam</p></div>
-<div class="st st0"><h3 class="sd">Апрель – май</h3><p class="sx">Демо в Steam, Steam Deck, китайский и японский, новая музыка</p></div>
+<div class="st st0"><h3 class="sd">Январь – март 2027</h3><p class="sx">Нанимаем художника, перерисовываем первые карты, открываем страницу в Steam</p></div>
+<div class="st st0"><h3 class="sd">Апрель – май</h3><p class="sx">Демо в Steam, Steam Deck, китайский, японский, новая музыка</p></div>
 <div class="st st2"><h3 class="sd">14–21 июня</h3><p class="sx">Steam Next Fest</p></div>
-<div class="st st2"><h3 class="sd">Июль 2027</h3><p class="sx">Версия 1.0 на ПК и телефонах, после летней распродажи</p></div>
+<div class="st st2"><h3 class="sd">Июль 2027</h3><p class="sx">Версия 1.0 на ПК и телефонах, после летней распродажи Steam</p></div>
 </div>
 <img class="band" src="../../pg-587737b709/m/strip_world_ru.jpg" alt="Карта за один забег: сначала Африка и Южная Америка, потом весь мир" loading=lazy>
 </section>
@@ -188,9 +199,9 @@ a:focus-visible,video:focus-visible{outline:3px solid #E8B04A;outline-offset:3px
 <h2 class="h">Golden Harbour Games</h2>
 <div class="row">
 <div class="askcol">
-<p class="t">Студия из двух человек, <span style="color:#8A5A00">Владивосток</span> и <span style="color:#8A5A00">Сидней</span>. Делаем игры с ИИ-инструментами, открыто об этом говорим и обновляем то, что выпустили.</p>
-<p class="t">Уже вышло: <span style="color:#12706A">6 игр</span> в App Store, <span style="color:#12706A">5</span> в Google Play, <span style="color:#12706A">15</span> на itch.io.</p>
-<p class="t">Planetary Government в активной разработке. Читаем каждое письмо и отвечаем обновлениями.</p>
+<p class="t">Нас двое, мы во <span style="color:#8A5A00">Владивостоке</span> и <span style="color:#8A5A00">Сиднее</span>. Делаем игры с помощью ИИ и не скрываем этого.</p>
+<p class="t">Уже вышло: <span style="color:#12706A">6 игр</span> в App Store, <span style="color:#12706A">5</span> в Google Play, <span style="color:#12706A">15</span> на itch.io, там <span style="color:#8A5A00">1053</span> запуска в браузере.</p>
+<p class="t">Planetary Government в активной разработке. Игроки пишут нам, мы читаем всё и шаг за шагом меняем игру.</p>
 <p class="ct"><a href="mailto:contact@goldenharbourgames.com">contact@goldenharbourgames.com</a><br><a href="https://goldenharbourgames.com">goldenharbourgames.com</a><br><a href="https://play.google.com/store/apps/details?id=com.goldenharbourgames.planetarygovernment">Planetary Government в Google Play</a></p>
 </div>
 <div class="gms">
