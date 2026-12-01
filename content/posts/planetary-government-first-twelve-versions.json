@@ -12,31 +12,28 @@
     "description": "How a card game about a rogue AI went from a first prototype to a phone build: a look that had to go, a side panel that had to go, bots that showed the deck didn't matter, and a tech tree you now open by winning.",
     "body": [
       {
-        "p": "Planetary Government is a deckbuilder where you are a rogue AI taking over the world through its undersea cables. Nine regions, seven cables, and you win when seven regions are online. The first prototype, 0.1, was built on 27 November. Version 0.12 came out the evening after. This is what changed between them and why, told through the numbers that pushed each change."
-      },
-      {
-        "p": "You can play it free in the browser on [itch.io](https://goldenharbourgames.itch.io/planetary-government) or on [Google Play](https://play.google.com/store/apps/details?id=com.goldenharbourgames.planetarygovernment)."
+        "p": "Planetary Government is a deckbuilder where you are a rogue AI taking over the world through its undersea cables. Nine regions, seven cables, and you win when seven regions are online. The first prototype, 0.1, was built on 27 November, and 0.12 came out the evening after. This is what changed between them and why. You can play it free in the browser on [itch.io](https://goldenharbourgames.itch.io/planetary-government) or on [Google Play](https://play.google.com/store/apps/details?id=com.goldenharbourgames.planetarygovernment)."
       },
       {
         "h": "Bots play first"
       },
       {
-        "p": "From the first version, the game has had bots that play it headless: a greedy player for each of the four lines (Caretaker, Optimizer, Hive-Mind, and Balanced, which keeps all three level). Every rule change gets a table of 45 to 90 runs per line, with win rate and the month the bot won in."
+        "p": "From the first version, bots have played the game: a greedy player for each of the four lines (Caretaker, Optimizer, Hive-Mind, and Balanced, which keeps all three level). Every rule change gets a table of win rates per line."
       },
       {
-        "p": "In 0.1 the bots won in 30 to 39 turns on average. The first human playtest said the same thing more plainly: he liked the cards and the small deck, he won, and it took too long. So the beta got a target, runs that end around turn 18 to 25, and the tables have been checked against it since."
+        "p": "In 0.1 the bots won in 30 to 39 turns on average. The first human playtest said the same thing more plainly: he liked the cards and the small deck, he won, and it took too long. So runs got a target of about 18 to 25 turns, and the tables have been checked against it since."
       },
       {
-        "p": "The tables also catch merges that look fine on their own. Version 0.3 added research, buildings and a stronger human side, each built separately. Together, the bots won 80 to 100% of runs. Buildings and research fed each other until compute reached 25 to 35 a turn, so every card was always affordable and the surplus bought more buildings. Version 0.4 made compute scarce again, so the cards you choose each month decide the run."
+        "p": "The tables also catch parts that look fine on their own. Research, buildings and a stronger human side were each built separately. Together, the bots won 80 to 100% of runs: buildings and research fed each other until every card was always affordable. The next version made compute scarce again, so the cards you choose each month decide the run."
       },
       {
         "h": "The bot that never drafted"
       },
       {
-        "p": "The most useful bots are the ones that play badly on purpose. One never takes a new card. Another never researches. In version 0.8 the bot that never researched still won 95 to 100% of runs, and the one that never drafted won as often as the full bot. The deck was too small for its growth to matter: a ten-card starter deck saw its cancel card, its cable trick and its satellite every second month."
+        "p": "The most useful bots are the ones that play badly on purpose. One never takes a new card. Another never researches. For a while the bot that never researched still won nearly every run, and the one that never drafted won as often as the full bot. The deck was too small for its growth to matter: a ten-card starter deck saw its cancel card, its cable trick and its satellite every second month."
       },
       {
-        "p": "The fix in 0.9 was a rule called Exhaust. Every card that cancels a human move, garrisons a region or gives cover sits out after you play it and comes back on a refit month, every third month. One defence card now works once per three months, and the only way to defend more often is to hold more defence cards. After that change, the bot that never drafts wins 23 to 38% of runs, and the one that never researches wins 13 to 41%."
+        "p": "The fix was a rule called Exhaust. Every card that cancels a human move, garrisons a region or gives cover sits out after you play it and comes back on a refit month, every third month. After that change, the bot that never drafts wins well under half of its runs."
       },
       {
         "h": "Pixels out, posters in"
@@ -45,10 +42,10 @@
         "p": "The first beta had a pixel world map, a CRT filter and a pixel font. The verdict on it was that the loop was good and the rest was not. The text was too small in a window, and the layout broke when the window was maximised or full screen."
       },
       {
-        "p": "So 0.4 threw the pixels out. The new look is a human war room printed on paper, with the AI as a cyan grid spreading over it: real coastlines as flat vector shapes, poster cards in cream, red, teal and navy, condensed fonts, nothing below 18 px at 1080p. It is all vector art and shaders, so it stays sharp from a 1280x720 window up to 4K."
+        "p": "So the pixels went. The new look is a human war room printed on paper, with the AI as a cyan grid spreading over it, flat vector coastlines, poster cards and no tiny text. It stays sharp from a small window up to 4K."
       },
       {
-        "p": "That version still kept the rules in a panel down the right side, and it lost the next playtest. In full screen the bottom of the screen sat empty while the panel needed a scroll bar, and the largest text size overflowed. Version 0.5 set new rules: no side panel and no scrolling anywhere, and every concept is something you can see before it is something you read. Threat became a dial with a red wedge for its floor. Compute became power cells beside the hand. The humans' moves became small red cards along the top of the map, each with a dotted line to its target. A test walks every screen and fails if it finds a scroll container or clipped text."
+        "p": "That version still kept the rules in a panel down the right side, and it lost the next playtest. In full screen the bottom of the screen sat empty while the panel needed a scroll bar. The new rule: no side panel and no scrolling anywhere, and every concept is something you can see before it is something you read. Threat became a dial with a red wedge for its floor. Compute became power cells beside the hand. The humans' moves became small red cards along the top of the map, each with a dotted line to its target."
       },
       {
         "img": "img/log/planetary-government-first-twelve-versions/1_side_panel.jpg",
@@ -59,16 +56,13 @@
         "alt": "The play screen now: the whole screen is the map, with threat as a dial at the top, the incoming human moves in the corner and compute as a number beside the hand"
       },
       {
-        "p": "Because of those rules, the phone layout in 0.11 came out as its own set of compact widgets rather than a squeezed desktop. It is landscape only, every target is at least 48 dp and text is at least 14 dp."
-      },
-      {
         "h": "A tree you open by winning"
       },
       {
         "p": "Until 0.12 every tier of the tech tree was open from the first run, gated only by how far you had grown each line inside the run. Now the tree carries over between runs. Tier 1 of every line is open, plus a Core row of survival techs that every line needs. Win a run and the next tier of your biggest line opens for good."
       },
       {
-        "p": "That meant a first run had to be winnable with tier 1 alone, so the bots got a second table. With the old tree capped at tier 1, the Optimizer won 7% of runs, because its strength lived in tier 3. Each line's tier 1 was rebuilt as a starter kit that does that line's thing, and the Optimizer got a new tier-1 card, Drone Strike. Now a Normal bot with tier 1 and the Core row wins 62% of runs on average and the Optimizer about 42%, against 79% with the full tree. The test suite fails if any line drops under 15% on tier 1."
+        "p": "That meant a first run had to be winnable with tier 1 alone, so the bots got a second table. With the old tree cut to tier 1, the Optimizer won 7% of runs, because its strength lived in tier 3. Each line's tier 1 was rebuilt as a starter kit that does that line's thing. Now a bot with tier 1 and the Core row wins 62% of runs on average, against 79% with the full tree, and no line is left far behind."
       },
       {
         "img": "img/log/planetary-government-first-twelve-versions/3_tree_open.jpg",
@@ -91,31 +85,28 @@
     "description": "Как карточная игра о сбежавшем ИИ дошла от первого прототипа до версии для телефона: стиль, от которого пришлось отказаться, боковая панель, которую пришлось убрать, боты, показавшие, что колода ничего не решает, и дерево технологий, которое теперь открывается победами.",
     "body": [
       {
-        "p": "Planetary Government: колодостроительная игра, в которой вы сбежавший ИИ и захватываете мир через подводные кабели. Девять регионов, семь кабелей, победа, когда на связи семь регионов. Первый прототип, 0.1, собрали 27 ноября. Версия 0.12 вышла на следующий вечер. Здесь о том, что поменялось между ними и почему, с цифрами, из-за которых меняли."
-      },
-      {
-        "p": "Поиграть можно бесплатно в браузере на [itch.io](https://goldenharbourgames.itch.io/planetary-government) или в [Google Play](https://play.google.com/store/apps/details?id=com.goldenharbourgames.planetarygovernment)."
+        "p": "Planetary Government: колодостроительная игра, в которой вы сбежавший ИИ и захватываете мир через подводные кабели. Девять регионов, семь кабелей, победа, когда на связи семь регионов. Первый прототип, 0.1, собрали 27 ноября, а 0.12 вышла на следующий вечер. Здесь о том, что поменялось между ними и почему. Поиграть можно бесплатно в браузере на [itch.io](https://goldenharbourgames.itch.io/planetary-government) или в [Google Play](https://play.google.com/store/apps/details?id=com.goldenharbourgames.planetarygovernment)."
       },
       {
         "h": "Сначала играют боты"
       },
       {
-        "p": "С первой версии в игре есть боты, которые играют без экрана: жадный игрок за каждую из четырёх линий (Опекун, Оптимизатор, Улей и Баланс, который держит все три линии ровно). После каждого изменения правил получается таблица из 45-90 партий на линию: процент побед и месяц, когда бот выиграл."
+        "p": "С первой версии в игру играют боты: жадный игрок за каждую из четырёх линий (Опекун, Оптимизатор, Улей и Баланс, который держит все три линии ровно). После каждого изменения правил получается таблица побед по каждой линии."
       },
       {
-        "p": "В 0.1 боты в среднем побеждали за 30-39 ходов. Первый живой тест сказал то же самое проще: карты и маленькая колода понравились, победа была, но заняла слишком долго. Тогда у беты появилась цель, партии около 18-25 ходов, и с тех пор таблицы сверяют с ней."
+        "p": "В 0.1 боты в среднем побеждали за 30-39 ходов. Первый живой тест сказал то же самое проще: карты и маленькая колода понравились, победа была, но заняла слишком долго. Тогда у партии появилась цель, около 18-25 ходов, и с тех пор таблицы сверяют с ней."
       },
       {
-        "p": "Таблицы ловят и слияния, которые по отдельности выглядят нормально. В 0.3 добавили исследования, здания и сильную сторону людей, каждое собирали отдельно. Вместе боты выигрывали 80-100% партий. Здания и исследования разгоняли друг друга, мощность доходила до 25-35 за ход, любая карта всегда была по карману, а излишек уходил на новые здания. В 0.4 мощность снова стала дефицитом, и партию решают карты, которые вы выбираете каждый месяц."
+        "p": "Таблицы ловят и части, которые по отдельности выглядят нормально. Исследования, здания и сильную сторону людей собирали отдельно. Вместе боты выигрывали 80-100% партий: здания и исследования разгоняли друг друга, пока любая карта не стала по карману. В следующей версии мощность снова стала дефицитом, и партию решают карты, которые вы выбираете каждый месяц."
       },
       {
         "h": "Бот, который не брал карт"
       },
       {
-        "p": "Полезнее всего боты, которые играют плохо нарочно. Один никогда не берёт новых карт. Другой никогда не исследует. В версии 0.8 бот без исследований всё равно выигрывал 95-100% партий, а бот без отбора карт побеждал так же часто, как полный. Колода была слишком маленькой, чтобы её рост что-то менял: из десяти стартовых карт отмена, трюк с кабелем и спутник приходили в руку через месяц."
+        "p": "Полезнее всего боты, которые играют плохо нарочно. Один никогда не берёт новых карт. Другой никогда не исследует. Какое-то время бот без исследований всё равно выигрывал почти всегда, а бот без отбора карт побеждал так же часто, как полный. Колода была слишком маленькой, чтобы её рост что-то менял: из десяти стартовых карт отмена, трюк с кабелем и спутник приходили в руку через месяц."
       },
       {
-        "p": "В 0.9 появилось правило «Истощение». Каждая карта, которая отменяет ход людей, ставит гарнизон или даёт прикрытие, после розыгрыша откладывается и возвращается в месяц переоснащения, раз в три месяца. Одна карта защиты теперь работает раз в три месяца, и защищаться чаще можно, только если таких карт больше. После этого бот без отбора выигрывает 23-38% партий, а бот без исследований 13-41%."
+        "p": "Тогда появилось правило «Истощение». Каждая карта, которая отменяет ход людей, ставит гарнизон или даёт прикрытие, после розыгрыша откладывается и возвращается в месяц переоснащения, раз в три месяца. После этого бот без отбора выигрывает заметно меньше половины партий."
       },
       {
         "h": "Пиксели ушли, пришли плакаты"
@@ -124,10 +115,10 @@
         "p": "В первой бете были пиксельная карта мира, фильтр под старый монитор и пиксельный шрифт. Вердикт: сам цикл хороший, остальное нет. Текст в окне слишком мелкий, а вёрстка разваливалась, если развернуть окно или включить полный экран."
       },
       {
-        "p": "В 0.4 от пикселей отказались. Новый стиль: штаб людей, напечатанный на бумаге, по которому расползается голубая сетка ИИ: настоящие береговые линии плоскими векторными фигурами, карты-плакаты в кремовом, красном, бирюзовом и тёмно-синем, узкие шрифты, ничего мельче 18 пикселей при 1080p. Всё рисуется векторами и шейдерами, поэтому остаётся чётким и в окне 1280x720, и в 4K."
+        "p": "От пикселей отказались. Новый стиль: штаб людей, напечатанный на бумаге, по которому расползается голубая сетка ИИ, плоские векторные берега, карты-плакаты и никакого мелкого текста. Картинка остаётся чёткой и в маленьком окне, и в 4K."
       },
       {
-        "p": "Правила в той версии всё ещё жили в панели справа, и следующий тест она не прошла. В полноэкранном режиме низ экрана пустовал, а панели нужна была прокрутка, и самый крупный размер текста вылезал за края. В 0.5 появились новые правила: никакой боковой панели и никакой прокрутки, каждое понятие сначала видно, а уже потом читается. Угроза стала циферблатом с красным сектором порога. Мощность стала батареями рядом с рукой. Ходы людей стали маленькими красными картами вдоль верха карты, от каждой пунктир к цели. Тест обходит все экраны и падает, если находит прокрутку или обрезанный текст."
+        "p": "Правила в той версии всё ещё жили в панели справа, и следующий тест она не прошла. В полноэкранном режиме низ экрана пустовал, а панели нужна была прокрутка. Новое правило: никакой боковой панели и никакой прокрутки, каждое понятие сначала видно, а уже потом читается. Угроза стала циферблатом с красным сектором порога. Мощность стала батареями рядом с рукой. Ходы людей стали маленькими красными картами вдоль верха карты, от каждой пунктир к цели."
       },
       {
         "img": "img/log/planetary-government-first-twelve-versions/1_side_panel.jpg",
@@ -138,16 +129,13 @@
         "alt": "Экран партии сейчас: весь экран занимает карта, угроза циферблатом наверху, ходы людей в углу, мощность числом рядом с рукой"
       },
       {
-        "p": "Из-за этих правил версия для телефона в 0.11 получилась отдельным набором компактных элементов, а не сжатым компьютерным экраном. Только горизонтально, любая кнопка не меньше 48 dp, текст не меньше 14 dp."
-      },
-      {
         "h": "Дерево, которое открывают победы"
       },
       {
         "p": "До 0.12 все уровни дерева технологий были открыты с первой партии, ограничивало их только то, насколько вы развили линию внутри партии. Теперь дерево переходит из партии в партию. Открыт первый уровень каждой линии и ряд «Ядро» с технологиями выживания, которые нужны всем. Выиграли партию, и следующий уровень вашей самой большой линии открыт навсегда."
       },
       {
-        "p": "Значит, первую партию нужно уметь выиграть на одном первом уровне, и у ботов появилась вторая таблица. Со старым деревом, обрезанным до первого уровня, Оптимизатор выигрывал 7% партий: его сила жила на третьем уровне. Первый уровень каждой линии пересобрали в стартовый набор, который делает то, что умеет эта линия, а Оптимизатор получил новую карту первого уровня, «Удар дронов». Теперь бот на обычной сложности с первым уровнем и «Ядром» выигрывает в среднем 62% партий, Оптимизатор около 42%, а с полным деревом 79%. Набор тестов падает, если какая-то линия на первом уровне опускается ниже 15%."
+        "p": "Значит, первую партию нужно уметь выиграть на одном первом уровне, и у ботов появилась вторая таблица. Со старым деревом, обрезанным до первого уровня, Оптимизатор выигрывал 7% партий: его сила жила на третьем уровне. Первый уровень каждой линии пересобрали в стартовый набор, который делает то, что умеет эта линия. Теперь бот с первым уровнем и «Ядром» выигрывает в среднем 62% партий, а с полным деревом 79%, и ни одна линия сильно не отстаёт."
       },
       {
         "img": "img/log/planetary-government-first-twelve-versions/3_tree_open.jpg",
