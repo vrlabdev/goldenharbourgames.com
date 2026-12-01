@@ -1,0 +1,172 @@
+{
+  "slug": "jdm-car-lot-tycoon-zmeinka-brake-only",
+  "date": "2026-12-01",
+  "game": "jdm-car-lot-tycoon",
+  "cover": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/2_hairpin.jpg",
+  "size": [
+    1280,
+    720
+  ],
+  "en": {
+    "title": "JDM Car Lot Tycoon: a real track, and three ways to drive it",
+    "description": "In JDM Car Lot Tycoon you can take a car from the lot for one timed lap of Zmeinka. In four days the lap moved onto the real Vladivostok circuit, lost two control schemes and got a third: the car steers, you brake.",
+    "body": [
+      {
+        "p": "Since 26 November any car on your lot in [JDM Car Lot Tycoon](https://goldenharbourgames.com/play/jdm-car-lot-tycoon/) can go for one timed lap of Zmeinka, the kart and drift circuit on the hill above Vladivostok. There is a key for it on the car's own card. The lot's clock stops while you drive. A good time stays with the car: buyers start to know it, or to respect it, so it comes up a little more often and sells for a little more. A respected car gets 10% more buyers and is worth 4% more to them. Knock it into a wall and you pay for the dent."
+      },
+      {
+        "p": "That part was settled quickly. The road under it and the way you steer took two more tries."
+      },
+      {
+        "h": "The real circuit"
+      },
+      {
+        "p": "The first Zmeinka was a made-up serpentine. On 28 November it became the real one. Its centre line comes from OpenStreetMap, and the Credits card says so. The real lap is about 1,075 m. In the game it is 912 m, at 0.85 of its size, because the ground under the track is baked as one picture, and on a phone that picture has to fit inside 4,096 pixels a side. The map is turned so north is on the right. You start on the south straight by the garages and go round clockwise."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/1_circuit.jpg",
+        "alt": "The whole Zmeinka circuit as the game draws it: the pit garages and the start line on the left, the hairpins in the middle, the bay at the bottom",
+        "size": [
+          1200,
+          1126
+        ]
+      },
+      {
+        "p": "A real track brought a problem the made-up one hid. Its wide bends are lined with barriers, and the car lost so little time on a wall that driving flat out and bouncing off them was nearly as fast as a clean lap. So a crash now costs more: the engine goes quiet for 0.7 to 2.2 seconds and the car loses its speed along the wall. Riding the barriers is now 3 to 8 seconds slower than driving carefully."
+      },
+      {
+        "h": "Two control schemes that did not work"
+      },
+      {
+        "p": "The camera in this game is fixed at the same angle as the lot and never turns with the car. The first control scheme was two thumbs: the car pulled by itself, a finger on the left half of the screen turned it left, on the right half turned it right, and both together braked. On the real circuit the long straights run up and down the screen, and when the car comes down the screen its left is your right."
+      },
+      {
+        "p": "So the 28 November build added a second way, Point the way. You put a finger anywhere and drag it the way the car should go on the screen. While the finger is down the car pulls, and when you let go it brakes. The verdict after playing both was short: neither was any good. There are thousands of racing games on phones, so somebody must have solved this already."
+      },
+      {
+        "h": "What the phone racers do"
+      },
+      {
+        "p": "We spent a short session reading reviews of phone racers and how they steer. Asphalt 9 has TouchDrive, which steers for you while you pick lines and brake; reviewers say it works without taking the skill away, and the complaints are that it is too much of an autopilot. Vertigo Racing steers itself and leaves you the throttle and brake. SlotZ Racer 2 has one button. The games that ask for exact steering with a thumb on glass got called shaky (Absolute Drift on phones), not natural (Built for Speed) or loose (point-to-steer schemes). With a fixed camera the pattern was clear enough: take the steering away and leave the player one input that carries the skill."
+      },
+      {
+        "h": "Brake only"
+      },
+      {
+        "p": "That is the new default. The car follows a racing line that cuts to the inside of every bend, more for a tight bend than for a gentle one. A finger held anywhere on the screen brakes. The car never brakes for you, and the tyres work by the same physics as before: come into a hairpin too fast and the car runs wide into the barrier. A quick swipe moves the line 1.6 m to the side you swiped for four seconds, if you want a different line through a bend."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/2_hairpin.jpg",
+        "alt": "A red sedan in a hairpin, with the racing line drawn as yellow dots cutting to the inside of the bend"
+      },
+      {
+        "p": "For your first three laps the line is drawn on the road as dots, red from the point where you should brake to the bend, with a red and white bar across the road where braking starts. After that the dots go and only the Brake! warning in the speed panel stays. Before the first lap there is one card with one key. The two older ways are still in Settings and under the key at the top of the lap."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/3_brake_bar.jpg",
+        "alt": "The car past the red and white braking bar laid across the road before a bend"
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/4_first_card.jpg",
+        "alt": "The one card before the first lap: Brake only, with the keys for a computer"
+      },
+      {
+        "p": "On a computer and with a gamepad it works the same in all three schemes: A and D or the arrows steer the car's own left and right, S, the down arrow or space brakes, and the gas is automatic."
+      },
+      {
+        "h": "Is there still any skill in it?"
+      },
+      {
+        "p": "That was the worry with a car that steers itself, so the checks measure it. On a Corolla, where the par is 50.5 seconds, a bot that brakes well does 49.0 and earns respected. A careful one does 51.6 and earns known. A bot that never brakes does 59.6 with six crashes and earns nothing. Across all seven classes of car the fast lap beats par, and a lap without the brake is 3 to 11 seconds slower than a careful one, never fast enough for respected."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/5_lap_card.jpg",
+        "alt": "The lap card after a run: time 0:47.0, respected, more buyers and a higher price, and the cost of a knock to the body"
+      },
+      {
+        "p": "So far bots have driven this version far more than people have. The Android version has it now, and the browser version on [itch.io](https://goldenharbourgames.itch.io/green-corner) still has the two older schemes. The game is in active development and we change it from what players tell us. If Brake only feels wrong, or one of the old ways suits you better, write to contact@goldenharbourgames.com or leave a comment on the itch page."
+      }
+    ]
+  },
+  "ru": {
+    "title": "«Правый руль: Зелёный угол»: настоящая Змеинка и три способа по ней ехать",
+    "description": "В «Правом руле» любую машину с площадки можно прокатить по Змеинке на время. За четыре дня круг переехал на настоящий картодром Владивостока, сменил два способа управления и получил третий: руль у машины, тормоз у вас.",
+    "body": [
+      {
+        "p": "С 26 ноября любую машину на площадке в [«Правом руле: Зелёном углу»](https://goldenharbourgames.com/ru/play/jdm-car-lot-tycoon/) можно вывезти на Змеинку, картодром и дрифт-трассу на сопке над Владивостоком, и проехать один круг на время. Кнопка для этого есть в карточке самой машины. Пока вы едете, время на площадке стоит. Хорошее время остаётся за машиной: её начинают знать или уважать, покупатели приходят на неё чаще и платят чуть больше. Машину, которую уважают, смотрят на 10% больше покупателей, и стоит она для них на 4% дороже. Если въехать в стену, за вмятину придётся заплатить."
+      },
+      {
+        "p": "С этим разобрались быстро. Сама дорога и то, как машиной рулить, потребовали ещё двух попыток."
+      },
+      {
+        "h": "Настоящая трасса"
+      },
+      {
+        "p": "Первая Змеинка была придуманным серпантином. 28 ноября её заменила настоящая. Осевая линия взята из OpenStreetMap, это написано в титрах. Настоящий круг около 1075 м, в игре он 912 м, в масштабе 0,85. Причина в том, что земля под трассой печётся одной картинкой, а на телефоне такая картинка должна уложиться в 4096 точек по стороне. Карта повёрнута: север справа. Старт на южной прямой у гаражей, едут по часовой стрелке."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/1_circuit.jpg",
+        "alt": "Вся Змеинка, как её рисует игра: слева боксы и линия старта, в середине шпильки, внизу залив",
+        "size": [
+          1200,
+          1126
+        ]
+      },
+      {
+        "p": "Настоящая трасса показала то, что придуманная прятала. Широкие повороты обставлены отбойниками, и машина теряла на ударе так мало, что ехать в пол, отскакивая от стен, выходило почти так же быстро, как чисто. Поэтому удар теперь обходится дороже: мотор молчит от 0,7 до 2,2 секунды, и скорость вдоль стены тоже теряется. Круг по отбойникам теперь на 3-8 секунд медленнее аккуратного."
+      },
+      {
+        "h": "Два способа, которые не прижились"
+      },
+      {
+        "p": "Камера в игре стоит под тем же углом, что и над площадкой, и не поворачивается вслед за машиной. Первым способом были два пальца: машина ехала сама, палец на левой половине экрана поворачивал её влево, на правой вправо, оба сразу тормозили. На настоящей трассе длинные прямые идут по экрану сверху вниз, и когда машина едет вниз, её лево оказывается вашим правом."
+      },
+      {
+        "p": "Поэтому в сборке от 28 ноября появился второй способ, «Показать путь». Палец ставят куда угодно и ведут туда, куда машине ехать на экране. Пока палец на стекле, машина тянет, отпустили, она тормозит. После игры приговор был короткий: не нравятся оба. Гонок на телефонах тысячи, кто-то наверняка уже нашёл, как ими управлять."
+      },
+      {
+        "h": "Как это делают мобильные гонки"
+      },
+      {
+        "p": "Мы почитали обзоры мобильных гонок и посмотрели, как в них рулят. В Asphalt 9 есть TouchDrive: машина рулит сама, игрок выбирает траекторию и тормозит. Обозреватели пишут, что умение он не убивает, а жалуются скорее на то, что это слишком похоже на автопилот. В Vertigo Racing машина тоже рулит сама, игроку остаются газ и тормоз. В SlotZ Racer 2 вообще одна кнопка. А игры, где надо точно рулить пальцем по стеклу, ругают: управление дёрганое (Absolute Drift на телефоне), неестественное (Built for Speed), разболтанное (руление указанием). С неподвижной камерой вывод получился простой: руль отдать машине, а игроку оставить одно действие, в котором и есть умение."
+      },
+      {
+        "h": "«Только тормоз»"
+      },
+      {
+        "p": "Теперь это способ по умолчанию. Машина едет по гоночной траектории, которая срезает каждый поворот изнутри, крутой сильнее, плавный меньше. Палец, прижатый в любом месте экрана, тормозит. Сама машина не тормозит никогда, а шины держат по той же физике, что и раньше: влетите в шпильку слишком быстро, и машину вынесет в отбойник. Если хочется пройти поворот по-другому, быстрое смахивание сдвигает траекторию на 1,6 м в ту сторону на четыре секунды."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/2_hairpin.jpg",
+        "alt": "Красный седан в шпильке, траектория нарисована жёлтыми точками и срезает поворот изнутри"
+      },
+      {
+        "p": "Первые три круга траектория нарисована на дороге точками: красными от места, где пора тормозить, до самого поворота, а поперёк дороги лежит красно-белая полоса там, где торможение начинается. Потом точки пропадают, остаётся только «Тормози!» в окошке скорости. Перед первым кругом показывают одну карточку с одной кнопкой. Два старых способа остались в настройках и под кнопкой наверху круга."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/3_brake_bar.jpg",
+        "alt": "Машина проходит красно-белую полосу торможения перед поворотом"
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/4_first_card.jpg",
+        "alt": "Карточка перед первым кругом: «Только тормоз» и клавиши для компьютера (снимок английской версии)"
+      },
+      {
+        "p": "На компьютере и с геймпадом все три способа работают одинаково: A и D или стрелки поворачивают машину в её собственную сторону, S, стрелка вниз или пробел тормозят, газ сам."
+      },
+      {
+        "h": "Осталось ли тут умение?"
+      },
+      {
+        "p": "Машина, которая рулит сама, вызывала именно этот вопрос, поэтому проверки его меряют. На «Королле», где эталон 50,5 секунды, бот, который хорошо тормозит, едет 49,0 и получает «уважают». Осторожный едет 51,6, его «знают». Бот, который не тормозит вовсе, едет 59,6 с шестью ударами и не получает ничего. На всех семи классах машин быстрый круг укладывается в эталон, а круг без тормоза на 3-11 секунд медленнее осторожного, и «уважают» он не даёт ни разу."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-zmeinka-brake-only/5_lap_card.jpg",
+        "alt": "Карточка после круга: 0:47.0, машину уважают, больше покупателей и выше цена, и стоимость вмятины (снимок английской версии)"
+      },
+      {
+        "p": "Пока эту версию гораздо больше гоняли боты, чем люди. В версии для Android она уже есть, а браузерная на [itch.io](https://goldenharbourgames.itch.io/green-corner) пока с двумя старыми способами. Игра в активной разработке, и мы меняем её по тому, что пишут игроки. Если «Только тормоз» вам не подходит или старый способ удобнее, напишите на contact@goldenharbourgames.com или в комментариях на странице itch."
+      }
+    ]
+  }
+}

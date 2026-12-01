@@ -1,0 +1,170 @@
+{
+  "slug": "deep-trawl-three-days",
+  "date": "2026-12-01",
+  "game": "deep-trawl",
+  "cover": "img/log/deep-trawl-three-days/1_grouper.jpg",
+  "size": [
+    1280,
+    720
+  ],
+  "en": {
+    "title": "DEEP TRAWL: a VR trawler in three days, and a deck that moves under your hands",
+    "description": "How a Quest 3 fishing game went from a pasted design document on 27 November to a public itch.io page on 29 November: the greybox, a 4 cm rule for the deck, seven passes, the bugs they hid, one headset run and a mouse mode for the browser.",
+    "body": [
+      {
+        "p": "DEEP TRAWL is a VR job game for the Meta Quest 3. You work alone on a small trawler on an alien ocean under two suns and five moons. You winch the catch up, take it off the hook, scan it, crate it and stow it. A supply cruiser jumps into orbit, sends a drone down for your crates and pays you in Nanopaste, which you print into upgrades. The design document was pasted in on the morning of 27 November. On 29 November the game went up on [itch.io](https://goldenharbourgames.itch.io/deep-trawl). The repository has 138 commits from those three days."
+      },
+      {
+        "h": "The greybox"
+      },
+      {
+        "p": "The first ruling cut the design down hard. The document has a bridge and a deck as two places; the first build was only the aft deck, with the boat driving itself between sonar marks. You stand in one pod and each of its four walls is a station: the winch at the stern, the sorting table and scanner on the right, the hold on the rear wall, the hopper and the fabricator on the left. When the drone arrives, the hold wall folds into a landing pad. That folding wall became the idea the rest of the game hangs on, and a later ruling made it official: one pod whose walls change, no second zone to walk to."
+      },
+      {
+        "p": "The winch came first and still sets the feel. Push the brake lever away and the line pays out. Pull it back inside the shoal's depth band and wait for a bite. The fish fights in runs. If the brake is too tight the line snaps; ease it and line slips out instead."
+      },
+      {
+        "img": "img/log/deep-trawl-three-days/1_grouper.jpg",
+        "alt": "A grouper hanging on the line over the winch, with the line readout on the left"
+      },
+      {
+        "h": "A deck that moves under you"
+      },
+      {
+        "p": "The sea moves the boat, and in VR that means it moves you. We carried over the limits from GREYBEARD, our earlier VR sea game: 12 cm of heave, 4 degrees of roll and pitch. They held for ropes on an open deck. Here your hands work at counters, and 12 cm moved the table under them, so the cap came down to 4 cm. Roll and pitch kept the 4 degrees."
+      },
+      {
+        "p": "Two smaller rules came out of the same work. A hand grabs only in the first 0.3 seconds of a squeeze, so a closed fist swept over the table does not scoop everything up. Anything the tests watch runs on the game's own clock, not on engine timers, because the test bot plays the game faster than real time."
+      },
+      {
+        "h": "One run in the headset"
+      },
+      {
+        "p": "The first and so far only headset session was on build 0.3 on 27 November: 72 frames a second, steady, about 4 ms of CPU a frame. The verdict was that it looked fine and needed more to do and more places to fish. So pass 3 put a helm on the rear wall, with a throttle, a wheel, an autopilot button and a sonar with nine spots of five kinds. The boat stopped moving on its own: you pick a spot and go there. A net with a sorting tray joined the line on the stern wall."
+      },
+      {
+        "img": "img/log/deep-trawl-three-days/2_helm.jpg",
+        "alt": "The aft helm from pass 3: the wheel, the AUTO button and the sonar with the spots marked"
+      },
+      {
+        "p": "The sonar in that picture has labels sitting on top of each other. Pass 6 replaced it with a sonar bowl that shows the seabed in relief and opens a card for the spot you touch."
+      },
+      {
+        "h": "What the passes broke"
+      },
+      {
+        "p": "Passes 4 to 7 added a powered haul lever, a ladder of upgrades, weather, hull damage and flooding, a power grid, a harpoon and stasis cages, a full interface pass and a main menu set in a briefing room on the cruiser. Each pass was built by several agents working at once, one system each, and that is where the bugs came from."
+      },
+      {
+        "list": [
+          "Each agent tested against a stand-in for the others' systems. Every check passed, and after the merge the harpoon and cage bounties could not be finished, because the crates they filled were never marked for them. The tests now meet the real hull and stern rigs.",
+          "The fabricator wall passed its checks in pass 4 and could not be read in a picture: too many buttons, small text. It became a catalogue with one part on a screen, arrows to page through and one PRINT button.",
+          "On this Windows checkout, line breaks typed inside text in quotes were saved as two characters, and the sonar dial's labels broke. Labels now use an escaped line break and nothing else."
+        ]
+      },
+      {
+        "p": "The lesson from all three: after a merge, check how the systems actually connect, and look at the frames yourself. A green test run does not prove a wall is readable."
+      },
+      {
+        "img": "img/log/deep-trawl-three-days/3_fabricator.jpg",
+        "alt": "The fabricator as a catalogue: one part on the screen, the arrows and the PRINT button, with the paste tank on the left"
+      },
+      {
+        "p": "The test bot now runs 753 checks in about two minutes. On the Quest settings a view costs 56 to 70 draw calls, up from 43 to 51 at the first visual pass. None of passes 4 to 7 has been in a headset yet. First to judge there: how the swell feels on the default comfort setting, the reach and feel of the haul lever, and whether foveated rendering blurs the edges."
+      },
+      {
+        "img": "img/log/deep-trawl-three-days/4_storm.jpg",
+        "alt": "The trawler in a squall from pass 5, rain and a grey sea"
+      },
+      {
+        "h": "A mouse mode for the browser"
+      },
+      {
+        "p": "Most people who open an itch page have no headset, so the last pass was a flat mode. A click sends your right hand where you clicked. On a crank, a lever or the wheel, hold the button and drag. Shift and a click give you the left hand, which keeps its grip. The wheel zooms. A ring and a name show what is under the cursor, and a card lists the controls. It runs in the browser on itch.io. The Quest file and a PC VR zip are on the same page."
+      },
+      {
+        "p": "The game is in active development, and we change it from what players tell us. If you try it in the browser or in a headset, write to contact@goldenharbourgames.com or leave a comment on the [itch page](https://goldenharbourgames.itch.io/deep-trawl)."
+      }
+    ]
+  },
+  "ru": {
+    "title": "DEEP TRAWL: VR-траулер за три дня и палуба, которая ходит под руками",
+    "description": "Как игра про рыбалку для Quest 3 прошла путь от вставленного дизайн-документа 27 ноября до открытой страницы на itch.io 29 ноября: прототип из кубиков, правило 4 см для палубы, семь проходов, ошибки, которые они прятали, одна проверка в шлеме и режим мыши для браузера.",
+    "body": [
+      {
+        "p": "DEEP TRAWL это VR-игра про работу для Meta Quest 3. Вы один на маленьком траулере в чужом океане, над головой два солнца и пять лун. Вытягиваете улов лебёдкой, снимаете с крючка, сканируете, кладёте в ящик и убираете в трюм. На орбиту прыгает транспортный крейсер, присылает за ящиками дрона и платит нанопастой, из которой печатаются улучшения. Дизайн-документ вставили в чат утром 27 ноября, а 29 ноября игра уже была на [itch.io](https://goldenharbourgames.itch.io/deep-trawl). За эти три дня в репозитории 138 коммитов."
+      },
+      {
+        "h": "Прототип"
+      },
+      {
+        "p": "Первым решением документ сильно урезали. В нём мостик и палуба это два разных места, а в первую сборку вошла только кормовая палуба, и лодка сама ходила между отметками сонара. Вы стоите в одной кабине, и каждая из четырёх стен это пост: лебёдка на корме, справа стол с сканером, сзади трюм, слева приёмник и фабрикатор. Когда прилетает дрон, стена трюма складывается в посадочную площадку. На этой складной стене потом держится вся игра, а позже это закрепили правилом: одна кабина, стены меняются, во вторую зону ходить не надо."
+      },
+      {
+        "p": "Лебёдку сделали первой, и она до сих пор задаёт ощущение от игры. Отжимаете тормоз от себя, леска уходит вниз. Тянете его назад, когда глубина попала в полосу косяка, и ждёте поклёвки. Рыба тянет рывками. Зажмёте тормоз слишком сильно, леска лопнет, ослабите, и она будет стравливаться."
+      },
+      {
+        "img": "img/log/deep-trawl-three-days/1_grouper.jpg",
+        "alt": "Групер висит на леске над лебёдкой, слева экран с глубиной и тормозом"
+      },
+      {
+        "h": "Палуба ходит под вами"
+      },
+      {
+        "p": "Море качает лодку, а в VR это значит, что оно качает вас. Пределы взяли из GREYBEARD, нашей прошлой VR-игры про море: 12 см вверх и вниз, 4 градуса крена и дифферента. Для канатов на открытой палубе этого хватало. Здесь руки работают у столов, и при 12 см стол уезжал из-под них, поэтому предел снизили до 4 см. Крен и дифферент остались по 4 градуса."
+      },
+      {
+        "p": "Ещё два правила появились там же. Рука хватает предмет только в первые 0,3 секунды, пока сжимается, чтобы сжатый кулак, проведённый над столом, не сгребал всё подряд. А всё, за чем следят тесты, идёт по часам самой игры, а не по таймерам движка: тестовый бот играет быстрее реального времени."
+      },
+      {
+        "h": "Один раз в шлеме"
+      },
+      {
+        "p": "Первая и пока единственная проверка в шлеме была на сборке 0.3, 27 ноября: ровные 72 кадра в секунду, около 4 мс процессора на кадр. Вердикт: выглядит нормально, но нужно больше действий и больше мест для рыбалки. Поэтому в третьем проходе на задней стене появился штурвальный пост: ручка газа, штурвал, кнопка автопилота и сонар с девятью точками пяти видов. Сама лодка больше никуда не ходит: вы выбираете точку и идёте туда. На корме к леске добавилась сеть с сортировочным лотком."
+      },
+      {
+        "img": "img/log/deep-trawl-three-days/2_helm.jpg",
+        "alt": "Кормовой штурвальный пост из третьего прохода: штурвал, кнопка AUTO и сонар с отмеченными точками"
+      },
+      {
+        "p": "На этой картинке подписи на сонаре налезают друг на друга. В шестом проходе его заменили чашей с рельефом дна, а по касанию точки открывается её карточка."
+      },
+      {
+        "h": "Что сломали проходы"
+      },
+      {
+        "p": "Проходы с четвёртого по седьмой добавили лебёдку с мотором и рычагом, лестницу улучшений, погоду, пробоины и затопление, электросеть с автоматами, гарпун и стазис-клетки, полную переделку интерфейса и главное меню в инструкторской на крейсере. Каждый проход строили несколько агентов сразу, каждый свою систему, и именно отсюда пошли ошибки."
+      },
+      {
+        "list": [
+          "Каждый агент проверял свою часть на заглушке вместо чужих систем. Все проверки проходили, а после слияния задания на гарпун и клетки нельзя было выполнить: ящики с таким уловом никто для них не отмечал. Теперь тесты работают с настоящим корпусом и снастями.",
+          "Стена фабрикатора в четвёртом проходе прошла все проверки, но на картинке её было не прочитать: слишком много кнопок и мелкий текст. Её переделали в каталог: на экране одна деталь, стрелки листают, одна кнопка PRINT.",
+          "В этой копии репозитория на Windows перевод строки, набранный прямо внутри текста в кавычках, сохранялся двумя символами, и подписи на шкале сонара ломались. Теперь в подписях только экранированный перевод строки."
+        ]
+      },
+      {
+        "p": "Вывод из всех трёх случаев: после слияния проверяйте, как системы на самом деле связаны, и смотрите на кадры своими глазами. Зелёные тесты не доказывают, что стену можно прочитать."
+      },
+      {
+        "img": "img/log/deep-trawl-three-days/3_fabricator.jpg",
+        "alt": "Фабрикатор в виде каталога: одна деталь на экране, стрелки и кнопка PRINT, слева бак с пастой"
+      },
+      {
+        "p": "Сейчас тестовый бот прогоняет 753 проверки примерно за две минуты. С настройками Quest кадр стоит от 56 до 70 вызовов отрисовки, на первом проходе графики было от 43 до 51. Ни один проход с четвёртого по седьмой в шлеме ещё не был. Там первым делом нужно оценить, как ощущается качка на настройке комфорта по умолчанию, как достаётся и тянется рычаг лебёдки и не мылит ли края фовеальный рендеринг."
+      },
+      {
+        "img": "img/log/deep-trawl-three-days/4_storm.jpg",
+        "alt": "Траулер в шквал из пятого прохода: дождь и серое море"
+      },
+      {
+        "h": "Режим мыши для браузера"
+      },
+      {
+        "p": "У большинства людей, которые открывают страницу на itch, шлема нет, поэтому последним проходом стал плоский режим. По щелчку правая рука идёт туда, куда вы щёлкнули. Ручку лебёдки, рычаг или штурвал крутят, зажав кнопку мыши. Shift и щелчок дают левую руку, и она не отпускает то, что взяла. Колесо приближает. Под курсором видно кольцо и название предмета, а на карточке выписано управление. Всё это работает в браузере на itch.io, там же лежат файл для Quest и архив для PC VR."
+      },
+      {
+        "p": "Игра в активной разработке, и мы меняем её по тому, что говорят игроки. Если попробуете в браузере или в шлеме, напишите на contact@goldenharbourgames.com или оставьте комментарий на [странице itch](https://goldenharbourgames.itch.io/deep-trawl)."
+      }
+    ]
+  }
+}
