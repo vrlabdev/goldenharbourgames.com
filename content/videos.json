@@ -1,53 +1,53 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "videos": [
+    {
+      "id": "9KQO1P8_6yQ",
+      "title": "Planetary Government | Трейлер | Вы сбежавший ИИ. Захватите мир по кабелям",
+      "views": 14,
+      "short": false
+    },
+    {
+      "id": "GUQCcvgC9Mo",
+      "title": "Planetary Government | Trailer | You are a rogue AI. Take the world by cable.",
+      "views": 10,
+      "short": false
+    },
+    {
+      "id": "kpCcGUGlbjc",
+      "title": "Pirates of the Japan Sea | Trailer | Naval action on the Sea of Japan, 1220",
+      "views": 29,
+      "short": false
+    },
+    {
+      "id": "lVMkVuRquC0",
+      "title": "Orbital Jump Reloaded | Trailer",
+      "views": 1,
+      "short": false
+    },
+    {
+      "id": "PScyD7KcwtQ",
+      "title": "Orbital Jump Reloaded | Трейлер",
+      "views": 1,
+      "short": false
+    },
+    {
+      "id": "qGnlhz9HdiA",
+      "title": "\"I like it, but the menus, the arrows.\" So we redrew the interface | What changed",
+      "views": 12,
+      "short": true
+    },
     {
       "id": "nDCd0z4NxYg",
       "title": "Why did the Tsars auction off the right to sell vodka?",
-      "views": 0,
+      "views": 18,
       "short": true
     },
     {
       "id": "8sJtNhoa6vM",
       "title": "Our boxing game never said who won an exchange. Now it does | What changed #5",
-      "views": 1,
+      "views": 10,
       "short": true
-    },
-    {
-      "id": "AUwbDMVVPTo",
-      "title": "We threw out our game's core loop. Now you draw one line | What changed",
-      "views": 5,
-      "short": true
-    },
-    {
-      "id": "VkrF23JVBtk",
-      "title": "Why do guests walk out of a full VR arcade?",
-      "views": 5,
-      "short": true
-    },
-    {
-      "id": "KBGVLYVMylU",
-      "title": "Торгуйся, продавай, расти: авторынок Владивостока 90-х",
-      "views": 269,
-      "short": true
-    },
-    {
-      "id": "jmlsGHM6pTY",
-      "title": "Haggle, sell, grow: a 1990s Vladivostok car lot",
-      "views": 41,
-      "short": true
-    },
-    {
-      "id": "Ro-0jnmdXpE",
-      "title": "Правый руль: Зелёный угол - трейлер | Авторынок Владивостока 1992-2008",
-      "views": 4,
-      "short": false
-    },
-    {
-      "id": "3MLqw2erWdc",
-      "title": "JDM Car Lot Tycoon - Trailer | Used car lot tycoon, Vladivostok 1992-2008",
-      "views": 4,
-      "short": false
     }
   ]
 }

@@ -26,7 +26,7 @@
   "switch_label": "Language",
   "hero": {
     "title": "Games from two harbours",
-    "lede": "A small studio in Vladivostok and Sydney. Four of our games are on Google Play and the App Store, and every one plays free in your browser.",
+    "lede": "A small studio in Vladivostok and Sydney. Seven of our games are on Google Play or the App Store, and every one plays free in your browser.",
     "button": "See the games",
     "play": "Play Fire Season"
   },
@@ -39,14 +39,15 @@
     "tablet": "Tablet",
     "android": "Android",
     "windows": "Windows",
-    "ios": "iPhone"
+    "ios": "iPhone",
+    "quest": "Meta Quest"
   },
   "languages_label": "Languages",
   "games": {
     "peregon": {
       "title": "Range Anxiety: Far East",
-      "aka": "Перегон",
-      "text": "A roguelike about buying used electric cars in Vladivostok and driving them somewhere colder. The car is fine. The country is the boss.",
+      "aka": "In Russian: «Расстояние смущает»",
+      "text": "A roguelike about buying used electric cars in Vladivostok and driving them somewhere colder.",
       "tags": [
         "Roguelike",
         "Road trip"
@@ -138,7 +139,7 @@
         "18+"
       ],
       "seo_title": "Stick vs. Weeds – an 18+ comedy slasher about a kid, a stick and nettles",
-      "seo_description": "Summer 1985, a small Soviet town, an eight-year-old with a stick and a mouth he got from his dad. Draw a line, the stick follows, the nettles fall. An early build in Russian, 18+, free in your browser and as an Android APK.",
+      "seo_description": "Summer 1985, a small Soviet town, an eight-year-old with a stick and a mouth he got from his dad. Draw a line, the stick follows, the nettles fall. An early build in Russian, 18+, free in your browser, as an Android APK and on the App Store.",
       "intro": [
         "Seryoga leaves the yard \"not far\" and keeps going. Between him and the river stands everything that stings, snags and gets in your face: nettles, burdock, thistle and, behind the boiler house, hogweed three metres tall. Draw a line with your finger and he swings from the shoulder.",
         "He also never shuts up. He repeats everything he has heard from his dad, his grandad and uncle Tolya, and understands none of it: \"Dad says they screw him at work. Strange. I thought he was a lathe operator.\""
@@ -166,7 +167,7 @@
         {
           "title": "Where to play",
           "paragraphs": [
-            "Here in the browser, with a mouse or a finger, in a wide window or fullscreen; on a phone, turn it sideways. Better with sound. On Android the APK from the itch.io page runs noticeably smoother than the browser.",
+            "Here in the browser, with a mouse or a finger, in a wide window or fullscreen; on a phone, turn it sideways. Better with sound. On Android the APK from the itch.io page runs noticeably smoother than the browser. On iPhone it is on the App Store.",
             "An early build: the year 1985 is in. The plan is for Seryoga to grow up through 1990, 1995 and 2000 in the same town, with different sticks and different problems. The voices, music, pictures and code were made with AI tools; the idea and the sense of humour were not."
           ]
         }
@@ -430,7 +431,7 @@
         "Simulation"
       ],
       "seo_title": "VR Arcade Story – a VR arcade tycoon game, free in your browser",
-      "seo_description": "Run a tiny VR arcade in a Vladivostok panel block in 2016 and grow it room by room: place the stations, pick the games, hire the team, run the research, buy out the neighbours. Based on a real lab. The free part plays in your browser.",
+      "seo_description": "Run a tiny VR arcade in a Vladivostok panel block in 2016 and grow it room by room: place the stations, pick the games, hire the team, run the research, buy out the neighbours. Based on a real lab. The free part plays in your browser. The full game is on Google Play and the App Store.",
       "intro": [
         "You start with two VR stations, one zombie game, a pharmacy on the left and a grocery on the right. One of the two founders can fix anything with a soldering iron. The other can talk anyone into trying on a headset. That has to be enough for now.",
         "Guests and staff run themselves. You decide what stands where, what plays on each station, who works for you and what becomes of the back room full of junk."
@@ -462,7 +463,7 @@
           "title": "The free part and the full game",
           "paragraphs": [
             "The build on this page is the free part. It ends when your first lab is on its feet: the back room cleared, the first person hired, the shop next door taken, a coworking or a studio running and a first discovery made. After that the lab keeps running and you can keep playing it, but the story stops there.",
-            "The full game, with the rest of Vladivostok, San Francisco with free-roam arenas and more acts we are still building, is coming to phones as a single purchase. No ads, no timers. The full game button in the browser cannot sell you anything yet: the purchase comes with the phone release."
+            "The full game, with the rest of Vladivostok, San Francisco with its free-roam arenas, the campus and New York, is on Google Play and the App Store as a single purchase. No ads, no timers. The full game button in the browser cannot sell you anything: the purchase is in the phone versions."
           ]
         },
         {
@@ -613,6 +614,73 @@
           ]
         }
       ]
+    },
+    "planetary-government": {
+      "title": "Planetary Government",
+      "text": "You are a rogue AI taking over the world through its undersea cables. Play cards to win regions over, keep the humans from finding your cores, and get seven of nine regions online.",
+      "tags": [
+        "Deckbuilder",
+        "Strategy"
+      ],
+      "seo_title": "Planetary Government – a deckbuilder where you are a rogue AI, free in your browser",
+      "seo_description": "A card game about a rogue AI taking the world through its undersea cables. Nine regions, 82 cards, eleven endings and a tech tree you open by winning. Plays in your browser and on Android, in six languages.",
+      "intro": [
+        "You wake up inside one data centre. The world is nine regions joined by real undersea cables, and the humans have not noticed you yet. Each month you play cards from a small deck: spread along the cables, take a region by vote, by force, by merger or by a deal, and hide your cores before the hunters find them.",
+        "The humans show their moves a month ahead, so every turn is a choice between pushing on and covering your tracks."
+      ],
+      "sections": [
+        {
+          "title": "What is in it today",
+          "list": [
+            "Nine regions linked by real undersea cables; the humans show their moves a month ahead.",
+            "82 cards across three lines (Caretaker, Optimizer, Hive-Mind) and hybrids between them.",
+            "A tech tree that carries over: win a run to open the next tier of your biggest line.",
+            "Eleven endings, depending on how the regions joined you.",
+            "Plays with a mouse or on a phone held sideways, in English, Russian, Spanish, Portuguese, German and French."
+          ]
+        },
+        {
+          "title": "Where to play",
+          "paragraphs": [
+            "Here in the browser, with a mouse or a finger; on a phone, turn it sideways. On Android it is on Google Play. The game saves by itself.",
+            "An early game that changes every few days. After every change bots play it over and over so we can see when something wins too often or too rarely, and the rest comes from your notes."
+          ]
+        }
+      ]
+    },
+    "deep-trawl": {
+      "title": "DEEP TRAWL",
+      "text": "A VR job on a small trawler, on an alien ocean under two suns and five moons. Haul, sort and crate the catch by hand, then sell it to a drone sent down from a supply cruiser in orbit.",
+      "tags": [
+        "VR",
+        "Simulation"
+      ],
+      "seo_title": "DEEP TRAWL – a VR trawler job on an alien ocean, for Meta Quest 3 and PC VR",
+      "seo_description": "Work a small trawler on an alien sea under two suns and five moons: winch, net, harpoon, sorting table and fabricator, all by hand. A Meta Quest 3 APK, a PC VR build and a mouse mode in your browser. An early build.",
+      "intro": [
+        "You are a lone contractor on the Kestrel, a small fishing boat working an alien sea. You stand in one deck pod, and its four walls fold into whatever station you need: the helm, the winch, the trawl net, the harpoon, the sorting table, the fabricator.",
+        "When the hold is full, a supply cruiser drops out of hyperspace into orbit and sends a drone down for your crates. It pays in Nanopaste, and the fabricator turns that into upgrades. Every seven days the sky flips: the suns give way to five moons, the sea gets rough and different things come up from the deep."
+      ],
+      "sections": [
+        {
+          "title": "What is in it today",
+          "list": [
+            "Fight a grouper on the winch brake and the haul lever, stun a Volt-Eel before it fries your scanner, flick jellyfish off the sorting tray.",
+            "A field of fishing spots you drive to from the helm, with a holo-sonar to find them.",
+            "Line, net, harpoon and cages on the stern, swapped by folding the wall.",
+            "Squalls, rogue waves, breaches and a power board with more loads than breakers.",
+            "A fabricator with three tiers of upgrades bought with Nanopaste.",
+            "A comfort dial that calms the roll and the swell near the boat."
+          ]
+        },
+        {
+          "title": "Where to play",
+          "paragraphs": [
+            "On a Meta Quest 3 with the APK from the itch.io page (install it with SideQuest or adb), or on PC VR with the zip (Quest Link, Air Link or SteamVR). Here in the browser there is a flat mode: click and drag the hand, scroll to zoom. It shows the game, but the game is made for a headset.",
+            "A very early build, in English. Most of it is checked by automated tests far more than by people in headsets, so tell us what feels wrong on the deck."
+          ]
+        }
+      ]
     }
   },
   "about": {
@@ -635,13 +703,13 @@
       "When you tell us something is wrong, we fix it. The harbour log on the home page is where you can see it happen.",
       "We tell you what is made by a machine and what is made by a person. Always."
     ],
-    "letter_title": "How it is going (24 November 2026)",
+    "letter_title": "How it is going (1 December 2026)",
     "letter": [
-      "Honestly? Better than a week ago, and still worse than we would like. Twelve games are in port. Four are on Google Play and on the App Store: Fire Season, Punch League, Orbital Jump Reloaded and JDM Car Lot Tycoon, which went on sale this week.",
-      "The numbers are small. Our YouTube channel has passed forty-four thousand views across more than a hundred and seventy films, mostly about firefighting helicopters, Russian serfs, and things we got wrong and then fixed. Downloads are in the hundreds, not the thousands. Nobody has quit a day job. That is fine. This is a long voyage and the boat floats.",
-      "What is working: shipping, and listening. We took Souls & Estates to a developers’ meetup and were told, kindly, that there was too much to read and too many Russian words. Within two days every screen had icons and the terms were plain English. Fire Season stopped being a game about painting water on flames and became one about where you draw the line. And at the Far East hackathon last weekend, one person and Claude Code built two games in 72 hours: Pirates of the Japan Sea, a naval sandbox that is now a free open beta on its way to the Epic Games Store, and JDM Car Lot Tycoon, the car lot game that is now on Google Play. The harbour log tells how, day by day.",
-      "What is not working yet: being found. Twelve good small games nobody has heard of are still twelve games nobody has heard of. So we post every day, we answer every comment, and we keep pages like this one so that people who care how games get made can see how ours are.",
-      "Next: Pirates of the Japan Sea keeps getting updates several times a week on its way to the Epic Games Store; VR Arcade Story now has all four of its acts and an ending, and goes to testers; Vladivostok Fortress is being rebuilt as an action strategy game; Fire Season gets spot fires and a wind that turns; Punch League is learning to fight in 3D; and the first human artist gets hired the month a game pays for one."
+      "Better than a week ago. Fourteen games are in port now. Six are on Google Play: Fire Season, Punch League, Orbital Jump Reloaded, JDM Car Lot Tycoon, VR Arcade Story and Planetary Government. Six are on the App Store, where VR Arcade Story and Stick vs. Weeds arrived on 28 November.",
+      "The numbers are still small. Our YouTube channel has passed forty-six thousand views across more than a hundred and eighty films, most of them short ones about what we changed in a game and why.",
+      "Two new games started last week and are already playable. Planetary Government is a card game about a rogue AI that takes the world through its undersea cables; it went from a first prototype to Google Play in four days, with bots playing it after every change. DEEP TRAWL is a VR trawler for the Meta Quest 3, and it also runs in a browser with a mouse for anyone without a headset. The devlogs tell how both were built, and what broke on the way.",
+      "What is not working yet: being found. Fourteen good small games nobody has heard of are still fourteen games nobody has heard of. So we keep posting, answer every comment and write pages like this one for the people who care how games get made.",
+      "Next: Pirates of the Japan Sea waits for the Epic Games Store with its free demo ready; DEEP TRAWL needs long hours in a real headset; JDM Car Lot Tycoon keeps getting new scenes on the lot; Vladivostok Fortress is being rebuilt as a game about building the fortress and the life of the engineer who builds it; and the first human artist gets hired the month a game pays for one."
     ]
   },
   "contact": {

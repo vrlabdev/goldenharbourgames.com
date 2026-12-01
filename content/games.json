@@ -57,6 +57,52 @@
     "app_store": "https://apps.apple.com/app/punch-league/id6827402540"
   },
   {
+    "id": "planetary-government",
+    "itch": "https://goldenharbourgames.itch.io/planetary-government",
+    "cover": "img/planetary-government.jpg",
+    "platforms": [
+      "android",
+      "browser",
+      "phone"
+    ],
+    "languages": [
+      "EN",
+      "RU",
+      "ES",
+      "PT",
+      "DE",
+      "FR"
+    ],
+    "embed": 20862431,
+    "frame": [
+      1280,
+      720
+    ],
+    "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.planetarygovernment",
+    "new": true,
+    "trailer": "https://www.youtube.com/watch?v=GUQCcvgC9Mo",
+    "trailer_ru": "https://www.youtube.com/watch?v=9KQO1P8_6yQ"
+  },
+  {
+    "id": "deep-trawl",
+    "itch": "https://goldenharbourgames.itch.io/deep-trawl",
+    "cover": "img/deep-trawl.jpg",
+    "platforms": [
+      "quest",
+      "windows",
+      "browser"
+    ],
+    "languages": [
+      "EN"
+    ],
+    "embed": 20901774,
+    "frame": [
+      1280,
+      720
+    ],
+    "new": true
+  },
+  {
     "id": "jdm-car-lot-tycoon",
     "itch": "https://goldenharbourgames.itch.io/green-corner",
     "cover": "img/jdm-car-lot-tycoon.jpg",
@@ -111,6 +157,8 @@
     "itch": "https://goldenharbourgames.itch.io/vr-arcade-story",
     "cover": "img/vr-arcade-story.jpg",
     "platforms": [
+      "android",
+      "ios",
       "browser",
       "phone"
     ],
@@ -124,13 +172,16 @@
       768
     ],
     "new": true,
-    "was": "vrlabdv-story"
+    "was": "vrlabdv-story",
+    "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.vrarcadestory",
+    "app_store": "https://apps.apple.com/app/vr-arcade-story-pixel-tycoon/id6836618927"
   },
   {
     "id": "stick-vs-weeds",
     "itch": "https://goldenharbourgames.itch.io/stick-vs-weeds",
     "cover": "img/stick-vs-weeds.jpg",
     "platforms": [
+      "ios",
       "browser",
       "phone",
       "android"
@@ -145,7 +196,8 @@
     ],
     "new": true,
     "clip": "img/clips/stick-vs-weeds.mp4",
-    "trailer": "https://www.youtube.com/watch?v=VURZpBiveKw"
+    "trailer": "https://www.youtube.com/watch?v=VURZpBiveKw",
+    "app_store": "https://apps.apple.com/app/stick-vs-weeds/id6838697378"
   },
   {
     "id": "orbital-jump",

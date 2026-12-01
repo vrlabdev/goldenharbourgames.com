@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-01",
+    "game": "deep-trawl",
+    "post": "deep-trawl-three-days",
+    "en": "DEEP TRAWL devlog: a Quest 3 trawler went from a design document to a public itch.io page in three days. The 4 cm deck rule, one headset run, the bugs that parallel passes hid, and a mouse mode for the browser.",
+    "ru": "Девлог DEEP TRAWL: траулер для Quest 3 за три дня прошёл путь от дизайн-документа до открытой страницы на itch.io. Правило 4 см для палубы, одна проверка в шлеме, ошибки, которые прятали параллельные проходы, и режим мыши для браузера."
+  },
+  {
+    "date": "2026-12-01",
+    "game": "planetary-government",
+    "post": "planetary-government-first-twelve-versions",
+    "en": "How Planetary Government changed from 0.1 to 0.12 in two days: the bots that play it, the pixel look and the side panel that went, and a tech tree you now open by winning.",
+    "ru": "Как Planetary Government изменилась с 0.1 до 0.12 за два дня: боты, которые в неё играют, пиксели и боковая панель, от которых отказались, и дерево технологий, которое теперь открывается победами."
+  },
+  {
+    "date": "2026-12-01",
+    "game": "jdm-car-lot-tycoon",
+    "post": "jdm-car-lot-tycoon-zmeinka-brake-only",
+    "en": "JDM Car Lot Tycoon: the Zmeinka lap now runs on the real Vladivostok circuit, and after two control schemes that did not work the car steers itself and you brake.",
+    "ru": "«Правый руль: Зелёный угол»: круг на Змеинке теперь идёт по настоящему картодрому Владивостока, а после двух неудачных способов управления машина рулит сама, а вы тормозите."
+  },
+  {
+    "date": "2026-11-28",
+    "game": "vr-arcade-story",
+    "en": "VR Arcade Story is out on Google Play and the App Store. The free part still plays here in the browser; on phones the full game is one purchase.",
+    "ru": "VR Arcade Story вышла в Google Play и App Store. Бесплатная часть по-прежнему идёт здесь, в браузере, а на телефонах полная игра покупается один раз."
+  },
+  {
     "date": "2026-11-24",
     "game": "pirates-of-the-japan-sea",
     "en": "Pirates of the Japan Sea has a page here. The open beta is free on itch.io, on Windows and in the browser, with updates several times a week. The full game is coming to the Epic Games Store.",

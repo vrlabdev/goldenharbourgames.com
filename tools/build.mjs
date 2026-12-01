@@ -142,13 +142,14 @@ const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').repl
 // Where a game plays, as a set of small line icons of one weight (one 24 px box, one 1.8 px stroke).
 // On a card they stand alone with the word as a tooltip and for screen readers; `words` puts the word
 // beside each one (a game's own page, where there is room).
-const PLAT_ORDER = ['android', 'ios', 'windows', 'browser', 'phone', 'tablet'];
+const PLAT_ORDER = ['android', 'ios', 'quest', 'windows', 'browser', 'phone', 'tablet'];
 const PLAT_ICON = {
   android: '<path d="M5 17a7 7 0 0 1 14 0z"/><path d="M8.2 10.6 6.6 8M15.8 10.6 17.4 8"/><circle cx="9.5" cy="14.2" r=".6"/><circle cx="14.5" cy="14.2" r=".6"/>',
   ios: '<path d="M12 8.2c-1.1-1.4-3.4-1.8-4.8-.4-1.9 1.9-1.3 5.9.6 8.6 1 1.4 2 2.2 3 1.7.8-.4 1.6-.4 2.4 0 1 .5 2-.3 3-1.7 1.9-2.7 2.5-6.7.6-8.6-1.4-1.4-3.7-1-4.8.4z"/><path d="M12 8.2c0-2.1 1.1-3.6 3-4.2"/>',
   windows: '<path d="M4 5h16v14H4zM12 5v14M4 12h16"/>',
   browser: '<path d="M3 5h18v14H3zM3 9h18"/><path d="M6 7h.01M8.5 7h.01"/>',
   phone: '<path d="M8 3h8a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM11 18h2"/>',
+  quest: '<path d="M3 8.5h18v7.5h-6l-1.6-2.2a1.7 1.7 0 0 0-2.8 0L9 16H3z"/><path d="M7 8.5V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.5"/>',
   tablet: '<path d="M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM11 18h2"/>',
 };
 function platIcons(t, g, words = false) {
@@ -1142,7 +1143,7 @@ function playPage(t, g) {
     image: SITE + g.cover,
     genre: c.tags,
     inLanguage: g.languages.map((l) => l.toLowerCase()),
-    gamePlatform: g.platforms.map((x) => ({ browser: 'Web browser', phone: 'Web browser', tablet: 'Web browser', android: 'Android', ios: 'iOS', windows: 'Windows' })[x]).filter((v, i, a) => a.indexOf(v) === i),
+    gamePlatform: g.platforms.map((x) => ({ browser: 'Web browser', phone: 'Web browser', tablet: 'Web browser', android: 'Android', ios: 'iOS', windows: 'Windows', quest: 'Meta Quest' })[x]).filter((v, i, a) => a.indexOf(v) === i),
     applicationCategory: 'Game',
     operatingSystem: 'Any',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
