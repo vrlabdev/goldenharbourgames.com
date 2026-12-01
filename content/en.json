@@ -749,9 +749,9 @@
     "link": "Privacy",
     "title": "Privacy policy",
     "seo_title": "Privacy Policy – Golden Harbour Games",
-    "description": "How Golden Harbour Games handles your data: seven games send anonymous play data, three of them offer an optional Google Play Games sign-in, the rest collect none, and this website sets no cookies.",
-    "date": "2026-11-26",
-    "updated": "Last updated: 26 November 2026",
+    "description": "How Golden Harbour Games handles your data: eight games send anonymous play data, three of them offer an optional Google Play Games sign-in, the rest collect none, and this website sets no cookies.",
+    "date": "2026-12-01",
+    "updated": "Last updated: 1 December 2026",
     "back": "Home",
     "intro": [
       "Golden Harbour Games Pty Ltd is a small game studio in Sydney, Australia. This page explains what we do with your data, which is very little. It covers all our games and apps, wherever you get them (Google Play, the App Store, itch.io, Steam or this website), and the website itself."
@@ -762,7 +762,7 @@
         "list": [
           "Our games need no account. Nothing is required to sign up for or log in to. AeroFire Command: Fire Season, Punch League and JDM Car Lot Tycoon offer an optional Google Play Games sign-in, described below; you can play the whole game without it.",
           "They contain no ads and no advertising tracking.",
-          "Most of our games collect no data at all, Orbital Jump Reloaded on both stores included. The exceptions send anonymous play data, described in the next sections: AeroFire Command: Fire Season and Punch League on Android (the versions from Google Play); the browser versions of Souls & Estates, Gull Chorus, Range Anxiety: Far East, Stick vs Weeds, JDM Car Lot Tycoon, AeroFire Command and Punch League on itch.io; the Android versions of Stick vs Weeds and JDM Car Lot Tycoon; JDM Car Lot Tycoon on iPhone from version 1.0.2; and the Windows versions of Souls & Estates and AeroFire Command. The iPhone versions of Fire Season and Punch League send us nothing and have no Google sign-in, and Punch League from RuStore sends us nothing either.",
+          "Most of our games collect no data at all, Orbital Jump Reloaded on both stores included. The exceptions send anonymous play data, described in the next sections: AeroFire Command: Fire Season and Punch League on Android (the versions from Google Play); the browser versions of Souls & Estates, Gull Chorus, Range Anxiety: Far East, Stick vs Weeds, JDM Car Lot Tycoon, AeroFire Command and Punch League on itch.io; the Android versions of Stick vs Weeds and JDM Car Lot Tycoon; JDM Car Lot Tycoon on iPhone from version 1.0.2; Planetary Government in the browser on itch.io and on Android (from version 0.13); and the Windows versions of Souls & Estates and AeroFire Command. The iPhone versions of Fire Season, Punch League and Planetary Government send us nothing and have no Google sign-in. Punch League from RuStore and the Windows version of Planetary Government send us nothing either.",
           "On iPhone, Fire Season and Orbital Jump Reloaded can post your scores and achievements to Apple’s Game Center, if you are signed in to Game Center on your device. JDM Car Lot Tycoon on iPhone, from version 1.0.3, does the same with achievements only. That goes to Apple, under your own Game Center settings; nothing comes to us.",
           "Game progress is saved on your own device. If you sign in to Google Play Games in Fire Season or Punch League, a copy of your career is also kept in your Google account, as described below. The same goes for your saved games in JDM Car Lot Tycoon on Android. On iPhone, JDM Car Lot Tycoon from version 1.0.3 keeps a copy of your saved games in your own iCloud, also described below. We never hold a copy ourselves."
         ]
@@ -787,12 +787,12 @@
         ]
       },
       {
-        "title": "Anonymous play data in the browser and Windows versions, in Stick vs Weeds and in JDM Car Lot Tycoon",
+        "title": "Anonymous play data in the browser and Windows versions, in Stick vs Weeds, JDM Car Lot Tycoon and Planetary Government",
         "paragraphs": [
-          "The browser versions of Souls & Estates (from version 0.109), Gull Chorus (from 0.7.4), Range Anxiety: Far East (from 0.37), AeroFire Command and Punch League, the Windows versions of Souls & Estates and AeroFire Command, Stick vs Weeds and JDM Car Lot Tycoon in the browser and on Android, and JDM Car Lot Tycoon on iPhone from version 1.0.2, send anonymous play events to Google Analytics, so we can see where new players get stuck and how far games run. For example: the game started, a tutorial step reached, a level, fire, fight, delivery, day or week started or finished and its result, a car sold, the way chosen at a fork in the road, how long a session lasted, the language, the frame rate.",
+          "The browser versions of Souls & Estates (from version 0.109), Gull Chorus (from 0.7.4), Range Anxiety: Far East (from 0.37), AeroFire Command and Punch League, the Windows versions of Souls & Estates and AeroFire Command, Stick vs Weeds and JDM Car Lot Tycoon in the browser and on Android, JDM Car Lot Tycoon on iPhone from version 1.0.2, and Planetary Government in the browser and on Android from version 0.13, send anonymous play events to Google Analytics, so we can see where new players get stuck and how far games run. For example: the game started, a tutorial step reached, a level, fire, fight, delivery, day, week or run started or finished and its result, a car sold, month 5 of a run reached, a tier opened or the full-game offer shown, the buy button pressed and whether the purchase went through, the way chosen at a fork in the road, how long a session lasted, the language, the frame rate.",
           "Each install gets a random ID that the game makes up on first launch and keeps on your device. It is not linked to your name, email address or any account. Nothing you type is sent, and neither are the names you give to people or places in a game. The games set no cookies and send no advertising ID.",
           "Google processes this data for us under the Google Analytics terms and keeps it for up to 14 months. It is not used for advertising, and we do not sell or share it.",
-          "You can turn it off at any time in the game's settings: \"Share anonymous play data\" in Souls & Estates, Gull Chorus and Range Anxiety: Far East, \"SHARE PLAY DATA\" in AeroFire Command and Punch League, and the \"Анонимная статистика\" (anonymous statistics) switch on the title screen of Stick vs Weeds, and \"Share play data\" in JDM Car Lot Tycoon. From then on the game sends nothing."
+          "You can turn it off at any time in the game's settings: \"Share anonymous play data\" in Souls & Estates, Gull Chorus and Range Anxiety: Far East, \"SHARE PLAY DATA\" in AeroFire Command and Punch League, and the \"Анонимная статистика\" (anonymous statistics) switch on the title screen of Stick vs Weeds, \"Share play data\" in JDM Car Lot Tycoon, and DATA (ON / OFF) in the SETTINGS of Planetary Government. From then on the game sends nothing."
         ],
         "links": [
           {
@@ -874,7 +874,7 @@
         "title": "Stores",
         "paragraphs": [
           "Google Play, the App Store, RuStore, itch.io and Steam handle purchases, downloads and installs. What they collect when you buy or install a game is governed by their own privacy policies, not by us.",
-          "Where a game offers an optional purchase, the store you play through handles the payment: the Supporter edition of Fire Season; the shop’s looks in Punch League (outfits and card backs that change nothing in a fight; the Full Career purchase sold from 13 to 24 October 2026 is still restored for those who bought it); the Space Coin packs and the Welcome Bundle in Orbital Jump Reloaded; and the full game in VR Arcade Story. The game only learns whether a purchase went through, so it can give you what you bought. Your payment details never reach us."
+          "Where a game offers an optional purchase, the store you play through handles the payment: the Supporter edition of Fire Season; the shop’s looks in Punch League (outfits and card backs that change nothing in a fight; the Full Career purchase sold from 13 to 24 October 2026 is still restored for those who bought it); the Space Coin packs and the Welcome Bundle in Orbital Jump Reloaded; and the full game in VR Arcade Story and in Planetary Government. The game only learns whether a purchase went through, so it can give you what you bought. Your payment details never reach us."
         ]
       },
       {
