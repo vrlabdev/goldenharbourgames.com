@@ -16,7 +16,8 @@
       "ID",
       "ZH",
       "TR",
-      "TH"
+      "TH",
+      "DE"
     ],
     "embed": 19389548,
     "frame": [
@@ -62,6 +63,7 @@
     "cover": "img/planetary-government.jpg",
     "platforms": [
       "android",
+      "ios",
       "browser",
       "phone"
     ],
@@ -81,7 +83,8 @@
     "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.planetarygovernment",
     "new": true,
     "trailer": "https://www.youtube.com/watch?v=GUQCcvgC9Mo",
-    "trailer_ru": "https://www.youtube.com/watch?v=9KQO1P8_6yQ"
+    "trailer_ru": "https://www.youtube.com/watch?v=9KQO1P8_6yQ",
+    "app_store": "https://apps.apple.com/app/planetary-government/id6841252838"
   },
   {
     "id": "deep-trawl",
@@ -109,6 +112,7 @@
     "platforms": [
       "android",
       "ios",
+      "windows",
       "browser",
       "phone"
     ],
@@ -124,8 +128,8 @@
     "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.greencorner",
     "app_store": "https://apps.apple.com/app/jdm-car-lot-tycoon/id6837887107",
     "new": true,
-    "trailer": "https://www.youtube.com/watch?v=3MLqw2erWdc",
-    "trailer_ru": "https://www.youtube.com/watch?v=Ro-0jnmdXpE",
+    "trailer": "https://www.youtube.com/watch?v=L3Crzugs1G8",
+    "trailer_ru": "https://www.youtube.com/watch?v=j9Jx7mkCn1I",
     "trailer_poster": "img/games/jdm-car-lot-tycoon/trailer_en.jpg",
     "trailer_poster_ru": "img/games/jdm-car-lot-tycoon/trailer_ru.jpg",
     "shorts": "https://www.youtube.com/playlist?list=PLTuTD7ki6z_o"

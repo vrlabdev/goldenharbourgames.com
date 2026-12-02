@@ -1,0 +1,230 @@
+{
+  "slug": "jdm-car-lot-tycoon-december-update",
+  "date": "2026-12-02",
+  "game": "jdm-car-lot-tycoon",
+  "cover": "img/log/jdm-car-lot-tycoon-december-update/trailer_en.jpg",
+  "size": [
+    1280,
+    720
+  ],
+  "en": {
+    "title": "JDM Car Lot Tycoon: land next door, a race box and rivals",
+    "description": "The biggest update to JDM Car Lot Tycoon so far. You can buy the plot next to your lot and open a business on it, keep a box at the Zmeinka circuit and tune cars there, and race rivals for a stake. There is a new trailer too.",
+    "body": [
+      {
+        "p": "[JDM Car Lot Tycoon](https://goldenharbourgames.com/play/jdm-car-lot-tycoon/) came out in the stores on 24 November as a game about one thing: buying used Japanese cars and selling them from a lot in Vladivostok. In the nine days since then it has grown sideways. The lot has neighbours you can buy out, the circuit on the hill has a box with your name on it, and there are people up there who want to race you for money."
+      },
+      {
+        "video": "https://www.youtube.com/watch?v=L3Crzugs1G8",
+        "poster": "img/log/jdm-car-lot-tycoon-december-update/trailer_en.jpg",
+        "alt": "The update trailer, 1 min 43 s"
+      },
+      {
+        "h": "Land next door"
+      },
+      {
+        "p": "Every lot now has three plots beside it that belong to somebody else: the service yard to the east, a strip up the hill and a breaker to the west. When you have the money you walk over, agree a price and choose what opens there. Your men take the old fence down the same day."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/1_fence.jpg",
+        "alt": "The neighbour's fence coming down after the plot is bought"
+      },
+      {
+        "p": "Each plot earns in its own way. The service yard (wash, tyres, mechanic, electrician, body shop) does your own cars at cost with no queue, and cars from the street pay you. Each box can get a second gate, a lift and a crane. The row of mopeds and motorbikes runs itself: sailors top up the deck with small Japanese scooters, your men sell them through the week, and the profit comes as one line on Sunday. The parts yard brings in front cuts from Japan and breaks the cars of yours that are past saving. And your own customs broker pays the port fees himself."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/2_service.jpg",
+        "alt": "A service box on the new land, with its own gate"
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/3_lot.jpg",
+        "alt": "A lot in 1996 with every plot around it bought and built"
+      },
+      {
+        "h": "A box at the Zmeinka"
+      },
+      {
+        "p": "The Zmeinka is the real kart and drift circuit above Vladivostok, and since late November any car from your lot can go there for a timed lap. Now you can keep a box by the start line, and it stays yours when you move to a bigger lot. It grows through three levels and holds six stations: a lift for suspension and brakes, a bench for the gearbox and diff, wheels and tyres, a crane for engine work and swaps, a body corner, and a laptop for the last setup. You pick a car, then a station; the work takes from half a day to a few days, and costs money."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/4_box.jpg",
+        "alt": "The box at its third level, by the start line"
+      },
+      {
+        "p": "The lap itself is still the one from [the last devlog](https://goldenharbourgames.com/log/jdm-car-lot-tycoon-zmeinka-brake-only/): the car steers, you brake, and a drift held in the green part of the gauge is faster than a tidy line."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/5_drift.jpg",
+        "alt": "Holding a drift through the hairpin"
+      },
+      {
+        "h": "Rivals"
+      },
+      {
+        "p": "Driving alone against a clock was a start. There are now six regulars at the circuit, each with a car and a best time: Vitya, Seryoga, Lyosha, Tolik, Oksana and Roma. You can call one of them out for a duel over two laps, for fun or for a stake. From the second lot the stakes are real money, and there is a club race of four over three laps with an entry fee and prizes for the first three. Sometimes one of them invites you. If you give up halfway, the stake is gone."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/6_duel_card.jpg",
+        "alt": "The start card: alone, a duel or a race, and the stake"
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/8_club_result.jpg",
+        "alt": "First place in a club race of four"
+      },
+      {
+        "p": "Land, the box and solo laps are in the game on Google Play, on the App Store and in the browser now. Duels and club races are in the open beta on Google Play first, and come to the stores after a few more days of testing."
+      },
+      {
+        "h": "Three cards to share"
+      },
+      {
+        "p": "The share card used to show your lot and a rank. Now there are three, with a switch between them: one for the lot, one for your own place on the bay, with what you have spent on yourself and the manuals on your shelf, and one for the box, with the cars you race and what you have won. These are in the open beta too."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/9_share.jpg",
+        "alt": "The home card: a dacha by the water, paid for by selling cars",
+        "size": [
+          960,
+          840
+        ]
+      },
+      {
+        "h": "Smaller things"
+      },
+      {
+        "list": [
+          "A repeat key on a sailor's line orders the same cars again, so you do not have the same talk every week.",
+          "People looking for work now stand at the gate for two days and carry a green plate with their trade. Tap one to talk; a no is final for that week.",
+          "One tap on a notice at the top opens what it is about, and then it goes away.",
+          "The Zmeinka map and the lot's close-up views no longer twitch when a card opens."
+        ]
+      },
+      {
+        "h": "What comes next"
+      },
+      {
+        "p": "Two more places to drive are planned. Mud runs on Shchitovaya, for the jeeps and vans that have no business on a circuit. And a night run down the Shamora road, which is not exactly legal."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/10_night.jpg",
+        "alt": "Night on the lot: the kind of hour the Shamora run will start at"
+      },
+      {
+        "h": "Thank you"
+      },
+      {
+        "p": "You started buying the game. We take that as trust in the game and in us, and we will keep building it. It is in active development: tell us what felt wrong and what you want more of at contact@goldenharbourgames.com, or in the comments on the [itch.io page](https://goldenharbourgames.itch.io/green-corner)."
+      }
+    ]
+  },
+  "ru": {
+    "title": "«Правый руль: Зелёный угол»: земля по соседству, свой бокс и соперники",
+    "description": "Самое большое обновление «Правого руля» на сегодня. Можно выкупить участок рядом с площадкой и открыть на нём дело, держать бокс на Змеинке и готовить там машины, гоняться с соперниками на деньги. И новый трейлер.",
+    "body": [
+      {
+        "p": "[«Правый руль: Зелёный угол»](https://goldenharbourgames.com/ru/play/jdm-car-lot-tycoon/) вышел в магазинах 24 ноября как игра про одно: покупать подержанные японки и продавать их с площадки во Владивостоке. За девять дней игра выросла вширь. У площадки появились соседи, которых можно выкупить, на трассе на сопке стоит ваш бокс, а там наверху есть люди, которые хотят гоняться с вами на деньги."
+      },
+      {
+        "video": "https://www.youtube.com/watch?v=j9Jx7mkCn1I",
+        "poster": "img/log/jdm-car-lot-tycoon-december-update/trailer_ru.jpg",
+        "alt": "Трейлер обновления, 1 мин 43 с"
+      },
+      {
+        "h": "Земля по соседству"
+      },
+      {
+        "p": "Рядом с каждой площадкой теперь три чужих участка: сервис к востоку, полоса выше по сопке и разборка к западу. Когда появятся деньги, вы идёте к соседу, договариваетесь о цене и выбираете, что там откроется. Старый забор ваши люди снимают в тот же день."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/1_fence.jpg",
+        "alt": "Забор соседа снимают после покупки участка"
+      },
+      {
+        "p": "Каждый участок зарабатывает по-своему. Сервис (мойка, шиномонтаж, механик, электрик, кузовной) делает ваши машины по себестоимости и без очереди, а машины с улицы платят вам. Каждому боксу можно поставить вторые ворота, подъёмник и кран. Ряд мопедов и мотоциклов работает сам: моряки добивают палубу маленькими японскими скутерами, ваши ребята продают их всю неделю, а прибыль приходит одной строкой в воскресенье. Разборка возит из Японии ноускаты и разбирает ваши машины, которые уже не спасти. А свой таможенный брокер сам платит портовые сборы."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/2_service.jpg",
+        "alt": "Бокс сервиса на новой земле, со своими воротами"
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/3_lot.jpg",
+        "alt": "Площадка в 1996 году: все участки вокруг выкуплены и застроены"
+      },
+      {
+        "h": "Бокс на Змеинке"
+      },
+      {
+        "p": "Змеинка это настоящий картодром и дрифт-трасса над Владивостоком, и с конца ноября любую машину с площадки можно вывезти туда на круг на время. Теперь у стартовой прямой можно держать свой бокс, и при переезде на площадку побольше он остаётся вашим. Он растёт в три уровня, и в нём шесть постов: подъёмник для подвески и тормозов, верстак для коробки и дифференциала, колёса и резина, кран для мотора и свапов, кузовной угол и ноутбук для последней настройки. Выбираете машину, потом пост; работа занимает от половины дня до нескольких дней и стоит денег."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/4_box.jpg",
+        "alt": "Бокс третьего уровня у стартовой прямой"
+      },
+      {
+        "p": "Сам круг остался таким, как в [прошлом девлоге](https://goldenharbourgames.com/ru/log/jdm-car-lot-tycoon-zmeinka-brake-only/): машина рулит сама, вы тормозите, и занос в зелёной части шкалы быстрее аккуратной траектории."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/5_drift.jpg",
+        "alt": "Занос в шпильке"
+      },
+      {
+        "h": "Соперники"
+      },
+      {
+        "p": "Ездить одному на время было началом. Теперь на трассе шесть завсегдатаев, у каждого своя машина и лучшее время: Витя, Серёга, Лёша, Толик, Оксана и Рома. Любого можно вызвать на дуэль в два круга, просто так или на ставку. Со второй площадки ставки настоящие, деньгами, и появляется клубная гонка на четверых в три круга: взнос на входе и призы первым трём. Иногда зовут вас. Если сойти на половине, ставка пропадает."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/6_duel_card.jpg",
+        "alt": "Карточка старта: один, дуэль или гонка, и ставка"
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/8_club_result.jpg",
+        "alt": "Первое место в клубной гонке на четверых"
+      },
+      {
+        "p": "Земля, бокс и круги в одиночку уже есть в игре в Google Play, в App Store и в браузере. Дуэли и клубные гонки сначала идут в открытой бете в Google Play, а в магазины придут через несколько дней проверки."
+      },
+      {
+        "h": "Три карточки, чтобы поделиться"
+      },
+      {
+        "p": "Раньше карточка показывала площадку и звание. Теперь их три, и между ними можно переключаться: одна про площадку, вторая про ваш дом на заливе, с тем, сколько вы потратили на себя, и с мануалами на полке, третья про бокс, с машинами, на которых вы гоняетесь, и с выигранным. Они тоже пока в открытой бете."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/9_share.jpg",
+        "alt": "Карточка дома: дача у воды, вся с продажи машин",
+        "size": [
+          960,
+          840
+        ]
+      },
+      {
+        "h": "Мелочи"
+      },
+      {
+        "list": [
+          "Клавиша повтора в строке моряка заказывает те же машины ещё раз, и один и тот же разговор не надо вести каждую неделю.",
+          "Те, кто ищет работу, теперь стоят у ворот два дня и держат зелёную табличку со своим ремеслом. Нажмите на человека, чтобы поговорить; отказ на этой неделе окончательный.",
+          "Одно нажатие на уведомление сверху открывает, о чём оно, и потом оно уходит.",
+          "Карта Змеинки и крупные виды площадки больше не дёргаются, когда открывается карточка."
+        ]
+      },
+      {
+        "h": "Что дальше"
+      },
+      {
+        "p": "В планах ещё два места, где ездить. Грязь на Щитовой, для джипов и микроавтобусов, которым на трассе делать нечего. И ночной заезд по шаморской трассе, не совсем законный."
+      },
+      {
+        "img": "img/log/jdm-car-lot-tycoon-december-update/10_night.jpg",
+        "alt": "Ночь на площадке: в такой час будет стартовать заезд на Шамору"
+      },
+      {
+        "h": "Спасибо"
+      },
+      {
+        "p": "Вы начали покупать игру. Для нас это доверие к игре и к нам, и мы будем строить её дальше. Игра в активной разработке: напишите, что показалось не так и чего хочется больше, на contact@goldenharbourgames.com или в комментариях на [странице itch.io](https://goldenharbourgames.itch.io/green-corner)."
+      }
+    ]
+  }
+}
