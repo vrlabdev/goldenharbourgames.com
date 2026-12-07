@@ -26,7 +26,7 @@
   "switch_label": "Language",
   "hero": {
     "title": "Games from two harbours",
-    "lede": "A small studio in Vladivostok and Sydney. Seven of our games are on Google Play or the App Store, and every one plays free in your browser.",
+    "lede": "A small studio in Vladivostok and Sydney. Seven of our games are on Google Play and the App Store, and nearly all of them play free in your browser.",
     "button": "See the games",
     "play": "Play Fire Season"
   },
@@ -139,7 +139,7 @@
         "18+"
       ],
       "seo_title": "Stick vs. Weeds – an 18+ comedy slasher about a kid, a stick and nettles",
-      "seo_description": "Summer 1985, a small Soviet town, an eight-year-old with a stick and a mouth he got from his dad. Draw a line, the stick follows, the nettles fall. An early build in Russian, 18+, free in your browser, as an Android APK and on the App Store.",
+      "seo_description": "Summer 1985, a small Soviet town, an eight-year-old with a stick and a mouth he got from his dad. Draw a line, the stick follows, the nettles fall. An early build in Russian, 18+, free in your browser, on Google Play and on the App Store.",
       "intro": [
         "Seryoga leaves the yard \"not far\" and keeps going. Between him and the river stands everything that stings, snags and gets in your face: nettles, burdock, thistle and, behind the boiler house, hogweed three metres tall. Draw a line with your finger and he swings from the shoulder.",
         "He also never shuts up. He repeats everything he has heard from his dad, his grandad and uncle Tolya, and understands none of it: \"Dad says they screw him at work. Strange. I thought he was a lathe operator.\""
@@ -167,7 +167,7 @@
         {
           "title": "Where to play",
           "paragraphs": [
-            "Here in the browser, with a mouse or a finger, in a wide window or fullscreen; on a phone, turn it sideways. Better with sound. On Android the APK from the itch.io page runs noticeably smoother than the browser. On iPhone it is on the App Store.",
+            "Here in the browser, with a mouse or a finger, in a wide window or fullscreen; on a phone, turn it sideways. Better with sound. On Android it is on Google Play, and on iPhone on the App Store; both run smoother than the browser.",
             "An early build: the year 1985 is in. The plan is for Seryoga to grow up through 1990, 1995 and 2000 in the same town, with different sticks and different problems. The voices, music, pictures and code were made with AI tools; the idea and the sense of humour were not."
           ]
         }
@@ -526,7 +526,7 @@
             "Seven lots from 1992 to 2008, through the 1998 crash and every change of the rules.",
             "Land next door: buy out the service yard, the moped row and the parts yard, and hire your own customs broker.",
             "A box of your own at the Zmeinka circuit, with three levels and six stations, and timed drift laps in any car from your lot.",
-            "Rivals at the circuit: duels for a stake and a club race of four. These are in the open beta on Google Play first.",
+            "Rivals at the circuit: duels for a stake and a club race of four.",
             "A place of your own on the Amur Bay shore that fills up over the years, a shelf for every manual you collect, and cards of your lot, home and box to share."
           ]
         },
@@ -680,7 +680,183 @@
           "title": "Where to play",
           "paragraphs": [
             "On a Meta Quest 3 with the APK from the itch.io page (install it with SideQuest or adb), or on PC VR with the zip (Quest Link, Air Link or SteamVR). Here in the browser there is a flat mode: click and drag the hand, scroll to zoom. It shows the game, but the game is made for a headset.",
-            "A very early build, in English. Most of it is checked by automated tests far more than by people in headsets, so tell us what feels wrong on the deck."
+            "An early build, in English and Russian. Version 0.10 came from what the first players told us: a first catch taught step by step, the Marine Codex, work gloves whose fingers move, and two more vessels and two more planets. It is played in a Quest 3; the PC VR build has not been tried in a headset yet. Tell us what feels wrong on the deck."
+          ]
+        }
+      ]
+    },
+    "kosynka": {
+      "title": "Kosynka",
+      "text": "Classic Klondike solitaire where four fairy-tale kingdoms wake up as you play: fire, ice, the dead and the living forest. Each one takes over the table with a scene of its own and turns your cards into its deck.",
+      "tags": [
+        "Solitaire",
+        "Card game"
+      ],
+      "seo_title": "Kosynka – Klondike solitaire with four fairy-tale kingdoms, free in your browser",
+      "seo_description": "Classic Klondike with four magic kingdoms: good moves fill a gauge, and fire, ice, the dead and the living forest wake up in a new order every deal, each with a card scene and a 52-card deck of its own. Free in your browser, in Russian and English.",
+      "intro": [
+        "The rules are the Klondike you know: seven columns, build down in alternating colours, and send every card up to the foundations by suit. Good moves fill a gauge on the table. When it is full, one of the kingdoms wakes up, plays its own card scene and turns your cards into its own deck.",
+        "The order is new in every deal. Any of the four can wake at any point, and each new kingdom overpowers the one before it. Each has a full 52-card deck of its own."
+      ],
+      "shots": [
+        {
+          "src": "img/games/kosynka/shot_1.jpg",
+          "alt": "The King of Spades turns into the fire king, and a wall of flame comes up the table."
+        },
+        {
+          "src": "img/games/kosynka/shot_2.jpg",
+          "alt": "The Queen of Diamonds becomes the ice queen with her polar owl."
+        },
+        {
+          "src": "img/games/kosynka/shot_3.jpg",
+          "alt": "The Jack of Spades turns into the Prince of Death, with a ghost raven circling him."
+        },
+        {
+          "src": "img/games/kosynka/shot_4.jpg",
+          "alt": "The forest wave: animals run down the table and every card turns into the forest deck."
+        }
+      ],
+      "sections": [
+        {
+          "title": "Four kingdoms",
+          "list": [
+            "Fire. The King of Spades turns into the fire king, the Firebird flies in, and a wave of fire sweeps the table and leaves the fire deck behind.",
+            "Ice. The Queen of Diamonds becomes the ice queen with her polar owl. Frost cracks across the table and every card turns to ice.",
+            "The dead. The Jack of Spades comes alive and turns into the Prince of Death in front of you. A wave of black mist and emerald souls turns your cards into the death deck.",
+            "The forest. The King of Clubs strikes the floor with his staff and becomes the Forest King. The Leshy, a mischievous forest spirit, climbs out of the roots to help him, and a green wave with a stampede of animals turns every card into the forest deck."
+          ]
+        },
+        {
+          "title": "How to play",
+          "list": [
+            "Drag a card to move it, or click it and then click where it goes. Double-click and the game picks the move.",
+            "Four difficulties: Easy (deals that can be won, one card per draw, hints), Normal, Hard (three cards per draw) and Incredible (three cards, three passes, no hints).",
+            "The game starts in Russian. For English, open Настройки (Settings) and change Язык (Language). The voices are in Russian."
+          ]
+        },
+        {
+          "title": "Where to play",
+          "paragraphs": [
+            "Here in your browser, or on itch.io. The first load is about 200 MB, so give it a moment. Fullscreen works best.",
+            "Kosynka is in active development: we change it step by step, and every new version goes up as soon as it is ready. The card art, scenes and voices are made with AI tools."
+          ]
+        }
+      ]
+    },
+    "four-kingdoms-solitaire": {
+      "title": "Four Kingdoms Solitaire",
+      "text": "Klondike on a painted table. Every card you turn face up puts a 3D building in a little village above its column, and four kingdoms (Fire, Ice, the Dead and Life) lay siege to the villages.",
+      "tags": [
+        "Solitaire",
+        "Card game"
+      ],
+      "seo_title": "Four Kingdoms Solitaire – Klondike where your cards build villages under siege, free in your browser",
+      "seo_description": "Klondike solitaire with a village above every column: each face-up card raises its own 3D building, a full run builds a walled town, and Fire, Ice, the Dead and Life lay siege with dragons, wolves and the walking dead. Free in your browser on a PC, English and Russian.",
+      "intro": [
+        "The cards are a real deck, painted in an old Russian folk style, and the rules are the Klondike you know: seven columns, four seals, draw one or three. What is new is the row of villages above the columns, with misty mountains behind them.",
+        "Every face-up card puts its own building in its column’s village, each rank on its own plot: the king a kremlin in the middle, the queen an enchantress’s tower, the jack a fort, and so on down to a hut and a well. A whole run from king to ace completes the town, and walls go up around it. Face-down cards are hills at the back. Move a run of cards and its buildings move to the other village."
+      ],
+      "shots": [
+        {
+          "src": "img/games/four-kingdoms-solitaire/shot_1.jpg",
+          "alt": "Seven villages above seven columns, with the four seals on top."
+        },
+        {
+          "src": "img/games/four-kingdoms-solitaire/shot_2.jpg",
+          "alt": "Fire lays siege: the dragon dives and the roofs burn."
+        },
+        {
+          "src": "img/games/four-kingdoms-solitaire/shot_3.jpg",
+          "alt": "Ice lays siege: snow blows across the table and the villages go white."
+        },
+        {
+          "src": "img/games/four-kingdoms-solitaire/shot_4.jpg",
+          "alt": "A full run from king to ace: the town is complete and the walls go up."
+        }
+      ],
+      "sections": [
+        {
+          "title": "Four kingdoms",
+          "list": [
+            "The aces belong to four kingdoms: Ice for spades, Life for hearts, Fire for diamonds and the Dead for clubs. Whichever has the most cards on its seal lays siege to the table.",
+            "Fire brings a wall of flame and a dragon that sets the roofs alight. Ice brings wolves, a blizzard spirit and snow. The Dead climb out of the hills and the buildings rot. Life sends the leshy, and vines grow over the walls.",
+            "The villages fight back: the fort’s archers shoot, the enchantress raises a shield, villagers carry water to the fires. Put a card on the besieger’s seal and it strikes.",
+            "Win the deal and it goes on your realm map, where you can play it again."
+          ]
+        },
+        {
+          "title": "Controls",
+          "list": [
+            "Drag cards, or click one to move it where it fits. Double-click sends a card to its seal. Right-click sends everything that is safe to the seals.",
+            "Space draws, Ctrl+Z undoes, H gives a hint, F2 deals again, M opens the realm map.",
+            "Settings: siege effects Full, Light or Off; draw one or three; English and Russian."
+          ]
+        },
+        {
+          "title": "Where to play",
+          "paragraphs": [
+            "On a computer, in your browser, here or on itch.io. Best in fullscreen.",
+            "Still being built, in the open. The first demo did not look right, so we rebuilt the whole table, and new versions keep going up as they are ready. Tell us what you think of the villages and the sieges."
+          ]
+        }
+      ]
+    },
+    "green-corner-rpg": {
+      "title": "Green Corner RPG",
+      "text": "Vladivostok, 1991. Sail to Japan as a young sailor, haggle for a car, fight your way out of the port and sell it on the Green Corner market. A 3D role-playing game in the world of JDM Car Lot Tycoon, drawn like a graphic novel. Early, in a closed test.",
+      "tags": [
+        "RPG",
+        "Action",
+        "Driving"
+      ],
+      "seo_title": "Green Corner RPG – a 3D role-playing game about the JDM car trade in 1990s Vladivostok",
+      "seo_description": "Vladivostok, 1991: a sailor brings his first Japanese car home, gets it through the port and sells it on the Green Corner market. A 3D role-playing game in the world of JDM Car Lot Tycoon, in a graphic-novel look. PC first, English and Russian. In a closed test.",
+      "intro": [
+        "You are one of four cousins, from Artyom, Neibuta, Churkin or Vtoraya Rechka, and where you grew up gives you your first perks. In autumn 1991 your uncle puts you on a cargo ship to Japan. The talks with the crew on the way decide what kind of man you are.",
+        "In Japan you look a car over and haggle for it in a yard, ship it home, get it through the port gate, drive it up the hill and sell it on the market. That is the part you can play today. The whole story runs to 2008: a lot of your own, rival lots, gangs, police and races."
+      ],
+      "shots": [
+        {
+          "src": "img/games/green-corner-rpg/shot_1.jpg",
+          "alt": "The Green Corner market on the hill: rows of cars, and buyers walking between them."
+        },
+        {
+          "src": "img/games/green-corner-rpg/shot_2.jpg",
+          "alt": "A fight at the Vladivostok port gate over a car just off the ship."
+        },
+        {
+          "src": "img/games/green-corner-rpg/shot_3.jpg",
+          "alt": "Haggling with Mr Sato in a Japanese yard."
+        },
+        {
+          "src": "img/games/green-corner-rpg/shot_4.jpg",
+          "alt": "The drive up to the Green Corner along the bay."
+        },
+        {
+          "src": "img/games/green-corner-rpg/shot_5.jpg",
+          "alt": "Autumn 1991, on the deck of a cargo ship bound for Japan."
+        },
+        {
+          "src": "img/games/green-corner-rpg/shot_6.jpg",
+          "alt": "Behind the wheel, in first person."
+        }
+      ],
+      "sections": [
+        {
+          "title": "What is in it today",
+          "list": [
+            "The first car, from start to finish: the ship out, a yard in Japan, the ship back, the port, the drive and the market.",
+            "First person by default, with a switch to third person.",
+            "Talks with choices, haggling you can read, and a car inspection with the bonnet up.",
+            "Short, rough fights. Nobody dies here: a fight ends in a knockout, and the worst case is hospital.",
+            "A drive up to the market with a police stop on the way. English and Russian."
+          ]
+        },
+        {
+          "title": "How to play it",
+          "paragraphs": [
+            "It is in a closed test on itch.io while we build it, and it plays in the browser. It is made for PC first. If you want in, write to us.",
+            "Very early: the people, the cars and the ship are all being rebuilt right now. The models, code, music and voices are made with AI tools; the design and the story come from people."
           ]
         }
       ]
@@ -706,14 +882,14 @@
       "When you tell us something is wrong, we fix it. The harbour log on the home page is where you can see it happen.",
       "We tell you what is made by a machine and what is made by a person. Always."
     ],
-    "letter_title": "How it is going (2 December 2026)",
+    "letter_title": "How it is going (7 December 2026)",
     "letter": [
-      "Better than a week ago. Fourteen games are in port now. Six are on Google Play: Fire Season, Punch League, Orbital Jump Reloaded, JDM Car Lot Tycoon, VR Arcade Story and Planetary Government. Seven are on the App Store, where Planetary Government arrived on 1 December.",
-      "The numbers are still small. Our YouTube channel has passed forty-six thousand views across more than a hundred and eighty films, most of them short ones about what we changed in a game and why.",
-      "People have started buying JDM Car Lot Tycoon. We take that as trust in the game and in us, and we keep building it.",
-      "Two new games started last week and are already playable. Planetary Government is a card game about a rogue AI that takes the world through its undersea cables; it went from a first prototype to Google Play in four days, with bots playing it after every change. DEEP TRAWL is a VR trawler for the Meta Quest 3, and it also runs in a browser with a mouse for anyone without a headset. The devlogs tell how both were built, and what broke on the way.",
-      "What is not working yet: being found. Fourteen good small games nobody has heard of are still fourteen games nobody has heard of. So we keep posting, answer every comment and write pages like this one for the people who care how games get made.",
-      "Next: JDM Car Lot Tycoon has just had its biggest update (land next door, a race box, rivals at the circuit), and mud runs and a night road come after it; Pirates of the Japan Sea waits for the Epic Games Store with its free demo ready; DEEP TRAWL needs long hours in a real headset; Vladivostok Fortress is being rebuilt as a game about building the fortress and the life of the engineer who builds it; and the first human artist gets hired the month a game pays for one."
+      "Seventeen games are in port now. Seven of them are on both Google Play and the App Store: Fire Season, Punch League, Orbital Jump Reloaded, JDM Car Lot Tycoon, VR Arcade Story, Stick vs. Weeds and Planetary Government. Stick vs. Weeds reached Google Play this week.",
+      "Three new ones started this week. Kosynka is classic Klondike where four fairy-tale kingdoms wake up as you play. Four Kingdoms Solitaire grew out of it: the same cards, but every column builds a little 3D village and the kingdoms lay siege to it. Its first demo did not look right, so we rebuilt the table, and it has changed almost daily since. Green Corner RPG takes the world of JDM Car Lot Tycoon into 3D: Vladivostok in 1991, and a sailor bringing his first car home from Japan. It is in a closed test.",
+      "JDM Car Lot Tycoon got four new roads, a racing career and an office at the port, and we started a contest for your stories about the 90s car trade. People keep buying it, and we take that as trust.",
+      "The numbers are still small. The channel has passed fifty thousand views across nearly two hundred films, most of them short ones about what we changed in a game and why.",
+      "What is not working yet: being found. Seventeen good small games nobody has heard of are still seventeen games nobody has heard of. So we keep posting, answer every comment and write pages like this one for the people who care how games get made.",
+      "Next: Green Corner RPG gets real people, better cars and a whole ship; Pirates of the Japan Sea waits for the Epic Games Store with its free demo ready; DEEP TRAWL keeps growing from what players say in the headset; Vladivostok Fortress is being rebuilt as a game about building the fortress and the life of the engineer who builds it; and the first human artist gets hired the month a game pays for one."
     ]
   },
   "contact": {
@@ -746,7 +922,12 @@
     "more": "More games",
     "frame_title": "{game}, playing in the page",
     "google_play": "Get it on Google Play",
-    "app_store": "Download on the App Store"
+    "app_store": "Download on the App Store",
+    "closed_title": "Closed test.",
+    "closed_note": "This one is not public yet: we are playing early builds with a few testers while we make it.",
+    "closed_button": "Ask to join the test",
+    "closed_subject": "Test: {game}",
+    "closed_bar": "In a closed test on itch.io. Made for PC first."
   },
   "seo_title": "Golden Harbour Games – indie games from Vladivostok & Sydney: Android and iPhone games, free browser games",
   "privacy": {
@@ -1415,5 +1596,6 @@
     "copy": "Copy the message",
     "copied": "Copied. Paste it into a new email to contact@goldenharbourgames.com and send it."
   },
-  "lang_count": "{n} languages"
+  "lang_count": "{n} languages",
+  "about_game": "About the game"
 }

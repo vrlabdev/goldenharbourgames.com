@@ -113,7 +113,7 @@ for (const t of langs) {
   for (const e of log) if (!e[t.lang]) throw new Error(`content/log.json: the entry of ${e.date} has no "${t.lang}" text`);
   for (const g of games) {
     if (!t.games[g.id]) throw new Error(`content/${t.lang}.json has no text for the game "${g.id}"`);
-    if (!g.embed || !g.frame) throw new Error(`content/games.json: "${g.id}" needs "embed" (its itch html5 upload) and "frame" [w, h]`);
+    if (!g.frame || (!g.embed && !g.closed)) throw new Error(`content/games.json: "${g.id}" needs "embed" (its itch html5 upload, or "closed": true for a closed test) and "frame" [w, h]`);
   }
 }
 
@@ -221,6 +221,7 @@ ${b.text.map((x) => `      <p>${esc(x)}</p>`).join('\n')}
 // An experiment's thread on the forum (GitHub Discussions), or the forum itself until it has one.
 const threadUrl = (x) => (x.thread ? `${lab.forum.url}/${x.thread}` : lab.forum.url);
 // itch's own page for one upload: the newest build pushed to that channel, made to sit in a frame.
+const goLabel = (t, g) => (g.embed ? t.play_here : t.about_game);
 const embedUrl = (g) => `https://itch.io/embed-upload/${g.embed}?color=0b1626`;
 
 // Everything but the <main>: head, header, footer, the language offer. `sub` is the page's path
@@ -712,11 +713,11 @@ function page(t) {
           <a class="ring-cover" href="${playPath(g)}" tabindex="-1" draggable="false"><img src="${up}${g.cover}" alt="${esc(c.title)}" width="630" height="500" draggable="false"${i === 0 ? ' fetchpriority="high"' : ' decoding="async"'}>${g.clip ? `<video class="ring-clip" data-src="${up}${g.clip}" muted loop playsinline preload="none" aria-hidden="true" disablepictureinpicture></video>` : ''}</a>
           <div class="ring-body">
             <p class="kind">${badge}${c.tags.map(esc).join(', ')}</p>
-            <h3>${esc(c.title)}</h3>${c.aka ? `\n            <p class="aka">${esc(c.aka)}</p>` : ''}
+            <h3><a class="ring-title" href="${playPath(g)}" draggable="false">${esc(c.title)}</a></h3>${c.aka ? `\n            <p class="aka">${esc(c.aka)}</p>` : ''}
             <p class="text">${esc(c.text)}</p>
             <p class="meta"><span class="plats" aria-label="${esc(t.plays_label)}">${platIcons(t, g)}</span><span class="langs-n" title="${esc(t.languages_label)}: ${g.languages.join(', ')}">${esc(langLine(t, g))}</span></p>
             <p class="card-actions">
-              <a class="play button" href="${playPath(g)}">${esc(t.play_here)} <span aria-hidden="true">→</span></a>
+              <a class="play button" href="${playPath(g)}">${esc(goLabel(t, g))} <span aria-hidden="true">→</span></a>
               ${g.google_play ? `<a class="itch-link" href="${playLink(g, 'home')}">${esc(t.google_play)} <span aria-hidden="true">↗</span></a>
               ` : ''}${g.app_store ? `<a class="itch-link" href="${g.app_store}">${esc(t.app_store)} <span aria-hidden="true">↗</span></a>
               ` : ''}${g.rustore && t.rustore ? `<a class="itch-link" href="${g.rustore}">${esc(t.rustore)} <span aria-hidden="true">↗</span></a>
@@ -940,7 +941,8 @@ ${v.views >= 100 ? `        <p class="video-views">${esc(t.videos.views.replace(
   scene.addEventListener('click', function (e) {
     if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; return; }
     var c = e.target.closest('.ring-card');
-    if (c && !c.classList.contains('is-front')) { e.preventDefault(); e.stopPropagation(); to(cards.indexOf(c)); }
+    if (c && !c.classList.contains('is-front')) { e.preventDefault(); e.stopPropagation(); to(cards.indexOf(c)); return; }
+    if (c && !e.target.closest('a, button, video')) { var l = c.querySelector('.ring-title'); if (l) location.href = l.href; }
   }, true);
   prev.addEventListener('click', function () { go(-1); });
   next.addEventListener('click', function () { go(1); });
@@ -1167,7 +1169,11 @@ function playPage(t, g) {
       <h1>${esc(c.title)}</h1>${aka}
     </div>
 
-    <div data-game="${g.id}" class="stage${portrait ? ' portrait' : ''}" style="--fw: ${fw}; --fh: ${fh}" data-embed="${embedUrl(g)}" data-title="${esc(p.frame_title.replace('{game}', c.title))}">
+${g.closed ? `    <div data-game="${g.id}" class="closed-stage" style="--fw: ${fw}; --fh: ${fh}">
+      <img class="closed-cover" src="${up}${g.cover}" alt="" width="630" height="500">
+      <p class="closed-note"><strong>${esc(p.closed_title)}</strong> ${esc(p.closed_note)} <a class="button" href="mailto:contact@goldenharbourgames.com?subject=${encodeURIComponent(p.closed_subject.replace('{game}', c.title))}">${esc(p.closed_button)}</a></p>
+    </div>
+` : `    <div data-game="${g.id}" class="stage${portrait ? ' portrait' : ''}" style="--fw: ${fw}; --fh: ${fh}" data-embed="${embedUrl(g)}" data-title="${esc(p.frame_title.replace('{game}', c.title))}">
       <img class="stage-cover" src="${up}${g.cover}" alt="" width="630" height="500">${g.clip ? `
       <video class="stage-cover stage-clip" data-src="${up}${g.clip}" muted loop playsinline preload="none" aria-hidden="true" disablepictureinpicture></video>` : ''}
       <button type="button" class="stage-start">
@@ -1177,9 +1183,9 @@ function playPage(t, g) {
       <div class="stage-frame"></div>
       <button type="button" class="stage-close" aria-label="${esc(p.close)}" hidden>&times;</button>
     </div>
-
+`}
     <div class="stage-bar">
-      <p class="stage-note">${note}</p>
+      <p class="stage-note">${g.closed ? esc(p.closed_bar) : note}</p>
       <p class="stage-links">
         <button type="button" class="stage-full" hidden>
           <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
@@ -1237,7 +1243,7 @@ ${gamePosts.map((x) => postCard(t, x, up, up + t.path)).join('\n')}
 ${others.map((o) => `      <a class="more-card" href="${up}${t.path}${playPath(o)}">
         <img src="${up}${o.cover}" alt="" width="630" height="500" loading="lazy">
         <span class="more-title">${esc(t.games[o.id].title)}</span>
-        <span class="more-go">${esc(t.play_here)} <span aria-hidden="true">→</span></span>
+        <span class="more-go">${esc(goLabel(t, o))} <span aria-hidden="true">→</span></span>
       </a>`).join('\n')}
     </div>
   </section>

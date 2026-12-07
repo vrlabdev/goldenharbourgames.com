@@ -1,10 +1,52 @@
 [
   {
     "date": "2026-12-07",
+    "game": "green-corner-rpg",
+    "en": "A new game, in a closed test: Green Corner RPG, a 3D role-playing game in the world of JDM Car Lot Tycoon. Vladivostok, 1991: sail to Japan, bring a car home, get it through the port and sell it on the market.",
+    "ru": "Новая игра в закрытом тесте: «РПГ про Зелёный угол», ролевая игра в 3D в мире «Правого руля». Владивосток, 1991: сходить в Японию, привезти машину, пройти порт и продать её на рынке."
+  },
+  {
+    "date": "2026-12-07",
+    "game": "four-kingdoms-solitaire",
+    "en": "Four Kingdoms Solitaire 0.9: the besiegers are on the table now (a dragon, wolves, the dead and the leshy), the villages fight back, and the land takes the snow, the ash and the vines.",
+    "ru": "Four Kingdoms Solitaire 0.9: осаждающие вышли на стол (дракон, волки, мертвецы и леший), деревни отбиваются, а земля покрывается снегом, пеплом и лозой."
+  },
+  {
+    "date": "2026-12-07",
+    "game": "kosynka",
+    "en": "Kosynka gets its fourth kingdom, the living forest: the Forest King, the Leshy and a stampede of animals across the table.",
+    "ru": "В «Косынке» проснулось четвёртое царство, живой лес: Лесной король, Леший и стадо зверей через весь стол."
+  },
+  {
+    "date": "2026-12-07",
     "game": "jdm-car-lot-tycoon",
     "post": "jdm-car-lot-tycoon-four-roads-and-a-contest",
     "en": "JDM Car Lot Tycoon: four new roads to race, a racing career with six cups, an office at the port, mopeds off the ship, a new trailer, and a contest for your stories about the 90s car trade.",
     "ru": "«Правый руль: Зелёный угол»: четыре новые трассы, гоночная карьера с шестью кубками, контора в порту, мопеды с парохода, новый трейлер и конкурс ваших историй про авторынок 90-х."
+  },
+  {
+    "date": "2026-12-06",
+    "game": "kosynka",
+    "en": "Kosynka is out in your browser: classic Klondike where fire, ice and the dead wake up as you play, each with its own card scene and deck.",
+    "ru": "«Косынка» вышла в браузере: классический пасьянс, в котором по ходу игры просыпаются огонь, лёд и мёртвые, у каждого своя сцена и колода."
+  },
+  {
+    "date": "2026-12-06",
+    "game": "four-kingdoms-solitaire",
+    "en": "Four Kingdoms Solitaire is up on itch.io: Klondike where every column builds a village and four kingdoms lay siege to it.",
+    "ru": "Four Kingdoms Solitaire на itch.io: косынка, где каждый столбик строит деревню, а четыре царства берут её в осаду."
+  },
+  {
+    "date": "2026-12-04",
+    "game": "stick-vs-weeds",
+    "en": "Stick vs. Weeds is out on Google Play, free, after its weeks in early access.",
+    "ru": "«Отп*зди траву» вышла в Google Play, бесплатно, после нескольких недель раннего доступа."
+  },
+  {
+    "date": "2026-12-03",
+    "game": "deep-trawl",
+    "en": "DEEP TRAWL 0.10, built from what the first players told us: Russian, a first catch taught step by step, the Marine Codex, two more vessels and two more planets.",
+    "ru": "DEEP TRAWL 0.10, собранный по отзывам первых игроков: русский язык, первый улов с пошаговым обучением, Морской кодекс, ещё два судна и две планеты."
   },
   {
     "date": "2026-12-02",

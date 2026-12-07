@@ -1,10 +1,22 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-07",
   "videos": [
+    {
+      "id": "G0U1OzOqSac",
+      "title": "«Правый руль: Зелёный угол»: декабрьское обновление. Грязь, ночная Шамора, дуэль, дрэг",
+      "views": 2,
+      "short": false
+    },
+    {
+      "id": "doZ5ljpniNs",
+      "title": "JDM Car Lot Tycoon: December update. Mud, a night run, a duel in traffic, drag, a port office",
+      "views": 2,
+      "short": false
+    },
     {
       "id": "juI2JBOxnws",
       "title": "Что дальше в нашей игре про авторынок 90-х",
-      "views": 0,
+      "views": 4,
       "short": true
     },
     {
@@ -16,38 +28,26 @@
     {
       "id": "x9k_2-Vtp64",
       "title": "Выкупи участок у соседа и открой своё дело",
-      "views": 0,
+      "views": 49,
       "short": true
     },
     {
       "id": "EsGKRq-Zxbs",
       "title": "What comes next in our 90s car lot game",
-      "views": 0,
+      "views": 51,
       "short": true
     },
     {
       "id": "8xReVCcr_oY",
       "title": "Our own race box and a drift meter at the Zmeinka",
-      "views": 0,
+      "views": 5,
       "short": true
     },
     {
       "id": "ZHpXIu7qjiw",
       "title": "Buy the plot next door and open a business",
-      "views": 0,
+      "views": 24,
       "short": true
-    },
-    {
-      "id": "j9Jx7mkCn1I",
-      "title": "Правый руль: Зелёный угол. Большое декабрьское обновление: земля, бокс и соперники на Змеинке",
-      "views": 0,
-      "short": false
-    },
-    {
-      "id": "L3Crzugs1G8",
-      "title": "JDM Car Lot Tycoon: big December update (new land, a race box, rivals at the Zmeinka)",
-      "views": 0,
-      "short": false
     }
   ]
 }

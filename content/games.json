@@ -25,7 +25,6 @@
       720
     ],
     "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.aerofiredraw",
-    "new": true,
     "trailer": "https://www.youtube.com/watch?v=5c9urndqa8E",
     "shorts": "https://www.youtube.com/playlist?list=PLBSqnmgdfS_8",
     "clip": "img/clips/aerofire-command.mp4",
@@ -51,7 +50,6 @@
       540
     ],
     "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.punchleague",
-    "new": true,
     "trailer": "https://www.youtube.com/watch?v=EMJKUC5606c",
     "rustore": "https://www.rustore.ru/catalog/app/com.vrlabdv.punchleague",
     "clip": "img/clips/punch-league.mp4",
@@ -96,7 +94,8 @@
       "browser"
     ],
     "languages": [
-      "EN"
+      "EN",
+      "RU"
     ],
     "embed": 20901774,
     "frame": [
@@ -135,6 +134,24 @@
     "shorts": "https://www.youtube.com/playlist?list=PLTuTD7ki6z_o"
   },
   {
+    "id": "green-corner-rpg",
+    "itch": "https://goldenharbourgames.itch.io/green-corner-rpg",
+    "cover": "img/green-corner-rpg.jpg",
+    "platforms": [
+      "windows"
+    ],
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "closed": true,
+    "frame": [
+      1280,
+      720
+    ],
+    "new": true
+  },
+  {
     "id": "pirates-of-the-japan-sea",
     "itch": "https://goldenharbourgames.itch.io/pirates-of-the-japan-sea",
     "cover": "img/pirates-of-the-japan-sea.jpg",
@@ -157,6 +174,42 @@
     "trailer_poster": "img/games/pirates-of-the-japan-sea/trailer.jpg"
   },
   {
+    "id": "four-kingdoms-solitaire",
+    "itch": "https://goldenharbourgames.itch.io/four-kingdoms-solitaire",
+    "cover": "img/four-kingdoms-solitaire.jpg",
+    "platforms": [
+      "browser"
+    ],
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "embed": 21141955,
+    "frame": [
+      1280,
+      720
+    ],
+    "new": true
+  },
+  {
+    "id": "kosynka",
+    "itch": "https://goldenharbourgames.itch.io/kosynka",
+    "cover": "img/kosynka.jpg",
+    "platforms": [
+      "browser"
+    ],
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "embed": 21145861,
+    "frame": [
+      1280,
+      720
+    ],
+    "new": true
+  },
+  {
     "id": "vr-arcade-story",
     "itch": "https://goldenharbourgames.itch.io/vr-arcade-story",
     "cover": "img/vr-arcade-story.jpg",
@@ -175,7 +228,6 @@
       432,
       768
     ],
-    "new": true,
     "was": "vrlabdv-story",
     "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.vrarcadestory",
     "app_store": "https://apps.apple.com/app/vr-arcade-story-pixel-tycoon/id6836618927"
@@ -198,10 +250,10 @@
       1280,
       720
     ],
-    "new": true,
     "clip": "img/clips/stick-vs-weeds.mp4",
     "trailer": "https://www.youtube.com/watch?v=VURZpBiveKw",
-    "app_store": "https://apps.apple.com/app/stick-vs-weeds/id6838697378"
+    "app_store": "https://apps.apple.com/app/stick-vs-weeds/id6838697378",
+    "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.stickvsweeds"
   },
   {
     "id": "orbital-jump",
@@ -222,7 +274,6 @@
       1280,
       760
     ],
-    "new": true,
     "clip": "img/clips/orbital-jump.mp4",
     "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.orbitaljump",
     "app_store": "https://apps.apple.com/app/orbital-jump-reloaded/id6832806224"
@@ -244,7 +295,6 @@
       1280,
       720
     ],
-    "new": true,
     "trailer": "https://www.youtube.com/watch?v=pCFKTc-5HhE",
     "trailer_ru": "https://www.youtube.com/watch?v=XUHnnbCr3CE",
     "shorts": "https://www.youtube.com/playlist?list=PLezIkZAKjsKI",
@@ -267,7 +317,6 @@
       1280,
       720
     ],
-    "new": true,
     "trailer": "https://www.youtube.com/watch?v=SQ3M_coqleY",
     "clip": "img/clips/gull-chorus.mp4"
   },
@@ -287,8 +336,7 @@
     "frame": [
       540,
       960
-    ],
-    "new": true
+    ]
   },
   {
     "id": "peregon",
