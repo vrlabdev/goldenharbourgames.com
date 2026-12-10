@@ -113,7 +113,7 @@ for (const t of langs) {
   for (const e of log) if (!e[t.lang]) throw new Error(`content/log.json: the entry of ${e.date} has no "${t.lang}" text`);
   for (const g of games) {
     if (!t.games[g.id]) throw new Error(`content/${t.lang}.json has no text for the game "${g.id}"`);
-    if (!g.frame || (!g.embed && !g.closed)) throw new Error(`content/games.json: "${g.id}" needs "embed" (its itch html5 upload, or "closed": true for a closed test) and "frame" [w, h]`);
+    if (!g.frame || (!g.embed && !g.closed && !g.download)) throw new Error(`content/games.json: "${g.id}" needs "embed" (its itch html5 upload, "closed": true for a closed test, or "download": true for a download-only game) and "frame" [w, h]`);
   }
 }
 
@@ -1169,9 +1169,9 @@ function playPage(t, g) {
       <h1>${esc(c.title)}</h1>${aka}
     </div>
 
-${g.closed ? `    <div data-game="${g.id}" class="closed-stage" style="--fw: ${fw}; --fh: ${fh}">
+${g.closed || g.download ? `    <div data-game="${g.id}" class="closed-stage" style="--fw: ${fw}; --fh: ${fh}">
       <img class="closed-cover" src="${up}${g.cover}" alt="" width="630" height="500">
-      <p class="closed-note"><strong>${esc(p.closed_title)}</strong> ${esc(p.closed_note)} <a class="button" href="mailto:contact@goldenharbourgames.com?subject=${encodeURIComponent(p.closed_subject.replace('{game}', c.title))}">${esc(p.closed_button)}</a></p>
+      ${g.download ? `<p class="closed-note"><strong>${esc(p.download_title)}</strong> ${esc(p.download_note)} <a class="button" href="${g.itch}">${esc(p.download_button)}</a></p>` : `<p class="closed-note"><strong>${esc(p.closed_title)}</strong> ${esc(p.closed_note)} <a class="button" href="mailto:contact@goldenharbourgames.com?subject=${encodeURIComponent(p.closed_subject.replace('{game}', c.title))}">${esc(p.closed_button)}</a></p>`}
     </div>
 ` : `    <div data-game="${g.id}" class="stage${portrait ? ' portrait' : ''}" style="--fw: ${fw}; --fh: ${fh}" data-embed="${embedUrl(g)}" data-title="${esc(p.frame_title.replace('{game}', c.title))}">
       <img class="stage-cover" src="${up}${g.cover}" alt="" width="630" height="500">${g.clip ? `
@@ -1185,7 +1185,7 @@ ${g.closed ? `    <div data-game="${g.id}" class="closed-stage" style="--fw: ${f
     </div>
 `}
     <div class="stage-bar">
-      <p class="stage-note">${g.closed ? esc(p.closed_bar) : note}</p>
+      <p class="stage-note">${g.download ? esc(p.download_bar) : g.closed ? esc(p.closed_bar) : note}</p>
       <p class="stage-links">
         <button type="button" class="stage-full" hidden>
           <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>

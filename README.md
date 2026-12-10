@@ -13,7 +13,7 @@ The pages are generated. Edit the sources, then rebuild:
 | Change | Edit |
 |---|---|
 | Any text on the page | `content/en.json`, `content/ru.json` |
-| A new game | one entry in `content/games.json` (itch link, 630x500 cover in `img/`, platforms, languages, `embed` = its itch html5 upload number from `butler status goldenharbourgames/<game>`, `frame` = [width, height] it is drawn for) and its text under `games` in every language file |
+| A new game | one entry in `content/games.json` (itch link, 630x500 cover in `img/`, platforms, languages, `embed` = its itch html5 upload number from `butler status goldenharbourgames/<game>`, `frame` = [width, height] it is drawn for; a game with no browser build gets `"download": true` instead of `embed`, and its page shows the cover with a download button to itch) and its text under `games` in every language file |
 | A new language | copy `content/en.json` to `content/<code>.json`, translate it, give it `"path": "<code>/"` |
 | The two bridges in About | `content/skyline.svg` |
 | A game's gameplay loop | `clip` in `content/games.json` = `img/clips/<id>.mp4`: 640x508 (the cover shape), about 5 s, muted, H.264 CRF 30-36, faststart, under ~600 KB. Plays on the front ring card and behind the Play button on the game page |
