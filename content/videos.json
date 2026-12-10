@@ -2,6 +2,18 @@
   "updated": "2026-12-10",
   "videos": [
     {
+      "id": "rUh7q7WBTTE",
+      "title": "Семнадцать дней, шесть новых игр: Golden Harbour Games, обзор студии за декабрь 2026",
+      "views": 0,
+      "short": false
+    },
+    {
+      "id": "-5YdLIL5tSY",
+      "title": "Seventeen days, six new games: Golden Harbour Games, December 2026 studio update",
+      "views": 0,
+      "short": false
+    },
+    {
       "id": "G0U1OzOqSac",
       "title": "«Правый руль: Зелёный угол»: декабрьское обновление. Грязь, ночная Шамора, дуэль, дрэг",
       "views": 4,
@@ -35,18 +47,6 @@
       "id": "EsGKRq-Zxbs",
       "title": "What comes next in our 90s car lot game",
       "views": 51,
-      "short": true
-    },
-    {
-      "id": "8xReVCcr_oY",
-      "title": "Our own race box and a drift meter at the Zmeinka",
-      "views": 6,
-      "short": true
-    },
-    {
-      "id": "ZHpXIu7qjiw",
-      "title": "Buy the plot next door and open a business",
-      "views": 24,
       "short": true
     }
   ]
