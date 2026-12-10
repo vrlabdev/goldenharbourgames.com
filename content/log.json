@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-09",
+    "game": "four-kingdoms-solitaire",
+    "en": "Four Kingdoms Solitaire 0.17: every deal opens with one simple rule (the first kingdom to fill its bar wins), every scene has Fast and Skip, the creatures are new models, and the realm map is now a carved wooden diorama.",
+    "ru": "Four Kingdoms Solitaire 0.17: каждая раздача начинается с простого правила (кто первым заполнит шкалу, тот и выиграл), в каждой сцене есть «Быстро» и «Пропустить», у существ новые модели, а карта королевства стала резной деревянной диорамой."
+  },
+  {
+    "date": "2026-12-08",
+    "game": "green-corner-rpg",
+    "en": "Green Corner RPG is open to everyone on itch.io: an early public test, free to download for Windows.",
+    "ru": "«РПГ про Зелёный угол» открыта для всех на itch.io: ранний открытый тест, бесплатно для Windows."
+  },
+  {
+    "date": "2026-12-08",
+    "game": "jdm-car-lot-tycoon",
+    "en": "JDM Car Lot Tycoon 1.0.8 on iPhone: the racing career, the office at the port, more land and 35 Game Center achievements.",
+    "ru": "«Правый руль» 1.0.8 на iPhone: гоночная карьера, контора в порту, больше земли и 35 достижений Game Center."
+  },
+  {
+    "date": "2026-12-08",
+    "game": null,
+    "en": "VR Arcade Story, Stick vs. Weeds and Planetary Government on iPhone now have Game Center achievements and leaderboards. Your saves carry over.",
+    "ru": "VR Arcade Story, «Отп*зди траву» и Planetary Government на iPhone получили достижения и таблицы рекордов Game Center. Сохранения на месте."
+  },
+  {
+    "date": "2026-12-08",
+    "game": "kosynka",
+    "en": "Kosynka, step 10: the forest scene redone. One strike of the Forest King’s staff, a new and kinder Leshy, and a wave of leaves and pollen instead of the stampede.",
+    "ru": "«Косынка», шаг 10: сцена леса переделана. Один удар посоха Лесного короля, новый добрый Леший и волна из листьев и пыльцы вместо стада зверей."
+  },
+  {
     "date": "2026-12-07",
     "game": "green-corner-rpg",
     "en": "A new game, in a closed test: Green Corner RPG, a 3D role-playing game in the world of JDM Car Lot Tycoon. Vladivostok, 1991: sail to Japan, bring a car home, get it through the port and sell it on the market.",
@@ -41,6 +71,12 @@
     "game": "stick-vs-weeds",
     "en": "Stick vs. Weeds is out on Google Play, free, after its weeks in early access.",
     "ru": "«Отп*зди траву» вышла в Google Play, бесплатно, после нескольких недель раннего доступа."
+  },
+  {
+    "date": "2026-12-03",
+    "game": "aerofire-command",
+    "en": "Fire Season 1.0.1068 on iPhone: every fire is now won by drawing a line and tying it into roads, rivers and rock. Also German, and a tidier airfield and Workshop.",
+    "ru": "Fire Season 1.0.1068 на iPhone: каждый пожар теперь выигрывается линией, которую надо связать с дорогами, реками и скалами. А ещё немецкий язык и более аккуратные аэродром и мастерская."
   },
   {
     "date": "2026-12-03",

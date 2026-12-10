@@ -723,7 +723,7 @@
             "Fire. The King of Spades turns into the fire king, the Firebird flies in, and a wave of fire sweeps the table and leaves the fire deck behind.",
             "Ice. The Queen of Diamonds becomes the ice queen with her polar owl. Frost cracks across the table and every card turns to ice.",
             "The dead. The Jack of Spades comes alive and turns into the Prince of Death in front of you. A wave of black mist and emerald souls turns your cards into the death deck.",
-            "The forest. The King of Clubs strikes the floor with his staff and becomes the Forest King. The Leshy, a mischievous forest spirit, climbs out of the roots to help him, and a green wave with a stampede of animals turns every card into the forest deck."
+            "The forest. The King of Clubs strikes the floor once with his staff and becomes the Forest King. The Leshy, a big, kind forest guardian, climbs out of the roots to help him, and a green wave of leaves and pollen turns every card into the forest deck."
           ]
         },
         {
@@ -778,18 +778,19 @@
         {
           "title": "Four kingdoms",
           "list": [
-            "The aces belong to four kingdoms: Ice for spades, Life for hearts, Fire for diamonds and the Dead for clubs. Whichever has the most cards on its seal lays siege to the table.",
+            "The aces belong to four kingdoms: Ice for spades, Life for hearts, Fire for diamonds and the Dead for clubs. Every deal is a race: the first kingdom to fill its bar wins the deal, and if none does, the fullest bar wins. The strongest kingdom still asleep lays siege to the table.",
             "Fire brings a wall of flame and a dragon that sets the roofs alight. Ice brings wolves, a blizzard spirit and snow. The Dead climb out of the hills and the buildings rot. Life sends the leshy, and vines grow over the walls.",
             "The villages fight back: the fort’s archers shoot, the enchantress raises a shield, villagers carry water to the fires. Put a card on the besieger’s seal and it strikes.",
-            "Win the deal and it goes on your realm map, where you can play it again."
+            "Win the deal and a town goes up in the winning kingdom’s land on your realm map, a carved wooden diorama. Click a town to play that deal again."
           ]
         },
         {
           "title": "Controls",
           "list": [
             "Drag cards, or click one to move it where it fits. Double-click sends a card to its seal. Right-click sends everything that is safe to the seals.",
-            "Space draws, Ctrl+Z undoes, H gives a hint, F2 deals again, M opens the realm map.",
-            "Settings: siege effects Full, Light or Off; draw one or three; English and Russian."
+            "Space draws, Ctrl+Z undoes, Ctrl+Y redoes, H gives a hint, F2 deals again, M opens the realm map.",
+            "Every scene has a Fast button and a Skip button, for when you have seen it before.",
+            "Settings: siege effects Full, Light or Off; awakening scenes Full, Short or Off; draw one or three; English and Russian."
           ]
         },
         {
@@ -803,14 +804,14 @@
     },
     "green-corner-rpg": {
       "title": "Green Corner RPG",
-      "text": "Vladivostok, 1991. Sail to Japan as a young sailor, haggle for a car, fight your way out of the port and sell it on the Green Corner market. A 3D role-playing game in the world of JDM Car Lot Tycoon, drawn like a graphic novel. Early, in a closed test.",
+      "text": "Vladivostok, 1991. Sail to Japan as a young sailor, haggle for a car, fight your way out of the port and sell it on the Green Corner market. A 3D action role-playing game in the world of JDM Car Lot Tycoon, drawn like a graphic novel. Early, in a public test, free for Windows.",
       "tags": [
         "RPG",
         "Action",
         "Driving"
       ],
       "seo_title": "Green Corner RPG – a 3D role-playing game about the JDM car trade in 1990s Vladivostok",
-      "seo_description": "Vladivostok, 1991: a sailor brings his first Japanese car home, gets it through the port and sells it on the Green Corner market. A 3D role-playing game in the world of JDM Car Lot Tycoon, in a graphic-novel look. PC first, English and Russian. In a closed test.",
+      "seo_description": "Vladivostok, 1991: a sailor brings his first Japanese car home, gets it through the port and sells it on the Green Corner market. A 3D action role-playing game in the world of JDM Car Lot Tycoon, in a graphic-novel look. For PC, English and Russian. An early public test, free for Windows.",
       "intro": [
         "You are one of four cousins, from Artyom, Neibuta, Churkin or Vtoraya Rechka, and where you grew up gives you your first perks. In autumn 1991 your uncle puts you on a cargo ship to Japan. The talks with the crew on the way decide what kind of man you are.",
         "In Japan you look a car over and haggle for it in a yard, ship it home, get it through the port gate, drive it up the hill and sell it on the market. That is the part you can play today. The whole story runs to 2008: a lot of your own, rival lots, gangs, police and races."
@@ -855,8 +856,8 @@
         {
           "title": "How to play it",
           "paragraphs": [
-            "It is in a closed test on itch.io while we build it, and it plays in the browser. It is made for PC first. If you want in, write to us.",
-            "Very early: the people, the cars and the ship are all being rebuilt right now. The models, code, music and voices are made with AI tools; the design and the story come from people."
+            "Download it free for Windows from itch.io: one exe, nothing to install. It is made for PC. It is an early public test, open to everyone, and new builds go up as they are ready.",
+            "Very early: the city, the people and the way they move are being rebuilt right now. The models, code, music and voices are made with AI tools; the design and the story come from people. Tell us what feels wrong."
           ]
         }
       ]
@@ -882,14 +883,15 @@
       "When you tell us something is wrong, we fix it. The harbour log on the home page is where you can see it happen.",
       "We tell you what is made by a machine and what is made by a person. Always."
     ],
-    "letter_title": "How it is going (7 December 2026)",
+    "letter_title": "How it is going (10 December 2026)",
     "letter": [
-      "Seventeen games are in port now. Seven of them are on both Google Play and the App Store: Fire Season, Punch League, Orbital Jump Reloaded, JDM Car Lot Tycoon, VR Arcade Story, Stick vs. Weeds and Planetary Government. Stick vs. Weeds reached Google Play this week.",
-      "Three new ones started this week. Kosynka is classic Klondike where four fairy-tale kingdoms wake up as you play. Four Kingdoms Solitaire grew out of it: the same cards, but every column builds a little 3D village and the kingdoms lay siege to it. Its first demo did not look right, so we rebuilt the table, and it has changed almost daily since. Green Corner RPG takes the world of JDM Car Lot Tycoon into 3D: Vladivostok in 1991, and a sailor bringing his first car home from Japan. It is in a closed test.",
+      "Seventeen games are in port now. Seven of them are on both Google Play and the App Store: Fire Season, Punch League, Orbital Jump Reloaded, JDM Car Lot Tycoon, VR Arcade Story, Stick vs. Weeds and Planetary Government. This week JDM Car Lot Tycoon 1.0.8 brought its racing career to iPhone, and VR Arcade Story, Stick vs. Weeds and Planetary Government got Game Center achievements there.",
+      "Three new ones started last week. Kosynka is classic Klondike where four fairy-tale kingdoms wake up as you play. Four Kingdoms Solitaire grew out of it: the same cards, but every column builds a little 3D village and the kingdoms lay siege to it. It has changed almost daily: every deal now opens with one simple rule, and the realm map is a carved wooden diorama. Green Corner RPG takes the world of JDM Car Lot Tycoon into 3D: Vladivostok in 1991, and a sailor bringing his first car home from Japan. It is open to everyone now, as an early download for Windows.",
       "JDM Car Lot Tycoon got four new roads, a racing career and an office at the port, and we started a contest for your stories about the 90s car trade. People keep buying it, and we take that as trust.",
-      "The numbers are still small. The channel has passed fifty thousand views across nearly two hundred films, most of them short ones about what we changed in a game and why.",
+      "Two interns joined us in December, and their reviews have already changed two games: JDM Car Lot Tycoon and Fire Season.",
+      "The numbers are still small. The channel has passed sixty thousand views across two hundred films, most of them short ones about what we changed in a game and why.",
       "What is not working yet: being found. Seventeen good small games nobody has heard of are still seventeen games nobody has heard of. So we keep posting, answer every comment and write pages like this one for the people who care how games get made.",
-      "Next: Green Corner RPG gets real people, better cars and a whole ship; Pirates of the Japan Sea waits for the Epic Games Store with its free demo ready; DEEP TRAWL keeps growing from what players say in the headset; Vladivostok Fortress is being rebuilt as a game about building the fortress and the life of the engineer who builds it; and the first human artist gets hired the month a game pays for one."
+      "Next: Green Corner RPG gets its city built as a real level and people who move better; Pirates of the Japan Sea waits for the Epic Games Store with its free demo ready; DEEP TRAWL keeps growing from what players say in the headset; Vladivostok Fortress is being rebuilt as a game about building the fortress and the life of the engineer who builds it; and the first human artist gets hired the month a game pays for one."
     ]
   },
   "contact": {
@@ -927,7 +929,11 @@
     "closed_note": "This one is not public yet: we are playing early builds with a few testers while we make it.",
     "closed_button": "Ask to join the test",
     "closed_subject": "Test: {game}",
-    "closed_bar": "In a closed test on itch.io. Made for PC first."
+    "closed_bar": "In a closed test on itch.io. Made for PC first.",
+    "download_title": "Early public test.",
+    "download_note": "Made for PC: download it free for Windows from itch.io. One exe, nothing to install.",
+    "download_button": "Download for Windows",
+    "download_bar": "Free on itch.io for Windows. An early public test."
   },
   "seo_title": "Golden Harbour Games – indie games from Vladivostok & Sydney: Android and iPhone games, free browser games",
   "privacy": {
@@ -1472,7 +1478,7 @@
       ],
       [
         "Internships for students",
-        "If your course requires a placement, we can host it. It is arranged with your school, follows its rules on hours, supervision and reports, and is built around what you need to learn."
+        "If your course requires a placement, we can host it. It is arranged with your school, follows its rules on hours, supervision and reports, and is built around what you need to learn. Our first interns started in December 2026, and their reviews have already changed JDM Car Lot Tycoon and Fire Season."
       ]
     ],
     "status_note": "An open project is not a job and not employment. Nobody sets your hours, and you are free to work for anyone else at the same time."
