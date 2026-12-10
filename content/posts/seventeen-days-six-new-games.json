@@ -138,7 +138,7 @@
         "h": "Two interns"
       },
       {
-        "p": "The internship programme has its first two people since December, and they earned their keep in week one. Kseniya played the JDM browser demo on her own phone and found two bugs that 14,000 automated checks had never hit: a port that locked itself and car cards with no pictures. All six sections of her report were fixed in two days. Then she played a full season of AeroFire, sent 26 numbered points with 21 screenshots, and build 1078 is the answer. The second review landed on the RPG: 18 points on version 0.5.11, seven of them real bugs, and they are the work list for the round running right now. A person with a phone and no mercy is the best test tool we have."
+        "p": "The internship programme has its first two people since December, and they earned their keep in week one. Kseniya played the JDM browser demo on her own phone and found two bugs that 14,000 automated checks had never hit: a port that locked itself and car cards with no pictures. All six sections of her report were fixed in two days. Then she played a full season of AeroFire, sent 26 numbered points with 21 screenshots, and build 1078 is the answer. Maxim took the RPG: 18 points on version 0.5.11, seven of them real bugs, and they are the work list for the round running right now. A person with a phone and no mercy is the best test tool we have."
       },
       {
         "h": "Tools and decisions"
@@ -309,7 +309,7 @@
         "h": "Двое стажёров"
       },
       {
-        "p": "У программы стажировок с декабря первые два человека, и за первую неделю они отработали своё. Ксения поиграла в браузерную демку «Зелёного угла» на своём телефоне и нашла два бага, в которые 14 тысяч автоматических проверок ни разу не попали: порт, который сам себя запирал, и карточки машин без картинок. Все шесть разделов её отчёта закрыли за два дня. Потом она прошла полный сезон AeroFire, прислала 26 пунктов с 21 скриншотом, и сборка 1078 — это ответ. Второй разбор пришёл на RPG: 18 пунктов по версии 0.5.11, семь из них настоящие баги, и это список работ для раунда, который идёт прямо сейчас. Человек с телефоном и без жалости — лучший инструмент тестирования из всех, что у нас есть."
+        "p": "У программы стажировок с декабря первые два человека, и за первую неделю они отработали своё. Ксения поиграла в браузерную демку «Зелёного угла» на своём телефоне и нашла два бага, в которые 14 тысяч автоматических проверок ни разу не попали: порт, который сам себя запирал, и карточки машин без картинок. Все шесть разделов её отчёта закрыли за два дня. Потом она прошла полный сезон AeroFire, прислала 26 пунктов с 21 скриншотом, и сборка 1078 — это ответ. Максим взял RPG: 18 пунктов по версии 0.5.11, семь из них настоящие баги, и это список работ для раунда, который идёт прямо сейчас. Человек с телефоном и без жалости — лучший инструмент тестирования из всех, что у нас есть."
       },
       {
         "h": "Инструменты и решения"
