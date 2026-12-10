@@ -1,0 +1,352 @@
+{
+  "slug": "seventeen-days-six-new-games",
+  "date": "2026-12-10",
+  "game": null,
+  "cover": "img/log/seventeen-days-six-new-games/trailer_en.jpg",
+  "size": [
+    1280,
+    720
+  ],
+  "en": {
+    "title": "Seventeen days, six new games: what happened at Golden Harbour since the hackathon",
+    "body": [
+      {
+        "p": "The last time we wrote about the whole studio was 23 November, the closing day of the Far East hackathon, with two fresh games and a lot of coffee. Since then: 2,841 commits across twelve games, six of them new, four iPhone launches on one Monday, and two interns who found bugs our bots had walked past for a week. Here is the short version. The video version is above, the long version is in the game pages."
+      },
+      {
+        "video": "https://www.youtube.com/watch?v=-5YdLIL5tSY",
+        "poster": "img/log/seventeen-days-six-new-games/trailer_en.jpg",
+        "alt": "The December studio update, in 90 seconds",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "h": "JDM Car Lot Tycoon stopped being a hackathon game"
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_jdm.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_jdm.jpg",
+        "alt": "JDM Car Lot Tycoon: a race on one of the four new roads",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "On 23 November it was build 40: one muddy lot above Vladivostok, a few tired Japanese cars and buyers to haggle with. Today it is build 729. The catalogue went from 164 cars to 344, one per generation from 1982 to 2004. Four roads to race (a forest lap, a night run down the Shamora road, a duel in traffic, a quarter mile on an old airfield), a racing career with six cups, an office at the port that meets the ships for you, mopeds coming off the boats, a repair box with a page for every car."
+      },
+      {
+        "p": "It is on Google Play since 23 November, on the App Store since 24 November (1.0.8 landed 8 December) and the full PC version has been on itch since 1 December. People are buying the full lot, which still surprises us a little. We looked at a low-poly 3D version on paper and said no: the pixel art stays. The desktop screen got rebuilt this week because it looked like a phone screen stretched over a monitor, which is exactly what it was. The [contest for your 90s car trade stories](https://goldenharbourgames.com/log/jdm-car-lot-tycoon-four-roads-and-a-contest/) is still open."
+      },
+      {
+        "h": "Two solitaires, finished"
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_kosynka.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_kosynka.jpg",
+        "alt": "Kosynka: a kingdom wakes up on the table",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "Kosynka is a Klondike we built for a client, in ten steps over seven days, each step a PDF of requirements. Classic rules on top, and underneath four kingdoms wake up as you play: fire, ice, the dead and a living forest with a Leshy who hits the table with his staff. Five decks, four difficulties, 300 checked deals. By step ten every build runs 14,316 automated checks before it is allowed out. It plays in the browser on itch."
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_fk.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_fk.jpg",
+        "alt": "Four Kingdoms Solitaire: villages on the columns under siege",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "Four Kingdoms Solitaire is our own spin on it, born on Saturday 6 December. Version 0.1.0 replaced the cards with buildings and was thrown out the same evening (\"looks nothing like the game we started from\"). The version that survived keeps the cards: every column builds a village above it, four kingdoms lay siege to the table, and the first kingdom to fill its bar wins the deal. The creatures are proper 3D models now and the realm map is a carved wooden diorama. Twenty-plus versions in four days, now at 0.17.1. One of those versions taught us that a shader indexing a vector array works everywhere except real Chrome on Windows, where it kills the whole page. Every web build gets opened in real Chrome now, not just the test browser."
+      },
+      {
+        "h": "Green Corner RPG: Vladivostok, 1991, in 3D"
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_rpg_city.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_rpg_city.jpg",
+        "alt": "Green Corner RPG: the real Vladivostok of 1991, built from OpenStreetMap",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "Started 7 December. Same world as the tycoon, but you are in it: a sailor coming home in 1991, one bad week that takes everything, then the lot, the cars, the roads. Nobody dies in this game; people get knocked out and wake up in hospital."
+      },
+      {
+        "p": "The city is the real one. We pulled Vladivostok from OpenStreetMap and height tiles, 9.3 by 9.9 km of it, and squeezed it 1:2 into a 5 by 5 km world so a drive across town takes minutes, not an evening. Cars, road widths and building heights stay real size. The map has 118 km of drivable road, 20,342 buildings, 95,449 trees, 2,593 lamp posts and 557 trolleybus poles. Then we removed 597 things that did not exist in 1991: anything OpenStreetMap dates after that year, every tower over twenty floors, construction sites, and the Golden Horn bridge, by hand. The roads were solved first and the terrain was bent to fit them, which cut the retaining walls from 147 km to 14.5."
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_rpg_people.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_rpg_people.jpg",
+        "alt": "Green Corner RPG: a conversation with one of the voiced characters",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "The people are new too. Our first scripted character pipeline produced models the boss described as the worst he had ever seen, so it is dead. Now every character starts as a drawn turnaround sheet and becomes a 3D model from that drawing: twenty-two people so far, all voiced, 322 takes across twelve voices. The look changed three times in three days (ink outlines, then flat toy colours, then some grit back on top). Today's ruling: PC only, no browser version. \"It won't fit in a browser, and if it will, it will suck.\" The public test is on itch."
+      },
+      {
+        "h": "AeroFire Command: Draw the Line"
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_afc.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_afc.jpg",
+        "alt": "AeroFire Command: the new overview camera pulling out over a fire",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "The new season replaced the old loop on Google Play on 2 December, German became the eighth language, and the iPhone version caught up on 3 December. Build 1078 (9 December, beta and itch) is the intern build: a camera row with OVERVIEW, FIRE and BACK, about three times more zoom-out, a five-part How to Play with a glossary, a result card that tells you what the fleet saved, and towns that no longer sit on a grid."
+      },
+      {
+        "h": "The rest, quickly"
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_pg.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_pg.jpg",
+        "alt": "Planetary Government: the cable map",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "list": [
+          "Planetary Government, the rogue-AI deckbuilder: 0.1 to 0.12 in two days, Google Play on 30 November, App Store on 1 December. 82 cards, 66 techs, 11 endings, six languages. The itch version is the whole game, no paywall.",
+          "Deep Trawl, the Quest 3 trawler: nine passes, three planets, 39 species in the codex, three boats. Version 0.10 is on itch as a browser flat mode, a Quest APK and a PC VR build.",
+          "Hearts of Silicon, our Hearts of Iron IV total conversion set in 2030: seven Steam Workshop versions in six days. The first player's two hours of feedback became auto research, a focus tree cut from 162 to 110, and one name per thing on every screen. We also recoloured 2,757 textures into a \"war room\" look, played it, and deleted it. The glass and steel interface that replaced it took 694 textures.",
+          "Pirates of the Japan Sea: a free demo on itch, Coming Soon on the Epic Games Store, 22 ship classes, firing arcs, a four-chapter campaign.",
+          "VR Arcade Story, Stick vs. Weeds and Planetary Government all got iPhone updates on 8 December, with Game Center and Play Games achievements following.",
+          "We raised the minimum Android version across the games after a run of one-star reviews from phones built in 2017."
+        ]
+      },
+      {
+        "h": "Two interns"
+      },
+      {
+        "p": "The internship programme has its first two people since December, and they earned their keep in week one. Kseniya played the JDM browser demo on her own phone and found two bugs that 14,000 automated checks had never hit: a port that locked itself and car cards with no pictures. All six sections of her report were fixed in two days. Then she played a full season of AeroFire, sent 26 numbered points with 21 screenshots, and build 1078 is the answer. The second review landed on the RPG: 18 points on version 0.5.11, seven of them real bugs, and they are the work list for the round running right now. A person with a phone and no mercy is the best test tool we have."
+      },
+      {
+        "h": "Tools and decisions"
+      },
+      {
+        "list": [
+          "Godot 4.7.1 runs every game started this period. Hearts of Silicon lives inside Hearts of Iron IV.",
+          "Look first, model second. The concept art and turnaround sheets are drawn with Gemini; the models come from that drawing, either through Tripo (people, creatures) or Blender scripts (rigs, building kits). The rule became a rule on 7 December after a week of building things before anyone knew what they should look like.",
+          "Voices and sound effects are ElevenLabs. We ran out of credits on 27 November and lived on free CC0 recordings and a text-to-speech stand-in until the plan reset on 6 December. The pirate ship fights use real CC0 recordings because the generated arrow sounds were rejected twice.",
+          "Trailer music is Kevin MacLeod (CC BY). After one trailer skipped a beat, every cut is now checked against a beat grid measured with librosa before upload, each cut within 25 ms of a beat.",
+          "The RPG city comes from OpenStreetMap through Overpass, AWS terrain tiles and a Python pipeline (numpy, shapely, scipy) that solves road grades first.",
+          "Every game has a headless check suite that plays it (14,316 checks on Kosynka, 3,880 dialogue checks on the RPG, 957 on Deep Trawl), and a build goes out when the checks are green, not when it feels ready.",
+          "Stripe is attached to itch now, so the PC versions can be paid for directly."
+        ]
+      },
+      {
+        "h": "Numbers, 23 November to 10 December"
+      },
+      {
+        "p": "itch pages went from 2,192 views to 3,676. JDM Car Lot Tycoon had about 600 Google Play installs in its first two weeks. The App Store counted 361 first installs across seven games. The YouTube channel had 8,100 views. The site had about 3,000 visits. None of it is big. All of it is more than three weeks ago."
+      },
+      {
+        "h": "Where to find it"
+      },
+      {
+        "list": [
+          "[JDM Car Lot Tycoon](https://goldenharbourgames.com/play/jdm-car-lot-tycoon/): [Google Play](https://play.google.com/store/apps/details?id=com.goldenharbourgames.greencorner), [App Store](https://apps.apple.com/app/jdm-car-lot-tycoon/id6837887107), [itch.io](https://goldenharbourgames.itch.io/green-corner)",
+          "[Green Corner RPG](https://goldenharbourgames.itch.io/green-corner-rpg), [Kosynka](https://goldenharbourgames.itch.io/kosynka) and [Four Kingdoms Solitaire](https://goldenharbourgames.itch.io/four-kingdoms-solitaire) on itch.io",
+          "[AeroFire Command](https://goldenharbourgames.com/play/aerofire-command/), [Planetary Government](https://goldenharbourgames.com/play/planetary-government/), [Deep Trawl](https://goldenharbourgames.itch.io/deep-trawl), [Pirates of the Japan Sea](https://goldenharbourgames.itch.io/pirates-of-the-japan-sea)",
+          "[Hearts of Silicon on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3848999167)",
+          "Everything else: [goldenharbourgames.com](https://goldenharbourgames.com/)"
+        ]
+      },
+      {
+        "p": "All of these are in active development. We try things, ship when the checks pass, and change the games from what players tell us. Tell us: comments on itch, under this post, or contact@goldenharbourgames.com. We read all of it."
+      }
+    ],
+    "description": "The studio since the hackathon: JDM Car Lot Tycoon from build 40 to 729, two solitaires finished, a 3D RPG set in the real Vladivostok of 1991, AeroFire's new season, four iPhone launches in a day, two interns, and the tools and decisions behind it."
+  },
+  "ru": {
+    "title": "Семнадцать дней, шесть новых игр: что было в Golden Harbour после хакатона",
+    "body": [
+      {
+        "p": "Последний раз мы писали обо всей студии 23 ноября, в день закрытия Дальневосточного хакатона: две свежие игры и много кофе. С тех пор: 2 841 коммит в двенадцати играх, шесть из них новые, четыре выхода на iPhone за один понедельник и двое стажёров, которые нашли баги, мимо которых наши боты неделю ходили. Коротко обо всём. Видеоверсия сверху, длинная версия на страницах игр."
+      },
+      {
+        "video": "https://www.youtube.com/watch?v=rUh7q7WBTTE",
+        "poster": "img/log/seventeen-days-six-new-games/trailer_ru.jpg",
+        "alt": "Декабрьский обзор студии за 90 секунд",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "h": "«Правый руль: Зелёный угол» перестал быть игрой с хакатона"
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/ru_jdm.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/ru_jdm.jpg",
+        "alt": "«Правый руль: Зелёный угол»: заезд на одной из четырёх новых трасс",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "23 ноября это была сборка 40: одна грязная площадка на сопке, несколько уставших японских машин и покупатели, с которыми надо торговаться. Сегодня сборка 729. Каталог вырос со 164 машин до 344, по одной на поколение с 1982 по 2004 год. Четыре трассы (круг по лесу, ночной заезд по дороге на Шамору, дуэль в потоке, четверть мили на старом аэродроме), гоночная карьера с шестью кубками, контора в порту, которая встречает пароходы за вас, мопеды с борта, бокс со своей страницей у каждой машины."
+      },
+      {
+        "p": "В Google Play игра с 23 ноября, в App Store с 24-го (1.0.8 вышла 8 декабря), полная версия для ПК на itch с 1 декабря. Полную площадку покупают, и нас это до сих пор немного удивляет. Мы прикинули на бумаге низкополигональную 3D-версию и сказали нет: пиксели остаются. Экран для компьютера переделали на этой неделе, потому что он выглядел как телефонный экран, растянутый на монитор. Им он и был. [Конкурс историй про торговлю машинами в девяностые](https://goldenharbourgames.com/log/jdm-car-lot-tycoon-four-roads-and-a-contest/) ещё идёт."
+      },
+      {
+        "h": "Две косынки, доделаны"
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/ru_kosynka.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/ru_kosynka.jpg",
+        "alt": "«Косынка»: царство просыпается на столе",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "«Косынка» — пасьянс, который мы делали для заказчика: десять шагов за семь дней, каждый шаг приходил PDF-файлом с требованиями. Сверху классические правила, а под ними по ходу игры просыпаются четыре царства: огонь, лёд, мёртвые и живой лес с Лешим, который бьёт посохом по столу. Пять колод, четыре сложности, 300 проверенных раскладов. К десятому шагу каждая сборка проходит 14 316 автоматических проверок, прежде чем её выпустят. Играется в браузере на itch."
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_fk.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_fk.jpg",
+        "alt": "Four Kingdoms Solitaire: деревни над столбцами в осаде",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "Four Kingdoms Solitaire — наша собственная версия той же идеи, родилась в субботу 6 декабря. Версия 0.1.0 заменила карты зданиями и вечером того же дня отправилась в корзину («ничего общего с игрой, с которой начинали»). Выжившая версия карты оставила: над каждым столбцом вырастает деревня, четыре царства осаждают стол, и сдачу выигрывает царство, которое первым заполнит свою шкалу. Твари теперь настоящие 3D-модели, а карта земель — резная деревянная диорама. Двадцать с лишком версий за четыре дня, сейчас 0.17.1. Одна из них научила нас, что шейдер с индексом в массив векторов работает везде, кроме настоящего Chrome на Windows, где он убивает всю страницу. Теперь каждую веб-сборку открываем в настоящем Chrome, а не только в тестовом браузере."
+      },
+      {
+        "h": "Green Corner RPG: Владивосток, 1991, в 3D"
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_rpg_city.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_rpg_city.jpg",
+        "alt": "Green Corner RPG: настоящий Владивосток 1991 года, собранный из OpenStreetMap",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "Начали 7 декабря. Тот же мир, что у тайкуна, только вы внутри: моряк возвращается домой в 1991-м, одна плохая неделя забирает всё, потом площадка, машины, дороги. В этой игре никто не умирает: людей вырубают, и они приходят в себя в больнице."
+      },
+      {
+        "p": "Город настоящий. Мы вытащили Владивосток из OpenStreetMap и тайлов высот, 9,3 на 9,9 км, и сжали его 1:2 в мир 5 на 5 км, чтобы проехать через город занимало минуты, а не вечер. Машины, ширина дорог и высота домов остались в натуральную величину. На карте 118 км проезжих дорог, 20 342 здания, 95 449 деревьев, 2 593 фонаря и 557 троллейбусных опор. Потом убрали 597 вещей, которых в 1991-м не было: всё, что OpenStreetMap датирует позже, каждую башню выше двадцати этажей, стройки и Золотой мост, вручную. Сначала решили дороги, а рельеф подогнали под них: подпорные стенки сократились со 147 км до 14,5."
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_rpg_people.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_rpg_people.jpg",
+        "alt": "Green Corner RPG: разговор с одним из озвученных персонажей",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "Люди тоже новые. Первый наш скриптовый конвейер персонажей выдал модели, которые начальник назвал худшими из всего, что видел, так что он мёртв. Теперь каждый персонаж начинается с нарисованного листа разворотов и из этого рисунка становится 3D-моделью: двадцать два человека на сегодня, все озвучены, 322 дубля на двенадцать голосов. Картинка менялась три раза за три дня (тушевые контуры, потом плоские игрушечные цвета, потом немного грязи поверх). Сегодняшнее решение: только ПК, без браузерной версии. «В браузер это не влезет, а если влезет, будет плохо». Открытый тест на itch."
+      },
+      {
+        "h": "AeroFire Command: Draw the Line"
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/en_afc.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/en_afc.jpg",
+        "alt": "AeroFire Command: новая камера обзора отъезжает от пожара",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "p": "Новый сезон заменил старый цикл в Google Play 2 декабря, немецкий стал восьмым языком, версия для iPhone подтянулась 3 декабря. Сборка 1078 (9 декабря, бета и itch) — стажёрская сборка: ряд камер ОБЗОР, ПОЖАР и НАЗАД, отъезд примерно в три раза дальше, обучение из пяти частей со словарём, карточка результата, которая говорит, что авиапарк спас, и города, которые больше не стоят по сетке."
+      },
+      {
+        "h": "Остальное, быстро"
+      },
+      {
+        "clip": "img/log/seventeen-days-six-new-games/ru_pg.mp4",
+        "poster": "img/log/seventeen-days-six-new-games/ru_pg.jpg",
+        "alt": "Planetary Government: карта кабелей",
+        "size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "list": [
+          "Planetary Government, колодострой про взбунтовавшийся ИИ: с 0.1 до 0.12 за два дня, Google Play 30 ноября, App Store 1 декабря. 82 карты, 66 технологий, 11 концовок, шесть языков. Версия на itch — вся игра, без платного барьера.",
+          "Deep Trawl, траулер для Quest 3: девять проходов, три планеты, 39 видов в кодексе, три судна. Версия 0.10 на itch: плоский режим в браузере, APK для Quest и сборка для PC VR.",
+          "Hearts of Silicon, наша тотальная конверсия Hearts of Iron IV про 2030 год: семь версий в Мастерской Steam за шесть дней. Два часа первого игрока превратились в автоисследования, дерево фокусов со 162 до 110 и одно название на одну вещь на каждом экране. Ещё мы перекрасили 2 757 текстур под «военный штаб», поиграли и удалили. Интерфейс из стекла и стали, который пришёл на смену, занял 694 текстуры.",
+          "«Пираты Японского моря»: бесплатная демка на itch, Coming Soon в Epic Games Store, 22 класса кораблей, сектора обстрела, кампания из четырёх глав.",
+          "VR Arcade Story, «Отп*зди траву» и Planetary Government получили обновления для iPhone 8 декабря, дальше Game Center и достижения Play Games.",
+          "Подняли минимальную версию Android во всех играх после серии оценок в одну звезду с телефонов 2017 года."
+        ]
+      },
+      {
+        "h": "Двое стажёров"
+      },
+      {
+        "p": "У программы стажировок с декабря первые два человека, и за первую неделю они отработали своё. Ксения поиграла в браузерную демку «Зелёного угла» на своём телефоне и нашла два бага, в которые 14 тысяч автоматических проверок ни разу не попали: порт, который сам себя запирал, и карточки машин без картинок. Все шесть разделов её отчёта закрыли за два дня. Потом она прошла полный сезон AeroFire, прислала 26 пунктов с 21 скриншотом, и сборка 1078 — это ответ. Второй разбор пришёл на RPG: 18 пунктов по версии 0.5.11, семь из них настоящие баги, и это список работ для раунда, который идёт прямо сейчас. Человек с телефоном и без жалости — лучший инструмент тестирования из всех, что у нас есть."
+      },
+      {
+        "h": "Инструменты и решения"
+      },
+      {
+        "list": [
+          "На Godot 4.7.1 работает каждая игра, начатая за этот период. Hearts of Silicon живёт внутри Hearts of Iron IV.",
+          "Сначала картинка, потом модель. Концепты и листы разворотов рисуются в Gemini, модели делаются с этого рисунка: через Tripo (люди, твари) или скриптами Blender (риги, наборы зданий). Правилом это стало 7 декабря после недели, когда вещи строились раньше, чем кто-то понял, как они должны выглядеть.",
+          "Голоса и звуки — ElevenLabs. 27 ноября кредиты кончились, и до сброса 6 декабря мы жили на свободных записях CC0 и временной озвучке из синтезатора. Морские бои у пиратов звучат настоящими записями CC0, потому что сгенерированные звуки стрел отклонили дважды.",
+          "Музыка в трейлерах — Kevin MacLeod (CC BY). После того как один трейлер сбился с ритма, каждый монтаж перед выгрузкой проверяется по сетке битов, измеренной librosa: каждая склейка в пределах 25 мс от бита.",
+          "Город для RPG собран из OpenStreetMap через Overpass, тайлов высот AWS и конвейера на Python (numpy, shapely, scipy), который сначала решает уклоны дорог.",
+          "У каждой игры есть набор проверок без экрана, который в неё играет (14 316 проверок у «Косынки», 3 880 проверок диалогов у RPG, 957 у Deep Trawl), и сборка выходит, когда проверки зелёные, а не когда «кажется, готово».",
+          "К itch подключён Stripe, так что за версии для ПК теперь можно платить напрямую."
+        ]
+      },
+      {
+        "h": "Цифры, с 23 ноября по 10 декабря"
+      },
+      {
+        "p": "Просмотры страниц на itch выросли с 2 192 до 3 676. У «Зелёного угла» около 600 установок из Google Play за первые две недели. App Store насчитал 361 первую установку по семи играм. Канал на YouTube набрал 8 100 просмотров. У сайта около 3 000 визитов. Ничего из этого не много. Всё из этого больше, чем три недели назад."
+      },
+      {
+        "h": "Где это всё"
+      },
+      {
+        "list": [
+          "[«Правый руль: Зелёный угол»](https://goldenharbourgames.com/ru/play/jdm-car-lot-tycoon/): [Google Play](https://play.google.com/store/apps/details?id=com.goldenharbourgames.greencorner), [App Store](https://apps.apple.com/app/jdm-car-lot-tycoon/id6837887107), [itch.io](https://goldenharbourgames.itch.io/green-corner)",
+          "[Green Corner RPG](https://goldenharbourgames.itch.io/green-corner-rpg), [«Косынка»](https://goldenharbourgames.itch.io/kosynka) и [Four Kingdoms Solitaire](https://goldenharbourgames.itch.io/four-kingdoms-solitaire) на itch.io",
+          "[AeroFire Command](https://goldenharbourgames.com/ru/play/aerofire-command/), [Planetary Government](https://goldenharbourgames.com/ru/play/planetary-government/), [Deep Trawl](https://goldenharbourgames.itch.io/deep-trawl), [«Пираты Японского моря»](https://goldenharbourgames.itch.io/pirates-of-the-japan-sea)",
+          "[Hearts of Silicon в Мастерской Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3848999167)",
+          "Всё остальное: [goldenharbourgames.com/ru](https://goldenharbourgames.com/ru/)"
+        ]
+      },
+      {
+        "p": "Все эти игры в работе. Мы пробуем, выпускаем, когда проверки проходят, и меняем игры по тому, что говорят игроки. Пишите: в комментариях на itch, под этим постом или на contact@goldenharbourgames.com. Мы читаем всё."
+      }
+    ],
+    "description": "Студия после хакатона: «Зелёный угол» со сборки 40 до 729, две доделанные косынки, 3D-RPG в настоящем Владивостоке 1991 года, новый сезон AeroFire, четыре выхода на iPhone за день, двое стажёров и инструменты и решения за всем этим."
+  }
+}
