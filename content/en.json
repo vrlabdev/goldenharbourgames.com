@@ -1061,8 +1061,12 @@
           "title": "What is in it today",
           "list": [
             "The first car, from start to finish: the ship out, a yard in Japan, the ship back, the port, the road and the market.",
+            "Four ways to start, one for each cousin: the sailor, the reseller, the trader on the uncle’s lot and the bandit.",
             "The open city: you start on foot at Uncle Misha’s lot, pick a Corolla, a Mark II or a Skyline and drive where you like.",
             "Real streets with Soviet house fronts and shop signs, and the cars of the time: Zhigulis, Volgas, Moskviches, UAZ vans and Japanese imports.",
+            "A trade of your own: buy a car, find its faults, pull parts at the scrapyard, fix it and sell it, with dues to meet every week.",
+            "A lot that grows, night and winter, and police on the roads.",
+            "The story from 1992 to 1994, and a second act that runs from 1995 to 1998.",
             "Talks with choices, haggling, and a car inspection with the bonnet up. First person by default, with a switch to third person.",
             "Short, rough fights. Nobody dies here: a fight ends in a knockout, and the worst case is hospital.",
             "Voices, music and recorded engines. English and Russian."
@@ -1071,16 +1075,13 @@
         {
           "title": "What comes next",
           "list": [
-            "Four ways to start, one for each cousin: the sailor, the reseller, the trader on the uncle’s lot and the bandit.",
-            "A trade of your own: buy a car, find its faults, pull parts at the scrapyard, fix it and sell it, with dues to meet every week.",
-            "A lot that grows, night and winter, and police on the roads.",
-            "The story from 1992 to 1994, and a second act that runs from 1995 to 1998."
+            "The years from 1999 to 2008, with the cars of those years."
           ]
         },
         {
           "title": "How to play it",
           "paragraphs": [
-            "Download it free for Windows from itch.io: one exe, nothing to install. It is made for PC. The build on itch.io is 0.8. Build 0.12 is in testing and goes up when it is ready, and the pictures on this page were taken in it.",
+            "Download it free for Windows from itch.io: one exe, nothing to install. It is made for PC. The build on itch.io is 0.12, the one in the pictures on this page.",
             "It is early and changes from build to build. The models, code, music and voices are made with AI tools; the design and the story come from people. Tell us what feels wrong."
           ]
         }
