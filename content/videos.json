@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-19",
   "videos": [
     {
-      "id": "rUh7q7WBTTE",
-      "title": "Семнадцать дней, шесть новых игр: Golden Harbour Games, обзор студии за декабрь 2026",
-      "views": 0,
-      "short": false
-    },
-    {
-      "id": "-5YdLIL5tSY",
-      "title": "Seventeen days, six new games: Golden Harbour Games, December 2026 studio update",
-      "views": 0,
-      "short": false
-    },
-    {
-      "id": "G0U1OzOqSac",
-      "title": "«Правый руль: Зелёный угол»: декабрьское обновление. Грязь, ночная Шамора, дуэль, дрэг",
-      "views": 4,
-      "short": false
-    },
-    {
-      "id": "doZ5ljpniNs",
-      "title": "JDM Car Lot Tycoon: December update. Mud, a night run, a duel in traffic, drag, a port office",
-      "views": 6,
-      "short": false
-    },
-    {
-      "id": "juI2JBOxnws",
-      "title": "Что дальше в нашей игре про авторынок 90-х",
-      "views": 4,
+      "id": "tBnpVUoi-Sk",
+      "title": "If the message starts with \"dude\", I broke something",
+      "views": 58,
       "short": true
     },
     {
-      "id": "CXaG-wC8hGs",
-      "title": "Свой бокс на Змеинке и шкала заноса",
-      "views": 0,
+      "id": "UvQDGVbZxNI",
+      "title": "Two headsets, then a tower in New York. Who's mopping?",
+      "views": 56,
       "short": true
     },
     {
-      "id": "x9k_2-Vtp64",
-      "title": "Выкупи участок у соседа и открой своё дело",
-      "views": 49,
+      "id": "wGDt0Xrycaw",
+      "title": "We ran a real VR arcade in 2016. Now it's a pixel tycoon",
+      "views": 7,
       "short": true
     },
     {
-      "id": "EsGKRq-Zxbs",
-      "title": "What comes next in our 90s car lot game",
-      "views": 51,
+      "id": "-kjXqEKpzV4",
+      "title": "This AI took Europe and Africa. Then they found the plug",
+      "views": 103,
       "short": true
+    },
+    {
+      "id": "K98N5V5wfGU",
+      "title": "You are the AI, and you should lose",
+      "views": 72,
+      "short": true
+    },
+    {
+      "id": "p7yizWis34g",
+      "title": "His brother-in-law says it's junk. I say $4,410",
+      "views": 31,
+      "short": true
+    },
+    {
+      "id": "uZ8fpDzXMAA",
+      "title": "VR Arcade Story: Pixel Tycoon | First trailer",
+      "views": 5,
+      "short": false
+    },
+    {
+      "id": "4YFZmCjmDWY",
+      "title": "Planetary Government 0.14: the new first hour of our rogue-AI deckbuilder",
+      "views": 25,
+      "short": false
     }
   ]
 }

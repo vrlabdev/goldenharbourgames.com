@@ -45,6 +45,8 @@ const shareImage = (p) => `${SITE}${p}?v=${imgV(p)}`;
 const games = JSON.parse(read('content/games.json'));
 // The studio elsewhere: itch, X and the rest. Shown in the footer and given to search engines as sameAs.
 const links = JSON.parse(read('content/links.json'));
+// The Discord invite, taken from the links list, for the buttons that offer it by name.
+const DISCORD = links.find((l) => /discord\.(gg|com)/i.test(l.url))?.url;
 // The Instagram bio links: short /go/<path>/ pages and the /links/ hub (its games in order, its words).
 const bio = JSON.parse(read('content/bio.json'));
 // Analytics (content/analytics.json): Cloudflare Web Analytics counts page views without cookies; outbound
@@ -166,7 +168,7 @@ function voiceBlock(t, text, { up, g = null, title = t.voice.title, cls = '' } =
   return `<aside class="voice${cls ? ' ' + cls : ''}">
       <h2>${esc(title)}</h2>
 ${paras.map((x) => `      <p>${esc(x)}</p>`).join('\n')}
-      <p class="voice-links"><a class="button" href="mailto:${EMAIL}">${esc(v.email)}</a> <a class="button ghost" href="${lab.forum.url}">${esc(v.forum)} <span aria-hidden="true">↗</span></a>${g ? ` <a class="button ghost" href="${g.itch}#comments">${esc(v.itch)} <span aria-hidden="true">↗</span></a>` : ''}${up !== undefined && !g ? ` <a class="button ghost" href="${up}${t.path}${LOGP}">${esc(v.log)} <span aria-hidden="true">→</span></a>` : ''}${up !== undefined && !/voice-home/.test(cls) ? ` <a class="button ghost" href="${up}${t.path}#beta">${esc(t.beta.voice)} <span aria-hidden="true">→</span></a>` : ''}</p>
+      <p class="voice-links"><a class="button" href="mailto:${EMAIL}">${esc(v.email)}</a>${DISCORD ? ` <a class="button ghost" href="${DISCORD}">${esc(v.discord)} <span aria-hidden="true">↗</span></a>` : ''} <a class="button ghost" href="${lab.forum.url}">${esc(v.forum)} <span aria-hidden="true">↗</span></a>${g ? ` <a class="button ghost" href="${g.itch}#comments">${esc(v.itch)} <span aria-hidden="true">↗</span></a>` : ''}${up !== undefined && !g ? ` <a class="button ghost" href="${up}${t.path}${LOGP}">${esc(v.log)} <span aria-hidden="true">→</span></a>` : ''}${up !== undefined && !/voice-home/.test(cls) ? ` <a class="button ghost" href="${up}${t.path}#beta">${esc(t.beta.voice)} <span aria-hidden="true">→</span></a>` : ''}</p>
     </aside>`;
 }
 // Early beta testers: the reader types the address they want added and the button writes the email
@@ -312,7 +314,8 @@ ${games.map((g) => `          <a href="${up}${t.path}${playPath(g)}"${sub === pl
           ${navLink(LOGP, t.nav.log)}
           <a href="${anchor('channel')}">${esc(t.nav.videos)}</a>
           ${navLink(LAB, t.nav.experiments)}
-          <a href="${lab.forum.url}">${esc(t.nav.forum)} <span aria-hidden="true">↗</span></a>
+          <a href="${lab.forum.url}">${esc(t.nav.forum)} <span aria-hidden="true">↗</span></a>${DISCORD ? `
+          <a href="${DISCORD}">${esc(t.nav.discord)} <span aria-hidden="true">↗</span></a>` : ''}
         </div>
         <div class="menu-col">
           <h2>${esc(t.nav.g_studio)}</h2>
@@ -593,7 +596,7 @@ ${t.crew.how.map((p) => `          <li>${esc(p)}</li>`).join('\n')}
         <ul class="oars">
 ${t.crew.oars.map((o) => { const g = o.game ? games.find((x) => x.id === o.game) : null; return `          <li>${g ? `<a class="oar-game" href="${base}${playPath(g)}">${esc(t.games[g.id].title)}</a>` : `<span class="oar-game">${esc(t.crew.any_game)}</span>`}<span>${esc(o.text)}</span></li>`; }).join('\n')}
         </ul>
-        <p class="crew-cta"><a class="button" href="mailto:${EMAIL}?subject=${encodeURIComponent(t.crew.cta_subject)}">${esc(t.crew.cta)} <span aria-hidden="true">→</span></a></p>
+        <p class="crew-cta"><a class="button" href="mailto:${EMAIL}?subject=${encodeURIComponent(t.crew.cta_subject)}">${esc(t.crew.cta)} <span aria-hidden="true">→</span></a>${DISCORD ? ` <a class="button ghost" href="${DISCORD}">${esc(t.crew.discord)} <span aria-hidden="true">↗</span></a>` : ''}</p>
         <p class="crew-closing">${esc(t.crew.closing)}</p>
       </div>
     </div>
@@ -708,7 +711,7 @@ function page(t) {
   // chips above choose which games are on the ring. Without scripting it is a row that scrolls.
   const ringCards = games.map((g, i) => {
     const c = t.games[g.id];
-    const badge = g.new ? `<span class="badge">${esc(t.new)}</span>` : '';
+    const badge = g.soon ? `<span class="badge soon">${esc(t.soon)}</span>` : g.new ? `<span class="badge">${esc(t.new)}</span>` : '';
     return `        <article class="ring-card" data-game="${g.id}" data-index="${i}" data-platforms="${g.platforms.join(' ')}">
           <a class="ring-cover" href="${playPath(g)}" tabindex="-1" draggable="false"><img src="${up}${g.cover}" alt="${esc(c.title)}" width="630" height="500" draggable="false"${i === 0 ? ' fetchpriority="high"' : ' decoding="async"'}>${g.clip ? `<video class="ring-clip" data-src="${up}${g.clip}" muted loop playsinline preload="none" aria-hidden="true" disablepictureinpicture></video>` : ''}</a>
           <div class="ring-body">
@@ -720,6 +723,7 @@ function page(t) {
               <a class="play button" href="${playPath(g)}">${esc(goLabel(t, g))} <span aria-hidden="true">→</span></a>
               ${g.google_play ? `<a class="itch-link" href="${playLink(g, 'home')}">${esc(t.google_play)} <span aria-hidden="true">↗</span></a>
               ` : ''}${g.app_store ? `<a class="itch-link" href="${g.app_store}">${esc(t.app_store)} <span aria-hidden="true">↗</span></a>
+              ` : ''}${g.epic ? `<a class="itch-link" href="${g.epic}">${esc(t.epic)} <span aria-hidden="true">↗</span></a>
               ` : ''}${g.rustore && t.rustore ? `<a class="itch-link" href="${g.rustore}">${esc(t.rustore)} <span aria-hidden="true">↗</span></a>
               ` : ''}<a class="itch-link" href="${g.itch}">${esc(t.on_itch)} <span aria-hidden="true">↗</span></a>${trailerOf(g, t) ? `
               <a class="itch-link" href="${trailerOf(g, t)}" data-video="${ytId(trailerOf(g, t))}">${esc(t.trailer)} <span aria-hidden="true">▶</span></a>` : ''}
@@ -1114,7 +1118,8 @@ ${videoItems}
     <div class="contact-main reveal">
       <h2>${esc(t.contact.title)}</h2>
       <p class="contact-text">${esc(t.contact.text)}</p>
-      <a class="email" href="mailto:${EMAIL}">${EMAIL}</a>
+      <a class="email" href="mailto:${EMAIL}">${EMAIL}</a>${DISCORD ? `
+      <p class="contact-discord"><a class="button ghost" href="${DISCORD}">${esc(t.contact.discord)} <span aria-hidden="true">↗</span></a></p>` : ''}
     </div>
     ${betaBlock(t)}
   </section>
@@ -1131,7 +1136,7 @@ function playPage(t, g) {
   const sub = playPath(g);
   const [fw, fh] = g.frame;
   const portrait = fh > fw;
-  const badge = g.new ? `<span class="badge">${esc(t.new)}</span>` : '';
+  const badge = g.soon ? `<span class="badge soon">${esc(t.soon)}</span>` : g.new ? `<span class="badge">${esc(t.new)}</span>` : '';
   const aka = c.aka ? `\n        <p class="aka">${esc(c.aka)}</p>` : '';
   const note = esc(p.note) + (g.platforms.includes('phone') ? '' : ' ' + esc(p.note_tablet));
   const others = games.filter((x) => x.id !== g.id);
@@ -1150,7 +1155,7 @@ function playPage(t, g) {
     operatingSystem: 'Any',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     author: { '@type': 'Organization', name: 'Golden Harbour Games', url: SITE },
-    sameAs: [g.itch, g.google_play, g.app_store].filter(Boolean),
+    sameAs: [g.itch, g.google_play, g.app_store, g.epic].filter(Boolean),
   };
 
   return shell(t, sub, {
@@ -1185,7 +1190,7 @@ ${g.closed || g.download ? `    <div data-game="${g.id}" class="closed-stage" st
     </div>
 `}
     <div class="stage-bar">
-      <p class="stage-note">${g.download ? esc(p.download_bar) : g.closed ? esc(p.closed_bar) : note}</p>
+      <p class="stage-note">${g.download ? esc(p.download_bar) : g.closed ? esc(c.closed_bar || p.closed_bar) : note}</p>
       <p class="stage-links">
         <button type="button" class="stage-full" hidden>
           <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
@@ -1193,6 +1198,7 @@ ${g.closed || g.download ? `    <div data-game="${g.id}" class="closed-stage" st
         </button>
         ${g.google_play ? `<a class="itch-link" href="${playLink(g, 'play-page')}">${esc(p.google_play)} <span aria-hidden="true">↗</span></a>
         ` : ''}${g.app_store ? `<a class="itch-link" href="${g.app_store}">${esc(p.app_store)} <span aria-hidden="true">↗</span></a>
+        ` : ''}${g.epic ? `<a class="itch-link" href="${g.epic}">${esc(t.epic)} <span aria-hidden="true">↗</span></a>
         ` : ''}${g.rustore && p.rustore ? `<a class="itch-link" href="${g.rustore}">${esc(p.rustore)} <span aria-hidden="true">↗</span></a>
         ` : ''}<a class="itch-link" href="${g.itch}">${esc(p.itch)} <span aria-hidden="true">↗</span></a>${trailerOf(g, t) ? `
         <a class="itch-link" href="${trailerOf(g, t)}" data-video="${ytId(trailerOf(g, t))}">${esc(t.trailer)} <span aria-hidden="true">▶</span></a>` : ''}${g.shorts ? `

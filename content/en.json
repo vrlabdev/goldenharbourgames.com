@@ -21,7 +21,8 @@
     "g_games": "Games",
     "g_read": "Read and watch",
     "g_studio": "The studio",
-    "top": "Back to the top"
+    "top": "Back to the top",
+    "discord": "Discord"
   },
   "switch_label": "Language",
   "hero": {
@@ -802,62 +803,285 @@
         }
       ]
     },
+    "car-dealership-tycoon": {
+      "title": "Car Dealership Tycoon",
+      "text": "April 1984, a small American town. You have a dirt lot, an office trailer, $3,200 in cash and a $6,000 loan. Buy tired used cars, find out what the seller kept quiet, fix them up and sell them. The dues come in every Friday. Free in your browser.",
+      "tags": [
+        "Tycoon",
+        "Cars",
+        "Management"
+      ],
+      "seo_title": "Car Dealership Tycoon – a used car lot tycoon game set in 1984, free in the browser",
+      "seo_description": "April 1984: a dirt lot in a small American town, $3,200 in cash and a $6,000 loan. Buy used cars from people around town, inspect them, haggle, pull parts at the scrapyard, fix the cars and sell them before Friday’s dues. An early build, free in your browser.",
+      "intro": [
+        "Nothing runs on a timer. Your day has 8 working hours, and only what you do spends them: a drive across town, a proper look at a car, a buyer at the lot. A good day fits one buying trip, a stop at the scrapyard, some work in the shed and a few buyers.",
+        "Every car has 13 zones, from the bumpers and the glass to the brakes, the gearbox and the wiring. A thorough inspection takes an hour and finds what the seller kept quiet. Show him the faults you found and his price comes down. On the first day Marcus asks $2,400 for the Nova, and after a thorough look you can drive it home for $1,440."
+      ],
+      "shots": [
+        {
+          "src": "img/games/car-dealership-tycoon/shot_1.jpg",
+          "alt": "The town map: every car for sale has a name and a price."
+        },
+        {
+          "src": "img/games/car-dealership-tycoon/shot_2.jpg",
+          "alt": "The see-through view, for the parts under the body."
+        },
+        {
+          "src": "img/games/car-dealership-tycoon/shot_3.jpg",
+          "alt": "After a thorough inspection: red is damaged, yellow is worn, white is good."
+        },
+        {
+          "src": "img/games/car-dealership-tycoon/shot_4.jpg",
+          "alt": "Marcus asks $2,400 for the Nova. Every offer shows its chance in plain words."
+        },
+        {
+          "src": "img/games/car-dealership-tycoon/shot_5.jpg",
+          "alt": "Sal’s scrapyard. The wrecks that fit your car are marked."
+        },
+        {
+          "src": "img/games/car-dealership-tycoon/shot_6.jpg",
+          "alt": "The Nova on the lift, with each job and what it adds to the car’s value."
+        },
+        {
+          "src": "img/games/car-dealership-tycoon/shot_7.jpg",
+          "alt": "Sold to Walt Brennan, for cash."
+        },
+        {
+          "src": "img/games/car-dealership-tycoon/shot_8.jpg",
+          "alt": "Tuesday so far: where the money went."
+        }
+      ],
+      "sections": [
+        {
+          "title": "What is in this build",
+          "list": [
+            "Two guided days to learn the ropes, then free days with new cars, buyers and orders.",
+            "Sixteen models from five makes we made up for the game: sedans, wagons, coupes, hatchbacks and pickups.",
+            "Inspection, haggling, used parts from Sal’s scrapyard, workshop jobs, ads, and buyers who order a car.",
+            "Every Friday $450 is due. Miss two Fridays in a row and you are bankrupt. Pay off the whole $6,000 and the yard is yours.",
+            "Music and sound. The game saves by itself in your browser. English only for now."
+          ]
+        },
+        {
+          "title": "Where it is going",
+          "paragraphs": [
+            "This is version 0.2, the first build anyone outside the studio can play. Not in yet: lot upgrades, more staff, auctions, other towns and later years. The cars and the people are early models, and the prices and odds will change as people play.",
+            "Play it on a computer: the mouse does everything. We used AI tools for the code, the text, the 3D models, the music and the sound."
+          ]
+        }
+      ]
+    },
+    "forest-dispatch": {
+      "title": "Forest Dispatch",
+      "text": "Karelia, around the year 1000. People bring you their troubles, and you decide which keeper of the forest, the water, the field or the sky to turn to. A game on one painted map, in a closed test now.",
+      "tags": [
+        "Folklore",
+        "Management",
+        "Story"
+      ],
+      "seo_title": "Forest Dispatch – a game about a go-between for people and spirits in Karelia, a thousand years ago",
+      "seo_description": "Karelia, around the year 1000. People bring you their troubles, and you decide which keeper of the forest, the water, the field or the sky to turn to. Three shifts on one painted map, 25 cases and six keepers. In a closed test, in Russian and English.",
+      "closed_bar": "In a closed test on itch.io, in the browser.",
+      "intro": [
+        "You are fourteen, and you are learning from the old go-between who speaks for the settlement to the keepers of the forest, the water, the field and the sky. People come to you when something has gone wrong. There is grain on the granary floor every morning. A cow is gone and her bell can still be heard. The ale will not ferment, and sowing cannot start without it.",
+        "The whole game is played on one painted map. People wait at the yards, on the forest path, at the pier and at the crossing, several at a time, and each of them waits only a few hours. You click a person, hear the complaint and work out what is behind it. Sometimes a keeper is angry, sometimes a neighbour did it, and sometimes it was mice."
+      ],
+      "shots": [
+        {
+          "src": "img/games/forest-dispatch/shot_1.jpg",
+          "alt": "The settlement by the lake. Karelia, a thousand years ago."
+        },
+        {
+          "src": "img/games/forest-dispatch/shot_2.jpg",
+          "alt": "Lauri finds grain on his granary floor every morning. Each question costs an hour."
+        },
+        {
+          "src": "img/games/forest-dispatch/shot_3.jpg",
+          "alt": "Veden-Emä, mistress of the water: send her to help, or make peace with her."
+        },
+        {
+          "src": "img/games/forest-dispatch/shot_4.jpg",
+          "alt": "The storm on the first evening."
+        },
+        {
+          "src": "img/games/forest-dispatch/shot_5.jpg",
+          "alt": "The third shift: the yard across the lake has trouble with its spring."
+        },
+        {
+          "src": "img/games/forest-dispatch/shot_6.jpg",
+          "alt": "The six keepers and masters."
+        }
+      ],
+      "sections": [
+        {
+          "title": "What is in the test build",
+          "list": [
+            "Three shifts, 25 cases and six keepers. Hiisi, master of the forest, and Veden-Emä, mistress of the water, walk the map. The others belong to a place and cannot be sent anywhere.",
+            "A storm on the first evening, a flooded shore the next morning, and on the third day the sowing and a Norse trading boat at the pier.",
+            "People remember how you treated them, and each morning you are told what that has earned you or cost you.",
+            "Russian and English."
+          ]
+        },
+        {
+          "title": "Who is making it",
+          "paragraphs": [
+            "The idea and the world are Kseniya’s. She came to the studio as an intern in December 2026 and sent us four ideas for a new game, and this was the first of them. We are building it with her."
+          ]
+        },
+        {
+          "title": "Still being built",
+          "paragraphs": [
+            "These are the first three shifts of a year. Summer, autumn and winter are not made yet. The pictures, the sound and the music are stand-ins made with AI tools so the game can be judged with pictures on it, and the final art has not been chosen."
+          ]
+        }
+      ]
+    },
+    "tree-to-planet": {
+      "title": "Tree to Planet",
+      "text": "Grow one tree into a forest, a continent and a planet. A season lasts two seconds, and winter kills the small ones. A puzzle for a phone held upright, in a closed test now.",
+      "tags": [
+        "Puzzle",
+        "Nature",
+        "Strategy"
+      ],
+      "seo_title": "Tree to Planet – a puzzle game that grows one tree into a planet",
+      "seo_description": "Grow one tree into a clearing, a forest, mountains, a continent and a planet. A season lasts two seconds, winter kills small trees that stand alone, and each of the twelve trees plays its own way. Made for a phone held upright. In a closed test.",
+      "closed_bar": "In a closed test on itch.io. Made for a phone held upright.",
+      "intro": [
+        "You start as one tree on a small island. A season passes every two seconds. Tap next to the tree to grow a branch, and tap a branch to grow it bigger. When the crown is full the camera pulls back, and the whole tree turns out to be one tile of a clearing.",
+        "The camera pulls back seven times, from the tree to a clearing, a forest, a woodland, mountains, a valley, a continent and a planet. Each level has its own trouble. Winter kills small trees that stand alone. Weeds in the forest choke a small tree in summer. The valley gets a fire or a flood every second year."
+      ],
+      "shots": [
+        {
+          "src": "img/games/tree-to-planet/shot_1.jpg",
+          "alt": "The mountains: pines up to the snow line, and dry ground at the foot."
+        },
+        {
+          "src": "img/games/tree-to-planet/shot_2.jpg",
+          "alt": "The valley, where a fire or a flood comes every second year."
+        },
+        {
+          "src": "img/games/tree-to-planet/shot_3.jpg",
+          "alt": "A continent. Each piece of it was a whole level."
+        },
+        {
+          "src": "img/games/tree-to-planet/shot_4.jpg",
+          "alt": "Winter in the woodland."
+        },
+        {
+          "src": "img/games/tree-to-planet/shot_5.jpg",
+          "alt": "The planet, with the gauge for its air."
+        },
+        {
+          "src": "img/games/tree-to-planet/shot_6.jpg",
+          "alt": "After an era ends you play one board as a fungus."
+        }
+      ],
+      "sections": [
+        {
+          "title": "What is in the test build",
+          "list": [
+            "Twelve trees, and each plays its own way. A birch is cheap and seeds itself two tiles away, but a full-grown birch falls after five winters. An oak is slow and costly and casts the heaviest shade.",
+            "Three eras to a planet, five or six minutes each. An era ends in a long winter or a great fire, and the next one starts with a different tree.",
+            "Seeds stay with you from planet to planet. In the nursery they buy new trees, upgrades and head starts.",
+            "A field book of 22 places to find, and a shelf where every finished planet stands in a jar.",
+            "You can’t lose, but trees you lose slow you down, and a slow level earns fewer rings."
+          ]
+        },
+        {
+          "title": "How it plays",
+          "paragraphs": [
+            "It is made for a phone held upright and one finger, and it plays on a PC with a mouse too. Every tap is a note, and there is music under it."
+          ]
+        }
+      ]
+    },
     "green-corner-rpg": {
       "title": "Green Corner RPG",
-      "text": "Vladivostok, 1991. Sail to Japan as a young sailor, haggle for a car, fight your way out of the port and sell it on the Green Corner market. A 3D action role-playing game in the world of JDM Car Lot Tycoon, drawn like a graphic novel. Early, in a public test, free for Windows.",
+      "text": "Vladivostok, 1991. Come home from Japan with your first car, get it through the port and sell it on the Green Corner. Then the whole city is open: real streets, the traffic of the time and a lot to start from. A 3D role-playing game in the world of JDM Car Lot Tycoon. An early public test, free for Windows.",
       "tags": [
         "RPG",
         "Action",
         "Driving"
       ],
       "seo_title": "Green Corner RPG – a 3D role-playing game about the JDM car trade in 1990s Vladivostok",
-      "seo_description": "Vladivostok, 1991: a sailor brings his first Japanese car home, gets it through the port and sells it on the Green Corner market. A 3D action role-playing game in the world of JDM Car Lot Tycoon, in a graphic-novel look. For PC, English and Russian. An early public test, free for Windows.",
+      "seo_description": "Vladivostok, 1991: a sailor brings his first Japanese car home, gets it through the port and sells it on the Green Corner market. Then the whole city opens up, built from the real map. A 3D action role-playing game in the world of JDM Car Lot Tycoon. For PC, English and Russian. An early public test, free for Windows.",
       "intro": [
-        "You are one of four cousins, from Artyom, Neibuta, Churkin or Vtoraya Rechka, and where you grew up gives you your first perks. In autumn 1991 your uncle puts you on a cargo ship to Japan. The talks with the crew on the way decide what kind of man you are.",
-        "In Japan you look a car over and haggle for it in a yard, ship it home, get it through the port gate, drive it up the hill and sell it on the market. That is the part you can play today. The whole story runs to 2008: a lot of your own, rival lots, gangs, police and races."
+        "You are one of four cousins, from Artyom, Neibuta, Churkin or Vtoraya Rechka. In autumn 1991 your uncle puts you on a cargo ship to Japan. There you look a car over in a yard, haggle for it, ship it home, get it through the port gate and drive it up the hill to sell. That is the first car, and you can play it from start to finish.",
+        "After that the city is yours to drive. It is the real Vladivostok, built from its map: the port, Svetlanskaya, Egersheld and the Green Corner hill. The traffic is Zhigulis, Volgas and the first Japanese imports. The whole story runs to 2008."
       ],
       "shots": [
         {
           "src": "img/games/green-corner-rpg/shot_1.jpg",
-          "alt": "The Green Corner market on the hill: rows of cars, and buyers walking between them."
+          "alt": "Svetlanskaya in the centre of Vladivostok, October 1992, in a black Mark II."
         },
         {
           "src": "img/games/green-corner-rpg/shot_2.jpg",
-          "alt": "A fight at the Vladivostok port gate over a car just off the ship."
+          "alt": "Uncle Misha on his lot."
         },
         {
           "src": "img/games/green-corner-rpg/shot_3.jpg",
-          "alt": "Haggling with Mr Sato in a Japanese yard."
+          "alt": "Mr Sato in his yard in Japan. Your answers lean on your skills."
         },
         {
           "src": "img/games/green-corner-rpg/shot_4.jpg",
-          "alt": "The drive up to the Green Corner along the bay."
+          "alt": "Looking a Corolla over with a torch before you buy it."
         },
         {
           "src": "img/games/green-corner-rpg/shot_5.jpg",
-          "alt": "Autumn 1991, on the deck of a cargo ship bound for Japan."
+          "alt": "The port gate: your cousin Valery leans into the window."
         },
         {
           "src": "img/games/green-corner-rpg/shot_6.jpg",
           "alt": "Behind the wheel, in first person."
+        },
+        {
+          "src": "img/games/green-corner-rpg/shot_7.jpg",
+          "alt": "Selling the first car on the market at sunset."
+        },
+        {
+          "src": "img/games/green-corner-rpg/shot_8.jpg",
+          "alt": "The bosun hands out jobs on the way to Japan."
+        },
+        {
+          "src": "img/games/green-corner-rpg/shot_9.jpg",
+          "alt": "The centre on a January night."
+        },
+        {
+          "src": "img/games/green-corner-rpg/shot_10.jpg",
+          "alt": "The port from above."
+        },
+        {
+          "src": "img/games/green-corner-rpg/shot_11.jpg",
+          "alt": "A lot of your own in the mid-1990s."
         }
       ],
       "sections": [
         {
           "title": "What is in it today",
           "list": [
-            "The first car, from start to finish: the ship out, a yard in Japan, the ship back, the port, the drive and the market.",
-            "First person by default, with a switch to third person.",
-            "Talks with choices, haggling you can read, and a car inspection with the bonnet up.",
+            "The first car, from start to finish: the ship out, a yard in Japan, the ship back, the port, the road and the market.",
+            "The open city: you start on foot at Uncle Misha’s lot, pick a Corolla, a Mark II or a Skyline and drive where you like.",
+            "Real streets with Soviet house fronts and shop signs, and the cars of the time: Zhigulis, Volgas, Moskviches, UAZ vans and Japanese imports.",
+            "Talks with choices, haggling, and a car inspection with the bonnet up. First person by default, with a switch to third person.",
             "Short, rough fights. Nobody dies here: a fight ends in a knockout, and the worst case is hospital.",
-            "A drive up to the market with a police stop on the way. English and Russian."
+            "Voices, music and recorded engines. English and Russian."
+          ]
+        },
+        {
+          "title": "What comes next",
+          "list": [
+            "Four ways to start, one for each cousin: the sailor, the reseller, the trader on the uncle’s lot and the bandit.",
+            "A trade of your own: buy a car, find its faults, pull parts at the scrapyard, fix it and sell it, with dues to meet every week.",
+            "A lot that grows, night and winter, and police on the roads.",
+            "The story from 1992 to 1994, and a second act that runs from 1995 to 1998."
           ]
         },
         {
           "title": "How to play it",
           "paragraphs": [
-            "Download it free for Windows from itch.io: one exe, nothing to install. It is made for PC. It is an early public test, open to everyone, and new builds go up as they are ready.",
-            "Very early: the city, the people and the way they move are being rebuilt right now. The models, code, music and voices are made with AI tools; the design and the story come from people. Tell us what feels wrong."
+            "Download it free for Windows from itch.io: one exe, nothing to install. It is made for PC. The build on itch.io is 0.8. Build 0.12 is in testing and goes up when it is ready, and the pictures on this page were taken in it.",
+            "It is early and changes from build to build. The models, code, music and voices are made with AI tools; the design and the story come from people. Tell us what feels wrong."
           ]
         }
       ]
@@ -883,20 +1107,22 @@
       "When you tell us something is wrong, we fix it. The harbour log on the home page is where you can see it happen.",
       "We tell you what is made by a machine and what is made by a person. Always."
     ],
-    "letter_title": "How it is going (10 December 2026)",
+    "letter_title": "How it is going (20 December 2026)",
     "letter": [
-      "Seventeen games are in port now. Seven of them are on both Google Play and the App Store: Fire Season, Punch League, Orbital Jump Reloaded, JDM Car Lot Tycoon, VR Arcade Story, Stick vs. Weeds and Planetary Government. This week JDM Car Lot Tycoon 1.0.8 brought its racing career to iPhone, and VR Arcade Story, Stick vs. Weeds and Planetary Government got Game Center achievements there.",
-      "Three new ones started last week. Kosynka is classic Klondike where four fairy-tale kingdoms wake up as you play. Four Kingdoms Solitaire grew out of it: the same cards, but every column builds a little 3D village and the kingdoms lay siege to it. It has changed almost daily: every deal now opens with one simple rule, and the realm map is a carved wooden diorama. Green Corner RPG takes the world of JDM Car Lot Tycoon into 3D: Vladivostok in 1991, and a sailor bringing his first car home from Japan. It is open to everyone now, as an early download for Windows.",
-      "JDM Car Lot Tycoon got four new roads, a racing career and an office at the port, and we started a contest for your stories about the 90s car trade. People keep buying it, and we take that as trust.",
-      "Two interns joined us in December, and their reviews have already changed two games: JDM Car Lot Tycoon and Fire Season.",
+      "Twenty games are in port now. Seven of them are on both Google Play and the App Store: Fire Season, Punch League, Orbital Jump Reloaded, JDM Car Lot Tycoon, VR Arcade Story, Stick vs. Weeds and Planetary Government. This week JDM Car Lot Tycoon got a Lite mode for slow phones on Android, and its Google Play page now reads in all seventeen languages the game speaks.",
+      "Three new games started this week. Car Dealership Tycoon is a used car lot in a small American town in 1984, and it plays free in your browser. Forest Dispatch is set in Karelia a thousand years ago: people bring you their troubles, and you decide which keeper of the forest or the water to turn to. Tree to Planet grows one tree into a forest, a continent and a planet on a phone held upright. The last two are in closed tests, and you can ask for a place.",
+      "Green Corner RPG changed the most. Its city is now the real Vladivostok built from the map, and the cars and the people were made again. The build in testing has four ways to start and a second act that runs from 1995 to 1998.",
+      "Our two interns have reviewed five games since they joined in December, and every review changed the game. Forest Dispatch is Kseniya’s own idea, and we are building it with her.",
+      "We opened a Discord server on 20 December. There is a channel for each of the bigger games, one for bugs and one in Russian. It is nearly empty, so the first people in will decide what it turns into.",
       "The numbers are still small. The channel has passed sixty thousand views across two hundred films, most of them short ones about what we changed in a game and why.",
-      "What is not working yet: being found. Seventeen good small games nobody has heard of are still seventeen games nobody has heard of. So we keep posting, answer every comment and write pages like this one for the people who care how games get made.",
-      "Next: Green Corner RPG gets its city built as a real level and people who move better; Pirates of the Japan Sea waits for the Epic Games Store with its free demo ready; DEEP TRAWL keeps growing from what players say in the headset; Vladivostok Fortress is being rebuilt as a game about building the fortress and the life of the engineer who builds it; and the first human artist gets hired the month a game pays for one."
+      "What is not working yet: being found. Twenty good small games nobody has heard of are still twenty games nobody has heard of. So we keep posting, answer every comment and write pages like this one for the people who care how games get made.",
+      "Next: Pirates of the Japan Sea opens its free demo on the Epic Games Store on 22 December; build 0.12 of Green Corner RPG goes up on itch.io once we have played it through; DEEP TRAWL keeps growing from what players say in the headset; Vladivostok Fortress is being rebuilt as a game about building the fortress and the life of the engineer who builds it; and the first human artist gets hired the month a game pays for one."
     ]
   },
   "contact": {
     "title": "Say hello",
-    "text": "Press, players, publishers, or someone who has driven the M60 in a Leaf: we read everything."
+    "text": "Press, players, publishers, or someone who has driven the M60 in a Leaf: we read everything.",
+    "discord": "Join our Discord"
   },
   "footer": "Sydney, Australia",
   "hint": {
@@ -1372,7 +1598,7 @@
   "crew": {
     "title": "Game development internships and open projects",
     "seo_title": "Game development internships and open projects (remote) – Golden Harbour Games",
-    "description": "Work on real, released indie games, remotely. Students can do a course placement in game design, programming, art or sound; anyone can take an open project as an independent contributor, for credit and a share of the game’s revenue.",
+    "description": "Help make real, released indie games, remotely and in your own time. Students can do a course placement in game design, programming, art or sound. Anyone can take an open project as a volunteer, for credit, a reference and finished work for a portfolio.",
     "lede": "Work on real games that are already on the App Store and Google Play. Pick a game, make one part of it better, and put your name in its credits.",
     "get_title": "What you get",
     "get": [
@@ -1380,13 +1606,13 @@
       "Your name in the credits of the game and on this site.",
       "Something finished for your portfolio: a level, a character, a soundtrack, a feature, a language.",
       "The full source code and our tools, including the AI tools we build with, and one of us in a chat when you are stuck.",
-      "A share of the game’s revenue for open projects, agreed in writing before you start."
+      "A written reference from the studio, if you want one."
     ],
     "how_title": "How it works",
     "how": [
       "Choose a game and the part you want to work on. The open projects are listed here; your own idea is welcome too.",
       "Email us. Say what you would like to do and show us anything you have made, finished or not. We answer within a few days.",
-      "We put it in writing: what the project is, what finished looks like, who owns the work and what your share is.",
+      "We put it in writing: what the project is, what finished looks like and who owns the work.",
       "You work remotely, when it suits you. Most projects are a few weeks of spare time.",
       "Your work ships in the game, with your name on it."
     ],
@@ -1395,17 +1621,17 @@
     "oars_title": "Open projects right now",
     "cta": "Apply by email",
     "cta_subject": "Open project: ",
-    "closing": "No form and no deadline. One email is enough to start.",
+    "closing": "No form and no deadline. One email is enough to start, or ask in the helpers channel on our Discord server.",
     "any_game": "Any game",
     "faq_title": "Questions people ask",
     "faq": [
       [
         "Is it paid?",
-        "An open project pays a share of the game’s revenue, agreed in writing before you start, plus credit. There is no wage and nothing up front. Our games earn little so far, and we will tell you the real numbers in the first email. You never pay us anything."
+        "No. This is free help from people who want to make games. There is no wage, and you never pay us anything. What you get is your work in a released game, your name in its credits, the source code and tools to learn from, and one of us in a chat when you are stuck."
       ],
       [
         "Is this an internship?",
-        "Only if your course requires a placement and your school arranges it with us. Everything else on this page is an open project: you are an independent contributor, not an intern and not an employee."
+        "Only if your course requires a placement and your school arranges it with us. Everything else on this page is an open project: you are a volunteer, not an intern and not an employee."
       ],
       [
         "Is it remote?",
@@ -1425,7 +1651,7 @@
       ],
       [
         "Who owns what I make?",
-        "It becomes part of the game, so the studio needs the right to ship and keep it. The agreement says so in plain words, along with your credit and your share. You can always show the work in your portfolio."
+        "It becomes part of the game, so the studio needs the right to ship and keep it. We say so in plain words before you start, along with how you are credited. You can always show the work in your portfolio."
       ],
       [
         "When can I start?",
@@ -1433,6 +1659,18 @@
       ]
     ],
     "oars": [
+      {
+        "game": "forest-dispatch",
+        "text": "Writing and research: troubles for the summer, autumn and winter shifts, checked against Karelian folklore."
+      },
+      {
+        "game": "car-dealership-tycoon",
+        "text": "Testing: run the lot for two weeks of game time and tell us where you got stuck."
+      },
+      {
+        "game": "tree-to-planet",
+        "text": "Testing on your phone: finish a planet and tell us which level lost you."
+      },
       {
         "game": "aerofire-command",
         "text": "Level design: a new region on the globe, with its own trees, wind and fires."
@@ -1474,14 +1712,15 @@
     "ways": [
       [
         "Open projects",
-        "For anyone, anywhere. You take one project as an independent contributor: you choose it, you work in your own time on your own equipment, and you are paid a share of what the game earns, under a written agreement."
+        "For anyone, anywhere. You take one project as a volunteer: you choose it, you work in your own time on your own equipment, and you can stop whenever you like. It is unpaid."
       ],
       [
         "Internships for students",
-        "If your course requires a placement, we can host it. It is arranged with your school, follows its rules on hours, supervision and reports, and is built around what you need to learn. Our first interns started in December 2026, and their reviews have already changed JDM Car Lot Tycoon and Fire Season."
+        "If your course requires a placement, we can host it. It is arranged with your school, follows its rules on hours, supervision and reports, and is built around what you need to learn. Our first interns started in December 2026. Their reviews have already changed five games, and one of them is now making a game of her own with us, Forest Dispatch."
       ]
     ],
-    "status_note": "An open project is not a job and not employment. Nobody sets your hours, and you are free to work for anyone else at the same time."
+    "status_note": "An open project is not a job and not employment. Nobody sets your hours, and you can stop at any time.",
+    "discord": "Ask on Discord"
   },
   "app_store": "App Store",
   "creed": {
@@ -1560,12 +1799,13 @@
     "studio_title": "We build in the open",
     "studio": [
       "None of our games is finished, and that is on purpose. Each one is in active development: we try an idea, put it in front of players, keep what works and change the rest, one step at a time.",
-      "You can reach us by email, in the comments on itch.io or on our forum. We read every message and act on it. The harbour log shows what changed and when."
+      "You can reach us by email, on Discord, in the comments on itch.io or on our forum. We read every message and act on it. The harbour log shows what changed and when."
     ],
     "email": "Email us",
     "forum": "The forum",
     "itch": "Comments on itch.io",
-    "log": "The harbour log"
+    "log": "The harbour log",
+    "discord": "Discord"
   },
   "log_page": {
     "seo_title": "Harbour log: devlogs and changes – Golden Harbour Games",
@@ -1603,5 +1843,7 @@
     "copied": "Copied. Paste it into a new email to contact@goldenharbourgames.com and send it."
   },
   "lang_count": "{n} languages",
-  "about_game": "About the game"
+  "about_game": "About the game",
+  "soon": "Coming",
+  "epic": "Epic Games Store"
 }

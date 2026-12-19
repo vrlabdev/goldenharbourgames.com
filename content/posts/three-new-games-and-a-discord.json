@@ -1,0 +1,176 @@
+{
+  "slug": "three-new-games-and-a-discord",
+  "date": "2026-12-20",
+  "game": null,
+  "cover": "img/log/three-new-games-and-a-discord/rpg.jpg",
+  "size": [
+    1600,
+    900
+  ],
+  "en": {
+    "title": "Three new games, a bigger Vladivostok and a Discord server",
+    "description": "Car Dealership Tycoon, Forest Dispatch and Tree to Planet started this week. Green Corner RPG has new pictures and a second act in testing. And the studio has a Discord server now.",
+    "body": [
+      {
+        "p": "Ten days ago we wrote that the studio had seventeen games. It has twenty now. Here is what started this week, what changed in Green Corner RPG, and where to find us from today."
+      },
+      {
+        "h": "Car Dealership Tycoon"
+      },
+      {
+        "p": "April 1984, a small American town. You have a dirt lot, an office trailer, $3,200 in cash and a $6,000 loan. You buy tired used cars from people around town, find out what the seller kept quiet, fix the cars with your yard helper and sell them. Every Friday $450 is due."
+      },
+      {
+        "img": "img/log/three-new-games-and-a-discord/cdt.jpg",
+        "alt": "A car after a thorough inspection: red is damaged, yellow is worn, white is good."
+      },
+      {
+        "p": "Nothing runs on a timer. A day has 8 working hours, and only what you do spends them. Our own first play test set those numbers: the day went from 5 hours to 8, and a drive across town went from an hour to a few minutes."
+      },
+      {
+        "p": "It is version 0.2, in English, and it [plays free in your browser](https://goldenharbourgames.com/play/car-dealership-tycoon/)."
+      },
+      {
+        "h": "Forest Dispatch"
+      },
+      {
+        "p": "Karelia, around the year 1000. You are fourteen and learning from the old go-between who speaks for the settlement to the keepers of the forest, the water, the field and the sky. People come to you when something has gone wrong, and you work out what is behind it. Sometimes a keeper is angry, sometimes a neighbour did it, and sometimes it was mice."
+      },
+      {
+        "img": "img/log/three-new-games-and-a-discord/fd.jpg",
+        "alt": "Lauri finds grain on his granary floor every morning."
+      },
+      {
+        "p": "The idea is Kseniya’s. She joined us as an intern at the start of December, reviewed four of our games and then sent four ideas for a new one. This was the first. The build has three shifts, 25 cases and six keepers, in Russian and English. It is in a closed test, and you can [ask for a place on its page](https://goldenharbourgames.com/play/forest-dispatch/)."
+      },
+      {
+        "h": "Tree to Planet"
+      },
+      {
+        "p": "You start as one tree on a small island, and a season passes every two seconds. Fill the crown and the camera pulls back: the whole tree was one tile of a clearing. It pulls back seven times, up to a planet, and every level has its own trouble. Winter kills small trees that stand alone, weeds choke them in summer, and the valley gets a fire or a flood every second year."
+      },
+      {
+        "img": "img/log/three-new-games-and-a-discord/ttp.jpg",
+        "alt": "A continent. Each piece of it was a whole level."
+      },
+      {
+        "p": "It is made for a phone held upright and one finger. This one is also in a [closed test](https://goldenharbourgames.com/play/tree-to-planet/)."
+      },
+      {
+        "h": "Green Corner RPG"
+      },
+      {
+        "p": "The pictures on the game’s page were from the first week of December, and the game has changed a lot since. The city is now the real Vladivostok built from its map, with Soviet house fronts and shop signs. The cars were made again, and so were the people."
+      },
+      {
+        "img": "img/log/three-new-games-and-a-discord/rpg.jpg",
+        "alt": "Svetlanskaya in the centre of Vladivostok, October 1992."
+      },
+      {
+        "p": "The download on itch.io is still build 0.8: the first car from Japan, then the open city. Build 0.12 is in testing. It has four ways to start, one for each cousin, a trade of your own with dues every week, night and winter, and a second act that runs from 1995 to 1998. [The new pictures are on the game’s page](https://goldenharbourgames.com/play/green-corner-rpg/)."
+      },
+      {
+        "h": "Discord"
+      },
+      {
+        "p": "We opened a [Discord server](https://discord.gg/zGbgHs7dBN) today. There is a channel for each of the bigger games, one for bugs and one in Russian. It is nearly empty, so the first people in will decide what it turns into. Email and the comments on itch.io work as before."
+      },
+      {
+        "h": "Also since the last update"
+      },
+      {
+        "list": [
+          "JDM Car Lot Tycoon on Android got a Lite mode for slow phones, and its Google Play page now reads in all seventeen languages of the game.",
+          "Punch League has bigger cards and bigger text on phones, in the browser and in the Google Play beta.",
+          "Planetary Government 0.14 opens with a cartoon intro and a tutorial, and the Hive-Mind line is free with its whole tree.",
+          "DEEP TRAWL speaks Turkish now, next to English and Russian.",
+          "Kosynka 0.12 has slower, clearer scenes, a raven on your shoulder, and Undo and Hint buttons on the table.",
+          "Pirates of the Japan Sea opens its free demo on the Epic Games Store on 22 December."
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "title": "Три новые игры, большой Владивосток и сервер в Discord",
+    "description": "На этой неделе начались Car Dealership Tycoon, «Лесная служба» и Tree to Planet. У «РПГ про Зелёный угол» новые картинки и второй акт в проверке. А у студии теперь есть сервер в Discord.",
+    "body": [
+      {
+        "p": "Десять дней назад мы писали, что у студии семнадцать игр. Теперь их двадцать. Здесь о том, что началось на этой неделе, что изменилось в «РПГ про Зелёный угол» и где нас искать с сегодняшнего дня."
+      },
+      {
+        "h": "Car Dealership Tycoon"
+      },
+      {
+        "p": "Апрель 1984 года, маленький американский городок. У вас пустая площадка, вагончик-контора, 3 200 долларов наличными и долг 6 000. Вы покупаете у частников уставшие подержанные машины, выясняете, о чём промолчал продавец, чините машины вместе с помощником и продаёте. Каждую пятницу нужно отдать 450 долларов."
+      },
+      {
+        "img": "img/log/three-new-games-and-a-discord/cdt.jpg",
+        "alt": "Машина после тщательного осмотра: красное повреждено, жёлтое изношено, белое в порядке."
+      },
+      {
+        "p": "Таймеров нет. В дне 8 рабочих часов, и тратят их только ваши действия. Эти числа появились после нашего первого теста: день вырос с 5 часов до 8, а поездка через город сократилась с часа до нескольких минут."
+      },
+      {
+        "p": "Это версия 0.2, на английском, и в неё можно [бесплатно играть в браузере](https://goldenharbourgames.com/ru/play/car-dealership-tycoon/)."
+      },
+      {
+        "h": "Лесная служба"
+      },
+      {
+        "p": "Карелия, около 1000 года. Вам четырнадцать, и вы учитесь у старого посредника, который говорит за поселение с хранителями леса, воды, поля и неба. К вам приходят, когда что-то пошло не так, а вы разбираетесь, что за этим стоит. Иногда сердится хранитель, иногда виноват сосед, а иногда это мыши."
+      },
+      {
+        "img": "img/log/three-new-games-and-a-discord/fd.jpg",
+        "alt": "Лаури каждое утро находит зерно на полу амбара."
+      },
+      {
+        "p": "Идею придумала Ксения. Она пришла к нам на практику в начале декабря, разобрала четыре наши игры, а потом прислала четыре идеи для новой. Эта была первой. В сборке три смены, 25 дел и шесть хранителей, на русском и английском. Игра в закрытом тесте, и [на её странице](https://goldenharbourgames.com/ru/play/forest-dispatch/) можно попроситься в него."
+      },
+      {
+        "h": "Tree to Planet"
+      },
+      {
+        "p": "Вы начинаете одним деревом на маленьком острове, и сезон проходит каждые две секунды. Заполните крону, и камера отъедет: всё дерево было одной клеткой поляны. Она отъезжает семь раз, до целой планеты, и у каждого уровня своя беда. Зима убивает маленькие деревья, которые стоят одни, летом их душат сорняки, а в долине каждый второй год случается пожар или наводнение."
+      },
+      {
+        "img": "img/log/three-new-games-and-a-discord/ttp.jpg",
+        "alt": "Континент. Каждый его кусок был целым уровнем."
+      },
+      {
+        "p": "Игра сделана для телефона в вертикальном положении и одного пальца. Она тоже в [закрытом тесте](https://goldenharbourgames.com/ru/play/tree-to-planet/)."
+      },
+      {
+        "h": "РПГ про Зелёный угол"
+      },
+      {
+        "p": "Картинки на странице игры были сняты в первую неделю декабря, и с тех пор игра сильно изменилась. Город теперь настоящий Владивосток, построенный по карте, с советскими фасадами и вывесками. Машины сделаны заново, и люди тоже."
+      },
+      {
+        "img": "img/log/three-new-games-and-a-discord/rpg.jpg",
+        "alt": "Светланская в центре Владивостока, октябрь 1992 года."
+      },
+      {
+        "p": "На itch.io пока лежит версия 0.8: первая машина из Японии, а потом открытый город. Версия 0.12 проходит проверку. В ней четыре начала, по одному на каждого брата, своё дело со счетами каждую неделю, ночь и зима и второй акт, с 1995 по 1998 год. [Новые картинки на странице игры](https://goldenharbourgames.com/ru/play/green-corner-rpg/)."
+      },
+      {
+        "h": "Discord"
+      },
+      {
+        "p": "Сегодня мы открыли [сервер в Discord](https://discord.gg/zGbgHs7dBN). Там есть канал для каждой из больших игр, канал для ошибок и канал на русском. Он почти пустой, так что каким он станет, решат первые, кто придёт. Почта и комментарии на itch.io работают как раньше."
+      },
+      {
+        "h": "Что ещё случилось с прошлого обзора"
+      },
+      {
+        "list": [
+          "«Правый руль» на Android получил облегчённый режим для слабых телефонов, а его страница в Google Play теперь переведена на все семнадцать языков игры.",
+          "В Punch League на телефоне стали крупнее карты и текст: в браузере и в бета-версии в Google Play.",
+          "Planetary Government 0.14 начинается с мультяшного вступления и обучения, а линия Hive-Mind бесплатна со всем своим деревом.",
+          "DEEP TRAWL теперь и на турецком, вместе с английским и русским.",
+          "В «Косынке» 0.12 сцены идут спокойнее и понятнее, на плече сидит ворон, а на столе появились кнопки «Отмена» и «Подсказка».",
+          "22 декабря у «Пиратов Японского моря» открывается бесплатное демо в Epic Games Store."
+        ]
+      }
+    ]
+  }
+}

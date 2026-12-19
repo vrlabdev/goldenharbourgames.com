@@ -130,6 +130,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; m
   display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 6px;
   background: var(--red); color: var(--ink); font-weight: 600; font-size: 12.5px;
 }
+.badge.soon { background: var(--gold); }
+.contact-discord { margin: 22px 0 0; }
 .aka { margin: -6px 0 0; font-size: 14px; color: var(--muted); }
 .play {
   align-self: flex-start;

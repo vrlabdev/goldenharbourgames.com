@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-20",
+    "game": null,
+    "post": "three-new-games-and-a-discord",
+    "en": "Three new games this week, new pictures of Green Corner RPG, and a Discord server: a channel for each of the bigger games, one for bugs and one in Russian.",
+    "ru": "Три новые игры за неделю, новые картинки «РПГ про Зелёный угол» и сервер в Discord: канал для каждой из больших игр, канал для ошибок и канал на русском."
+  },
+  {
+    "date": "2026-12-20",
+    "game": "green-corner-rpg",
+    "en": "Green Corner RPG: new pictures from build 0.12, which is in testing. It has four ways to start, a trade of your own, night and winter, and a second act from 1995 to 1998.",
+    "ru": "«РПГ про Зелёный угол»: новые картинки из версии 0.12, которая проходит проверку. В ней четыре начала, своё дело, ночь и зима и второй акт, с 1995 по 1998 год."
+  },
+  {
+    "date": "2026-12-19",
+    "game": "forest-dispatch",
+    "en": "Forest Dispatch is in a closed test: Karelia around the year 1000, three shifts on one painted map, 25 cases and six keepers.",
+    "ru": "«Лесная служба» в закрытом тесте: Карелия около 1000 года, три смены на одной нарисованной карте, 25 дел и шесть хранителей."
+  },
+  {
+    "date": "2026-12-19",
+    "game": "tree-to-planet",
+    "en": "Tree to Planet is in a closed test: one tree grows into a forest, a continent and a planet, on a phone held upright.",
+    "ru": "Tree to Planet в закрытом тесте: из одного дерева вырастают лес, континент и планета, на телефоне в вертикальном положении."
+  },
+  {
+    "date": "2026-12-19",
+    "game": "jdm-car-lot-tycoon",
+    "en": "JDM Car Lot Tycoon on Android: a Lite mode for slow phones, and the Google Play page in all 17 languages of the game.",
+    "ru": "«Правый руль» на Android: облегчённый режим для слабых телефонов и страница в Google Play на всех 17 языках игры."
+  },
+  {
+    "date": "2026-12-19",
+    "game": "kosynka",
+    "en": "Kosynka 0.12: slower, clearer scenes, a raven on your shoulder, Undo and Hint buttons on the table, and English voices.",
+    "ru": "«Косынка» 0.12: сцены идут спокойнее и понятнее, на плече сидит ворон, на столе появились кнопки «Отмена» и «Подсказка», а ещё добавлены английские голоса."
+  },
+  {
+    "date": "2026-12-18",
+    "game": "punch-league",
+    "en": "Punch League in the browser and in the Google Play beta: bigger cards, bigger text and plainer words for phones.",
+    "ru": "Punch League в браузере и в бета-версии в Google Play: карты и текст крупнее, слова проще, всё для телефона."
+  },
+  {
+    "date": "2026-12-17",
+    "game": "deep-trawl",
+    "en": "DEEP TRAWL 0.12.2 speaks Turkish, next to English and Russian.",
+    "ru": "DEEP TRAWL 0.12.2 теперь и на турецком, вместе с английским и русским."
+  },
+  {
+    "date": "2026-12-15",
+    "game": "car-dealership-tycoon",
+    "en": "Car Dealership Tycoon is open to everyone on itch.io: a used car lot in a small American town in 1984, free in your browser.",
+    "ru": "Car Dealership Tycoon открыта для всех на itch.io: площадка подержанных машин в американском городке 1984 года, бесплатно в браузере."
+  },
+  {
+    "date": "2026-12-12",
+    "game": "planetary-government",
+    "en": "Planetary Government 0.14, “First hour”: a cartoon intro and a tutorial, and the Hive-Mind line is free with its whole tree.",
+    "ru": "Planetary Government 0.14, «Первый час»: мультяшное вступление и обучение, а линия Hive-Mind бесплатна со всем своим деревом."
+  },
+  {
     "date": "2026-12-10",
     "game": null,
     "post": "seventeen-days-six-new-games",
