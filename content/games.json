@@ -1,36 +1,5 @@
 [
   {
-    "id": "aerofire-command",
-    "itch": "https://goldenharbourgames.itch.io/aerofire-command",
-    "cover": "img/aerofire-command.jpg",
-    "platforms": [
-      "android",
-      "ios",
-      "windows",
-      "browser"
-    ],
-    "languages": [
-      "EN",
-      "RU",
-      "ES",
-      "ID",
-      "ZH",
-      "TR",
-      "TH",
-      "DE"
-    ],
-    "embed": 19389548,
-    "frame": [
-      1280,
-      720
-    ],
-    "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.aerofiredraw",
-    "trailer": "https://www.youtube.com/watch?v=5c9urndqa8E",
-    "shorts": "https://www.youtube.com/playlist?list=PLBSqnmgdfS_8",
-    "clip": "img/clips/aerofire-command.mp4",
-    "app_store": "https://apps.apple.com/app/aerofire-command-fire-season/id6829015573"
-  },
-  {
     "id": "car-dealership-tycoon",
     "itch": "https://goldenharbourgames.itch.io/car-dealership-tycoon",
     "cover": "img/car-dealership-tycoon.jpg",
@@ -41,24 +10,6 @@
       "EN"
     ],
     "embed": 21428230,
-    "frame": [
-      1280,
-      720
-    ],
-    "new": true
-  },
-  {
-    "id": "green-corner-rpg",
-    "itch": "https://goldenharbourgames.itch.io/green-corner-rpg",
-    "cover": "img/green-corner-rpg.jpg",
-    "platforms": [
-      "windows"
-    ],
-    "languages": [
-      "EN",
-      "RU"
-    ],
-    "download": true,
     "frame": [
       1280,
       720
@@ -102,12 +53,89 @@
     "soon": true
   },
   {
-    "id": "punch-league",
-    "itch": "https://goldenharbourgames.itch.io/punch-league",
-    "cover": "img/punch-league.jpg",
+    "id": "green-corner-rpg",
+    "itch": "https://goldenharbourgames.itch.io/green-corner-rpg",
+    "cover": "img/green-corner-rpg.jpg",
+    "platforms": [
+      "windows"
+    ],
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "download": true,
+    "frame": [
+      1280,
+      720
+    ],
+    "new": true
+  },
+  {
+    "id": "four-kingdoms-solitaire",
+    "itch": "https://goldenharbourgames.itch.io/four-kingdoms-solitaire",
+    "cover": "img/four-kingdoms-solitaire.jpg",
+    "platforms": [
+      "browser"
+    ],
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "embed": 21141955,
+    "frame": [
+      1280,
+      720
+    ],
+    "new": true
+  },
+  {
+    "id": "kosynka",
+    "itch": "https://goldenharbourgames.itch.io/kosynka",
+    "cover": "img/kosynka.jpg",
+    "platforms": [
+      "browser"
+    ],
+    "languages": [
+      "RU",
+      "EN"
+    ],
+    "embed": 21145861,
+    "frame": [
+      1280,
+      720
+    ],
+    "new": true
+  },
+  {
+    "id": "pirates-of-the-japan-sea",
+    "itch": "https://goldenharbourgames.itch.io/pirates-of-the-japan-sea",
+    "cover": "img/pirates-of-the-japan-sea.jpg",
+    "platforms": [
+      "windows",
+      "browser"
+    ],
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "embed": 20685227,
+    "frame": [
+      1280,
+      720
+    ],
+    "trailer": "https://www.youtube.com/watch?v=kpCcGUGlbjc",
+    "trailer_ru": "https://www.youtube.com/watch?v=2stU1R7WGI8",
+    "trailer_poster": "img/games/pirates-of-the-japan-sea/trailer.jpg",
+    "epic": "https://store.epicgames.com/p/pirates-of-the-japan-sea-252967"
+  },
+  {
+    "id": "jdm-car-lot-tycoon",
+    "itch": "https://goldenharbourgames.itch.io/green-corner",
+    "cover": "img/jdm-car-lot-tycoon.jpg",
     "platforms": [
       "android",
       "ios",
+      "windows",
       "browser",
       "phone"
     ],
@@ -115,16 +143,49 @@
       "EN",
       "RU"
     ],
-    "embed": 19389540,
+    "embed": 20686863,
     "frame": [
-      960,
-      540
+      1280,
+      720
     ],
-    "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.punchleague",
-    "trailer": "https://www.youtube.com/watch?v=EMJKUC5606c",
-    "rustore": "https://www.rustore.ru/catalog/app/com.vrlabdv.punchleague",
-    "clip": "img/clips/punch-league.mp4",
-    "app_store": "https://apps.apple.com/app/punch-league/id6827402540"
+    "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.greencorner",
+    "app_store": "https://apps.apple.com/app/jdm-car-lot-tycoon/id6837887107",
+    "trailer": "https://www.youtube.com/watch?v=doZ5ljpniNs",
+    "trailer_ru": "https://www.youtube.com/watch?v=G0U1OzOqSac",
+    "trailer_poster": "img/games/jdm-car-lot-tycoon/trailer_en.jpg",
+    "trailer_poster_ru": "img/games/jdm-car-lot-tycoon/trailer_ru.jpg",
+    "shorts": "https://www.youtube.com/playlist?list=PLTuTD7ki6z_o"
+  },
+  {
+    "id": "aerofire-command",
+    "itch": "https://goldenharbourgames.itch.io/aerofire-command",
+    "cover": "img/aerofire-command.jpg",
+    "platforms": [
+      "android",
+      "ios",
+      "windows",
+      "browser"
+    ],
+    "languages": [
+      "EN",
+      "RU",
+      "ES",
+      "ID",
+      "ZH",
+      "TR",
+      "TH",
+      "DE"
+    ],
+    "embed": 19389548,
+    "frame": [
+      1280,
+      720
+    ],
+    "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.aerofiredraw",
+    "trailer": "https://www.youtube.com/watch?v=5c9urndqa8E",
+    "shorts": "https://www.youtube.com/playlist?list=PLBSqnmgdfS_8",
+    "clip": "img/clips/aerofire-command.mp4",
+    "app_store": "https://apps.apple.com/app/aerofire-command-fire-season/id6829015573"
   },
   {
     "id": "planetary-government",
@@ -175,13 +236,12 @@
     ]
   },
   {
-    "id": "jdm-car-lot-tycoon",
-    "itch": "https://goldenharbourgames.itch.io/green-corner",
-    "cover": "img/jdm-car-lot-tycoon.jpg",
+    "id": "punch-league",
+    "itch": "https://goldenharbourgames.itch.io/punch-league",
+    "cover": "img/punch-league.jpg",
     "platforms": [
       "android",
       "ios",
-      "windows",
       "browser",
       "phone"
     ],
@@ -189,76 +249,16 @@
       "EN",
       "RU"
     ],
-    "embed": 20686863,
+    "embed": 19389540,
     "frame": [
-      1280,
-      720
+      960,
+      540
     ],
-    "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.greencorner",
-    "app_store": "https://apps.apple.com/app/jdm-car-lot-tycoon/id6837887107",
-    "trailer": "https://www.youtube.com/watch?v=doZ5ljpniNs",
-    "trailer_ru": "https://www.youtube.com/watch?v=G0U1OzOqSac",
-    "trailer_poster": "img/games/jdm-car-lot-tycoon/trailer_en.jpg",
-    "trailer_poster_ru": "img/games/jdm-car-lot-tycoon/trailer_ru.jpg",
-    "shorts": "https://www.youtube.com/playlist?list=PLTuTD7ki6z_o"
-  },
-  {
-    "id": "pirates-of-the-japan-sea",
-    "itch": "https://goldenharbourgames.itch.io/pirates-of-the-japan-sea",
-    "cover": "img/pirates-of-the-japan-sea.jpg",
-    "platforms": [
-      "windows",
-      "browser"
-    ],
-    "languages": [
-      "EN",
-      "RU"
-    ],
-    "embed": 20685227,
-    "frame": [
-      1280,
-      720
-    ],
-    "trailer": "https://www.youtube.com/watch?v=kpCcGUGlbjc",
-    "trailer_ru": "https://www.youtube.com/watch?v=2stU1R7WGI8",
-    "trailer_poster": "img/games/pirates-of-the-japan-sea/trailer.jpg",
-    "epic": "https://store.epicgames.com/p/pirates-of-the-japan-sea-252967"
-  },
-  {
-    "id": "four-kingdoms-solitaire",
-    "itch": "https://goldenharbourgames.itch.io/four-kingdoms-solitaire",
-    "cover": "img/four-kingdoms-solitaire.jpg",
-    "platforms": [
-      "browser"
-    ],
-    "languages": [
-      "EN",
-      "RU"
-    ],
-    "embed": 21141955,
-    "frame": [
-      1280,
-      720
-    ],
-    "new": true
-  },
-  {
-    "id": "kosynka",
-    "itch": "https://goldenharbourgames.itch.io/kosynka",
-    "cover": "img/kosynka.jpg",
-    "platforms": [
-      "browser"
-    ],
-    "languages": [
-      "RU",
-      "EN"
-    ],
-    "embed": 21145861,
-    "frame": [
-      1280,
-      720
-    ],
-    "new": true
+    "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.punchleague",
+    "trailer": "https://www.youtube.com/watch?v=EMJKUC5606c",
+    "rustore": "https://www.rustore.ru/catalog/app/com.vrlabdv.punchleague",
+    "clip": "img/clips/punch-league.mp4",
+    "app_store": "https://apps.apple.com/app/punch-league/id6827402540"
   },
   {
     "id": "vr-arcade-story",

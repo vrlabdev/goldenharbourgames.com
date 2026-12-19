@@ -709,7 +709,11 @@ function page(t) {
   // The showcase: every game as a full card on a ring that turns. The front card is the readable
   // one (cover, what it is, the buttons); the others fan out behind it, tilted and dimmed. The
   // chips above choose which games are on the ring. Without scripting it is a row that scrolls.
-  const ringCards = games.map((g, i) => {
+  // games.json runs newest first. On the ring the newest game starts at the front and the next ones sit
+  // beside it, right then left in turn, so the oldest games end up at the back.
+  const ringGames = [];
+  games.forEach((g, r) => { ringGames[r === 0 ? 0 : r % 2 ? (r + 1) / 2 : games.length - r / 2] = g; });
+  const ringCards = ringGames.map((g, i) => {
     const c = t.games[g.id];
     const badge = g.soon ? `<span class="badge soon">${esc(t.soon)}</span>` : g.new ? `<span class="badge">${esc(t.new)}</span>` : '';
     return `        <article class="ring-card" data-game="${g.id}" data-index="${i}" data-platforms="${g.platforms.join(' ')}">
@@ -744,7 +748,7 @@ ${ringCards}
         ${arrow('next', t.ring.next, 'M9 5l7 7-7 7')}
       </div>
       <div class="ring-dots">
-${games.map((g, i) => `        <button type="button" aria-label="${esc(t.games[g.id].title)}" aria-current="${i === 0}" data-index="${i}"></button>`).join('\n')}
+${ringGames.map((g, i) => `        <button type="button" aria-label="${esc(t.games[g.id].title)}" aria-current="${i === 0}" data-index="${i}"></button>`).join('\n')}
       </div>
     </div>
     <p class="chips-none" hidden>${esc(t.filter.none)}</p>
