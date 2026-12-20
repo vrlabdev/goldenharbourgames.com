@@ -9,7 +9,7 @@
 //   content/skyline.svg  the two bridges drawn in About, shared by every language
 //   content/log.json     the harbour log: dated one-liners (en + ru) with an optional game id, newest first
 //   content/videos.json  the newest public videos on the channel, written by tools/videos.mjs
-//   content/experiments.json  the experiments (pictures, tags, status, the words in each language) and the forum
+//   content/experiments.json  the experiments (pictures, tags, status, the words in each language)
 //   content/posts/<slug>.json  the devlogs, a page each at log/<slug>/ (pictures in img/log/<slug>/), listed on log/
 // Out: index.html (English), <lang>/index.html for the rest, a play page per game and language
 // (play/<id>/, ru/play/<id>/), the studio page (studio/), the crew programme (crew/), the experiments
@@ -97,7 +97,7 @@ const langs = fs.readdirSync(path.join(ROOT, 'content'))
   .sort((a, b) => (a.lang === 'en' ? -1 : b.lang === 'en' ? 1 : a.lang.localeCompare(b.lang)));
 
 // The experiments: things tried outside the shipped games (robots, VR, AR, looks, platforms). Each has
-// a page of its own with a write-up, pictures and a thread on the forum. The words of one experiment
+// a page of its own with a write-up and pictures. The words of one experiment
 // sit beside its pictures, under a key per language; the labels around them are in content/<lang>.json.
 const lab = JSON.parse(read('content/experiments.json'));
 const labItems = lab.items.slice().sort((a, b) => b.date.localeCompare(a.date));
@@ -161,14 +161,14 @@ function platIcons(t, g, words = false) {
 const langLine = (t, g) => (g.languages.length <= 3 ? g.languages.join(', ') : t.lang_count.replace('{n}', g.languages.length));
 
 // "In active development": the studio's line on how the games are made and how to reach us, with the
-// ways in (email, forum, and on a game's page its itch comments). Home, studio and every game page.
+// ways in (email, Discord, and on a game's page its itch comments). Home, studio and every game page.
 function voiceBlock(t, text, { up, g = null, title = t.voice.title, cls = '' } = {}) {
   const v = t.voice;
   const paras = Array.isArray(text) ? text : [text];
   return `<aside class="voice${cls ? ' ' + cls : ''}">
       <h2>${esc(title)}</h2>
 ${paras.map((x) => `      <p>${esc(x)}</p>`).join('\n')}
-      <p class="voice-links"><a class="button" href="mailto:${EMAIL}">${esc(v.email)}</a>${DISCORD ? ` <a class="button ghost" href="${DISCORD}">${esc(v.discord)} <span aria-hidden="true">↗</span></a>` : ''} <a class="button ghost" href="${lab.forum.url}">${esc(v.forum)} <span aria-hidden="true">↗</span></a>${g ? ` <a class="button ghost" href="${g.itch}#comments">${esc(v.itch)} <span aria-hidden="true">↗</span></a>` : ''}${up !== undefined && !g ? ` <a class="button ghost" href="${up}${t.path}${LOGP}">${esc(v.log)} <span aria-hidden="true">→</span></a>` : ''}${up !== undefined && !/voice-home/.test(cls) ? ` <a class="button ghost" href="${up}${t.path}#beta">${esc(t.beta.voice)} <span aria-hidden="true">→</span></a>` : ''}</p>
+      <p class="voice-links"><a class="button" href="mailto:${EMAIL}">${esc(v.email)}</a>${DISCORD ? ` <a class="button ghost" href="${DISCORD}">${esc(v.discord)} <span aria-hidden="true">↗</span></a>` : ''}${g ? ` <a class="button ghost" href="${g.itch}#comments">${esc(v.itch)} <span aria-hidden="true">↗</span></a>` : ''}${up !== undefined && !g ? ` <a class="button ghost" href="${up}${t.path}${LOGP}">${esc(v.log)} <span aria-hidden="true">→</span></a>` : ''}${up !== undefined && !/voice-home/.test(cls) ? ` <a class="button ghost" href="${up}${t.path}#beta">${esc(t.beta.voice)} <span aria-hidden="true">→</span></a>` : ''}</p>
     </aside>`;
 }
 // Early beta testers: the reader types the address they want added and the button writes the email
@@ -220,8 +220,6 @@ ${b.text.map((x) => `      <p>${esc(x)}</p>`).join('\n')}
       </script>
     </aside>`;
 }
-// An experiment's thread on the forum (GitHub Discussions), or the forum itself until it has one.
-const threadUrl = (x) => (x.thread ? `${lab.forum.url}/${x.thread}` : lab.forum.url);
 // itch's own page for one upload: the newest build pushed to that channel, made to sit in a frame.
 const goLabel = (t, g) => (g.embed ? t.play_here : t.about_game);
 const embedUrl = (g) => `https://itch.io/embed-upload/${g.embed}?color=0b1626`;
@@ -314,8 +312,7 @@ ${games.map((g) => `          <a href="${up}${t.path}${playPath(g)}"${sub === pl
           ${navLink(LOGP, t.nav.log)}
           <a href="${anchor('channel')}">${esc(t.nav.videos)}</a>
           ${navLink(LAB, t.nav.experiments)}
-          <a href="${lab.forum.url}">${esc(t.nav.forum)} <span aria-hidden="true">↗</span></a>${DISCORD ? `
-          <a href="${DISCORD}">${esc(t.nav.discord)} <span aria-hidden="true">↗</span></a>` : ''}
+          ${DISCORD ? `<a href="${DISCORD}">${esc(t.nav.discord)} <span aria-hidden="true">↗</span></a>` : ''}
         </div>
         <div class="menu-col">
           <h2>${esc(t.nav.g_studio)}</h2>
@@ -650,7 +647,7 @@ ${c.facts.slice(0, 4).map(([k, v]) => `          <div><dt>${esc(k)}</dt><dd>${es
         </dl>
         <p class="peek-actions">
           <a class="button" href="${base}${labPath(x)}">${esc(L.read_more)} <span aria-hidden="true">→</span></a>
-          <a class="button ghost" href="${threadUrl(x)}">${esc(L.thread_open)} <span aria-hidden="true">↗</span></a>
+          ${DISCORD ? `<a class="button ghost" href="${DISCORD}">${esc(t.contact.discord)} <span aria-hidden="true">↗</span></a>` : ''}
         </p>
       </div>
     </dialog>`;
@@ -1093,7 +1090,7 @@ ${t.creed.items.map((i) => `      <li class="creed-item reveal">
     <div class="lab-grid">
 ${labHome.slice(0, 3).map((x) => labCard(t, x, up, '')).join('\n')}
     </div>
-    <p class="section-more"><a class="button" href="${LAB}">${esc(t.experiments.all.replace('{n}', labItems.length))} <span aria-hidden="true">→</span></a> <a class="button ghost" href="${lab.forum.url}">${esc(t.experiments.forum_open)} <span aria-hidden="true">↗</span></a></p>
+    <p class="section-more"><a class="button" href="${LAB}">${esc(t.experiments.all.replace('{n}', labItems.length))} <span aria-hidden="true">→</span></a></p>
   </section>
 
   <section id="log" class="section log">
@@ -1393,44 +1390,20 @@ function crewPage(t) {
   });
 }
 
-// The talk under an experiment (or under the list of them): a link to its thread on the forum, and,
-// once the forum's comment box is switched on (forum.embed in content/experiments.json), a button
-// that loads the thread into the page. Nothing is fetched from anyone until that button is pressed.
+// The talk under an experiment (or under the list of them): the way into the Discord server.
 function talkBlock(t, x) {
+  if (!DISCORD) return '';
   const L = t.experiments;
-  const f = lab.forum;
-  const thread = x ? x.thread : f.general;
-  const canEmbed = f.embed && f.repoId && thread;
   return `<section class="lab-talk" id="talk">
-      <h2>${esc(x ? L.talk_title : L.forum_title)}</h2>
-      <p>${esc(x ? L.talk_text : L.forum_text)}</p>
+      <h2>${esc(x ? L.talk_title : L.talk_all_title)}</h2>
+      <p>${esc(x ? L.talk_text : L.talk_all_text)}</p>
       <p class="lab-talk-actions">
-        <a class="button" href="${x ? threadUrl(x) : f.url}">${esc(x ? L.thread_open : L.forum_open)} <span aria-hidden="true">↗</span></a>${canEmbed ? `
-        <button type="button" class="button ghost talk-load" data-repo="${esc(f.repo)}" data-repo-id="${esc(f.repoId)}" data-thread="${thread}" data-lang="${t.lang}">${esc(L.thread_load)}</button>` : ''}
+        <a class="button" href="${DISCORD}">${esc(t.contact.discord)} <span aria-hidden="true">↗</span></a>
       </p>
-      <p class="lab-talk-note">${esc(L.forum_note)}</p>
-      <div class="talk-frame"></div>
     </section>`;
 }
-const talkScript = `<script>
-// The thread loads into the page only when asked for: the comment box is giscus, over GitHub Discussions.
-(function () {
-  var b = document.querySelector('.talk-load');
-  if (!b) return;
-  b.addEventListener('click', function () {
-    var s = document.createElement('script');
-    s.src = 'https://giscus.app/client.js';
-    s.async = true; s.crossOrigin = 'anonymous';
-    var d = { repo: b.getAttribute('data-repo'), 'repo-id': b.getAttribute('data-repo-id'), mapping: 'number', term: b.getAttribute('data-thread'),
-      'reactions-enabled': '1', 'emit-metadata': '0', 'input-position': 'top', theme: 'dark_dimmed', lang: b.getAttribute('data-lang') };
-    for (var k in d) s.setAttribute('data-' + k, d[k]);
-    document.querySelector('.talk-frame').appendChild(s);
-    b.hidden = true;
-  });
-})();
-</script>`;
 
-// All the experiments, newest first, and the way into the forum.
+// All the experiments, newest first, and the way into the Discord server.
 function labIndex(t) {
   const L = t.experiments;
   return shell(t, LAB, {
@@ -1440,7 +1413,7 @@ function labIndex(t) {
     ogImage: shareImage(labItems[0].cover),
     ogSize: [1600, 1000],
     jsonld: webPage(t, LAB, L.title, L.description),
-    script: talkScript + peekScript,
+    script: peekScript,
     main: (up) => `<main>
   <section class="section lab lab-index chart">
     <div class="section-head reveal">
@@ -1461,7 +1434,7 @@ ${labItems.map((x) => labPeek(t, x, up, up + t.path)).join('\n')}
   });
 }
 
-// One experiment: what it is, the pictures, what we learned, and its thread.
+// One experiment: what it is, the pictures, what we learned, and the way to talk about it.
 function labPage(t, x) {
   const c = x[t.lang];
   const L = t.experiments;
@@ -1479,7 +1452,6 @@ function labPage(t, x) {
     datePublished: x.date,
     author: { '@type': 'Organization', name: 'Golden Harbour Games', url: SITE },
     publisher: { '@type': 'Organization', name: 'Golden Harbour Games', url: SITE },
-    discussionUrl: threadUrl(x),
   };
   return shell(t, sub, {
     title: `${c.title} – ${L.nav} – Golden Harbour Games`,
@@ -1488,7 +1460,6 @@ function labPage(t, x) {
     ogImage: shareImage(x.cover),
     ogSize: [1600, 1000],
     jsonld: article,
-    script: talkScript,
     main: (up) => `<main>
   <section class="section game-page lab-page chart">
     <p class="crumbs"><a href="${up}${t.path}${LAB}"><span aria-hidden="true">←</span> ${esc(L.back)}</a></p>

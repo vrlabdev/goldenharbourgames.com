@@ -15,7 +15,6 @@
     "contact": "Contact",
     "log": "Devlogs",
     "videos": "Videos",
-    "forum": "Forum",
     "menu": "Menu",
     "all_games": "All games",
     "g_games": "Games",
@@ -1168,8 +1167,8 @@
     "title": "Privacy policy",
     "seo_title": "Privacy Policy – Golden Harbour Games",
     "description": "How Golden Harbour Games handles your data: eight games send anonymous play data, three of them offer an optional Google Play Games sign-in, the rest collect none, and this website sets no cookies.",
-    "date": "2026-12-10",
-    "updated": "Last updated: 10 December 2026",
+    "date": "2026-12-20",
+    "updated": "Last updated: 20 December 2026",
     "back": "Home",
     "intro": [
       "Golden Harbour Games Pty Ltd is a small game studio in Sydney, Australia. This page explains what we do with your data, which is very little. It covers all our games and apps, wherever you get them (Google Play, the App Store, itch.io, Steam or this website), and the website itself."
@@ -1282,7 +1281,7 @@
           "We count visits without cookies. Cloudflare Web Analytics tells us how many times a page was opened, from which site the visitor came, and the country, browser and device type; it does not use cookies, does not fingerprint and does not follow you between sites. When you press a link that leaves the site (to a store or to itch.io), press Play on a game page, or open one of our short \"go\" links from an email or a post, the page also sends one anonymous event to Google Analytics saying which link it was. That event carries a random number made for that single page view: no cookie, nothing stored in your browser, nothing that ties one visit to the next.",
           "The site is hosted on GitHub Pages. GitHub's servers may log standard request data, such as your IP address and browser user agent, as described in GitHub's privacy statement. Our pages load their typefaces from Google Fonts, so your browser also requests those from Google's servers, under Google's privacy policy.",
           "When you press Play on a game page, the game loads in a frame from itch.io. Inside that frame, itch.io's privacy policy applies.",
-          "The forum linked from the Experiments pages is GitHub Discussions. It lives on github.com, and reading or posting there falls under GitHub’s privacy statement. Where a page offers to show a thread’s comments in place, pressing that button loads them through giscus (giscus.app), an open-source comment widget; nothing is requested from giscus or GitHub until you press it."
+          "Our Discord server is linked from this site and runs on discord.com. Reading or posting there falls under Discord’s privacy policy. This site loads nothing from Discord: the link only takes you there."
         ],
         "links": [
           {
@@ -1302,8 +1301,8 @@
             "url": "https://itch.io/docs/legal/privacy-policy"
           },
           {
-            "label": "giscus privacy policy",
-            "url": "https://github.com/giscus/giscus/blob/main/PRIVACY-POLICY.md"
+            "label": "Discord privacy policy",
+            "url": "https://discord.com/privacy"
           }
         ]
       },
@@ -1340,8 +1339,8 @@
     "title": "Terms of service",
     "seo_title": "Terms of Service – Golden Harbour Games",
     "description": "The terms for playing Golden Harbour Games games and buying their optional extras: what you may do with them, how purchases and refunds work, and your rights under consumer law.",
-    "date": "2026-11-11",
-    "updated": "Last updated: 19 November 2026",
+    "date": "2026-12-20",
+    "updated": "Last updated: 20 December 2026",
     "back": "Home",
     "intro": [
       "Golden Harbour Games Pty Ltd is a small game studio in Sydney, Australia. These terms apply when you play any of our games or apps, wherever you got them (Google Play, the App Store, itch.io, Steam or this website), and when you buy something inside them. By playing, you agree to them. The short version: the games are yours to enjoy, purchases are handled by the store you use, and nothing here takes away your rights under consumer law."
@@ -1387,7 +1386,7 @@
       {
         "title": "Other services",
         "paragraphs": [
-          "Some games use services run by others: Google Play Games and Apple’s Game Center for the optional sign-in, achievements, leaderboards and cloud saves, and the stores for purchases. Their own terms apply to those parts. The forum linked from this site is GitHub Discussions, under GitHub’s terms. On the App Store, Apple’s standard Licensed Application End User License Agreement also applies; where it and these terms differ, these terms apply between you and us. How our games handle data is set out in our privacy policy."
+          "Some games use services run by others: Google Play Games and Apple’s Game Center for the optional sign-in, achievements, leaderboards and cloud saves, and the stores for purchases. Their own terms apply to those parts. Our Discord server, linked from this site, is run by Discord under Discord’s terms. On the App Store, Apple’s standard Licensed Application End User License Agreement also applies; where it and these terms differ, these terms apply between you and us. How our games handle data is set out in our privacy policy."
         ],
         "links": [
           {
@@ -1739,7 +1738,7 @@
       },
       {
         "title": "We stay with our games",
-        "text": "A release is a start, not a finish. We try things, keep what works and change the games step by step. Write to us or post on the forum: we read everything, and what players tell us goes into the next build."
+        "text": "A release is a start, not a finish. We try things, keep what works and change the games step by step. Write to us by email or on Discord: we read everything, and what players tell us goes into the next build."
       },
       {
         "title": "We experiment",
@@ -1761,8 +1760,8 @@
     "all": "All {n} experiments",
     "title": "Experiments",
     "seo_title": "Experiments: VR, AR, robots and game ideas – Golden Harbour Games",
-    "description": "What Golden Harbour Games tries outside its shipped games: a VR storm at sea, a wildfire on a table, AR models, humanoid robots and new places for a game to live. Write-ups, pictures and an open forum.",
-    "lede": "This is the workshop. We use VR, AR and whatever else turns up to look for new ways to play. Each experiment has a write-up, pictures and a thread where you can tell us what you think.",
+    "description": "What Golden Harbour Games tries outside its shipped games: a VR storm at sea, a wildfire on a table, AR models, humanoid robots and new places for a game to live, with write-ups and pictures.",
+    "lede": "This is the workshop. We use VR, AR and whatever else turns up to look for new ways to play. Each experiment has a write-up and pictures, and you can tell us what you think on Discord.",
     "tags": {
       "vr": "VR",
       "ar": "AR",
@@ -1782,13 +1781,9 @@
     "gallery": "Pictures",
     "facts": "In short",
     "talk_title": "Talk about this one",
-    "talk_text": "Questions, ideas, “you should try this instead”: the thread for this experiment is open to anyone.",
-    "thread_open": "Open the thread",
-    "thread_load": "Show the comments here",
-    "forum_title": "The forum",
-    "forum_text": "One place to talk to us and to each other: ideas for the games, bugs, your own experiments, anything at all. Every experiment has a thread of its own, and you can start a new one.",
-    "forum_open": "Go to the forum",
-    "forum_note": "The forum runs on GitHub Discussions. Reading is open to all; posting needs a free GitHub account.",
+    "talk_text": "Questions, ideas, “you should try this instead”: bring them to our Discord server.",
+    "talk_all_title": "Talk to us",
+    "talk_all_text": "Our Discord server is the place to talk to us and to each other: ideas for the games, bugs, your own experiments, anything at all.",
     "read_more": "Read the full write-up",
     "close": "Close",
     "peek_hint": "Tap a tile for a summary"
@@ -1800,10 +1795,9 @@
     "studio_title": "We build in the open",
     "studio": [
       "None of our games is finished, and that is on purpose. Each one is in active development: we try an idea, put it in front of players, keep what works and change the rest, one step at a time.",
-      "You can reach us by email, on Discord, in the comments on itch.io or on our forum. We read every message and act on it. The harbour log shows what changed and when."
+      "You can reach us by email, on Discord or in the comments on itch.io. We read every message and act on it. The harbour log shows what changed and when."
     ],
     "email": "Email us",
-    "forum": "The forum",
     "itch": "Comments on itch.io",
     "log": "The harbour log",
     "discord": "Discord"

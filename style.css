@@ -701,14 +701,11 @@ a.oar-game:hover { color: var(--gold-hi); }
 .lab-gallery a:hover img { border-color: var(--gold); }
 .lab-gallery figcaption { margin-top: 10px; font-size: 14.5px; line-height: 1.45; color: var(--muted); }
 
-/* the talk under an experiment: the thread on the forum */
+/* the talk under an experiment: the way into Discord */
 .lab-talk { margin-top: clamp(48px, 6vw, 80px); padding: clamp(24px, 3.4vw, 44px); border: 1px solid var(--line-2); border-radius: 24px; background: linear-gradient(180deg, var(--ink-2), #0f1d31); }
 .lab-talk h2 { font-size: clamp(22px, 2.6vw, 34px); margin-bottom: 12px; }
 .lab-talk > p { margin: 0 0 20px; max-width: 44em; font-size: 17px; line-height: 1.6; color: var(--text-2); }
 .lab-talk-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-.lab-talk .lab-talk-note { margin: 0; font-size: 14px; color: var(--muted); }
-.talk-frame:not(:empty) { margin-top: 24px; }
-.talk-load[hidden] { display: none; }
 
 /* a picture opened large */
 .trailer.is-image { width: auto; max-width: 96vw; background: transparent; border: 0; }
@@ -873,7 +870,7 @@ a.oar-game:hover { color: var(--gold-hi); }
 
 /* ---- 18 Nov 2026: the menu. The header shows the main links on a wide screen; the Menu button, at
    every width, opens a panel with every place on the site (each game, devlogs, videos, experiments,
-   forum, studio, internships, press kit, contact, privacy, terms). Narrower than 1180px the links
+   Discord, studio, internships, press kit, contact, privacy, terms). Narrower than 1180px the links
    give way to the button alone: the row that scrolled sideways on a phone hid half of them. ---- */
 .menu summary {
   display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 16px; cursor: pointer; list-style: none;

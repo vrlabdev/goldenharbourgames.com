@@ -1,11 +1,4 @@
 {
-  "forum": {
-    "url": "https://github.com/vrlabdev/goldenharbourgames.com/discussions",
-    "repo": "vrlabdev/goldenharbourgames.com",
-    "repoId": "R_kgDOUrBxKQ",
-    "embed": false,
-    "general": 1
-  },
   "home": [
     "robots",
     "greybeard",
@@ -20,7 +13,6 @@
         "tools"
       ],
       "status": "building",
-      "thread": 2,
       "cover": "img/x/robots/cover.jpg",
       "thumb": "img/x/robots/thumb.jpg",
       "shots": [
@@ -184,7 +176,6 @@
         "tools"
       ],
       "status": "building",
-      "thread": 8,
       "cover": "img/x/robot-software/cover.jpg",
       "thumb": "img/x/robot-software/thumb.jpg",
       "links": [
@@ -352,7 +343,6 @@
         "look"
       ],
       "status": "live",
-      "thread": 3,
       "cover": "img/x/tabletop-ladder/cover.jpg",
       "thumb": "img/x/tabletop-ladder/thumb.jpg",
       "links": [
@@ -517,7 +507,6 @@
         "platform"
       ],
       "status": "building",
-      "thread": 4,
       "cover": "img/x/gull-reddit/cover.jpg",
       "thumb": "img/x/gull-reddit/thumb.jpg",
       "links": [
@@ -660,7 +649,6 @@
         "ar"
       ],
       "status": "live",
-      "thread": 5,
       "cover": "img/x/pocket-ar/cover.jpg",
       "thumb": "img/x/pocket-ar/thumb.jpg",
       "links": [
@@ -807,7 +795,6 @@
         "vr"
       ],
       "status": "prototype",
-      "thread": 6,
       "cover": "img/x/greybeard/03.jpg",
       "thumb": "img/x/greybeard/thumb.jpg",
       "shots": [
@@ -961,7 +948,6 @@
         "vr"
       ],
       "status": "prototype",
-      "thread": 7,
       "cover": "img/x/aerofire-vr/cover.jpg",
       "thumb": "img/x/aerofire-vr/thumb.jpg",
       "links": [
@@ -1024,7 +1010,7 @@
             "title": "Where it is",
             "paragraphs": [
               "It works on a PC with any SteamVR headset, or a Quest connected to the PC. There are no hand models yet, only two white spheres and a laser, and no room around the table. The biggest map, with nearly forty thousand trees, has not been measured in the headset. A version that runs on the Quest by itself is on the shelf for now.",
-              "If you would play a strategy game standing at a table for an hour, or know why you would not, the thread is open."
+              "If you would play a strategy game standing at a table for an hour, or know why you would not, tell us on Discord."
             ]
           }
         ],
@@ -1082,7 +1068,7 @@
             "title": "Что сейчас",
             "paragraphs": [
               "Работает на ПК с любым шлемом SteamVR или с Quest, подключённым к компьютеру. Моделей рук пока нет, только две белые сферы и лазер, и комнаты вокруг стола тоже нет. Самая большая карта, почти сорок тысяч деревьев, в шлеме ещё не измерена. Версия, которая работает на самом Quest, пока отложена.",
-              "Если вы готовы час играть в стратегию стоя у стола или знаете, почему не готовы, ветка открыта."
+              "Если вы готовы час играть в стратегию стоя у стола или знаете, почему не готовы, напишите нам в Discord."
             ]
           }
         ],
