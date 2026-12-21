@@ -870,7 +870,7 @@
         "Cars",
         "Management"
       ],
-      "seo_title": "Car Dealership Tycoon – a used car lot tycoon game set in 1984, free in the browser",
+      "seo_title": "Car Dealership Tycoon: a used car lot tycoon game set in 1984, free in the browser",
       "seo_description": "April 1984: a dirt lot in a small American town, $3,200 in cash and a $6,000 loan. Buy used cars from people around town, inspect them, haggle, pull parts at the scrapyard, fix the cars and sell them before Friday’s dues. An early build, free in your browser.",
       "intro": [
         "Nothing runs on a timer. Your day has 8 working hours, and only what you do spends them: a drive across town, a proper look at a car, a buyer at the lot. A good day fits one buying trip, a stop at the scrapyard, some work in the shed and a few buyers.",
@@ -918,7 +918,7 @@
             "Sixteen models from five makes we made up for the game: sedans, wagons, coupes, hatchbacks and pickups.",
             "Inspection, haggling, used parts from Sal’s scrapyard, workshop jobs, ads, and buyers who order a car.",
             "Every Friday $450 is due. Miss two Fridays in a row and you are bankrupt. Pay off the whole $6,000 and the yard is yours.",
-            "Music and sound. The game saves by itself in your browser. English only for now."
+            "Music and sound. The game saves by itself in your browser."
           ]
         },
         {
@@ -1564,7 +1564,7 @@
       {
         "name": "Art and covers",
         "human": 15,
-        "note": "Gemini and hand fixes. Some pieces we are proud of; some we know are not there yet. See the promise below."
+        "note": "Generated, then fixed by hand. Some pieces we are proud of; some we know are not there yet. See the promise below."
       },
       {
         "name": "Music and sound",
@@ -1582,7 +1582,6 @@
       "Godot 4",
       "Unity",
       "Claude",
-      "Gemini",
       "ElevenLabs",
       "Blender",
       "GitHub"

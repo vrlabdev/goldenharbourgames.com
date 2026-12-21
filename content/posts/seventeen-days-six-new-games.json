@@ -146,7 +146,7 @@
       {
         "list": [
           "Godot 4.7.1 runs every game started this period. Hearts of Silicon lives inside Hearts of Iron IV.",
-          "Look first, model second. The concept art and turnaround sheets are drawn with Gemini; the models come from that drawing, either through Tripo (people, creatures) or Blender scripts (rigs, building kits). The rule became a rule on 7 December after a week of building things before anyone knew what they should look like.",
+          "Look first, model second. The models come from the concept art and turnaround sheets, either through Tripo (people, creatures) or Blender scripts (rigs, building kits). The rule became a rule on 7 December after a week of building things before anyone knew what they should look like.",
           "Voices and sound effects are ElevenLabs. We ran out of credits on 27 November and lived on free CC0 recordings and a text-to-speech stand-in until the plan reset on 6 December. The pirate ship fights use real CC0 recordings because the generated arrow sounds were rejected twice.",
           "Trailer music is Kevin MacLeod (CC BY). After one trailer skipped a beat, every cut is now checked against a beat grid measured with librosa before upload, each cut within 25 ms of a beat.",
           "The RPG city comes from OpenStreetMap through Overpass, AWS terrain tiles and a Python pipeline (numpy, shapely, scipy) that solves road grades first.",
@@ -317,7 +317,7 @@
       {
         "list": [
           "На Godot 4.7.1 работает каждая игра, начатая за этот период. Hearts of Silicon живёт внутри Hearts of Iron IV.",
-          "Сначала картинка, потом модель. Концепты и листы разворотов рисуются в Gemini, модели делаются с этого рисунка: через Tripo (люди, твари) или скриптами Blender (риги, наборы зданий). Правилом это стало 7 декабря после недели, когда вещи строились раньше, чем кто-то понял, как они должны выглядеть.",
+          "Сначала картинка, потом модель. Модели делаются с концептов и листов разворотов: через Tripo (люди, твари) или скриптами Blender (риги, наборы зданий). Правилом это стало 7 декабря после недели, когда вещи строились раньше, чем кто-то понял, как они должны выглядеть.",
           "Голоса и звуки — ElevenLabs. 27 ноября кредиты кончились, и до сброса 6 декабря мы жили на свободных записях CC0 и временной озвучке из синтезатора. Морские бои у пиратов звучат настоящими записями CC0, потому что сгенерированные звуки стрел отклонили дважды.",
           "Музыка в трейлерах — Kevin MacLeod (CC BY). После того как один трейлер сбился с ритма, каждый монтаж перед выгрузкой проверяется по сетке битов, измеренной librosa: каждая склейка в пределах 25 мс от бита.",
           "Город для RPG собран из OpenStreetMap через Overpass, тайлов высот AWS и конвейера на Python (numpy, shapely, scipy), который сначала решает уклоны дорог.",
