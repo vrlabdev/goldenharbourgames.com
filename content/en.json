@@ -44,6 +44,66 @@
   },
   "languages_label": "Languages",
   "games": {
+    "bonsai-planet": {
+      "title": "Bonsai Planet",
+      "text": "Grow one bonsai into a forest, a valley and then a whole planet. A season passes every two seconds, and one finger does everything. A calm tree puzzle for Android and the browser.",
+      "tags": [
+        "Puzzle",
+        "Nature",
+        "Strategy"
+      ],
+      "seo_title": "Bonsai Planet: a tree puzzle where one bonsai grows into a planet",
+      "seo_description": "Grow one bonsai into a clearing, a forest, mountains and a whole planet. A season passes every two seconds, each of the twelve trees plays its own way, and 27 challenges change the levels. Play free in the browser or get it on Google Play.",
+      "intro": [
+        "You start with one bonsai on a small island in a blue glazed tray. A season passes every two seconds. Tap next to the tree to grow a branch, and tap a branch to grow it bigger. Spring gives sap, and everything you grow costs some. When the crown is full the camera pulls back, and the whole tree turns out to be one tile of the next level.",
+        "An era is five levels, and you pick the way through it: a clearing, a forest or a woodland, then mountains, a valley or a continent, and then the planet. Each kind of level has its own trouble. Winter kills small trees that stand alone, weeds choke them in summer, the foothills dry them out, and the valley gets a fire or a flood every second year. A tree in danger gets a mark over it, and you have until the season turns to save it."
+      ],
+      "shots": [
+        {
+          "src": "img/games/bonsai-planet/shot_1.jpg",
+          "alt": "The mountains: pines up to the snow line, and dry ground at the foot."
+        },
+        {
+          "src": "img/games/bonsai-planet/shot_2.jpg",
+          "alt": "The valley. A flame marks each pine in the path of the next fire."
+        },
+        {
+          "src": "img/games/bonsai-planet/shot_3.jpg",
+          "alt": "A continent with stone lanterns to light. Each piece of it was a whole level."
+        },
+        {
+          "src": "img/games/bonsai-planet/shot_4.jpg",
+          "alt": "Winter in the woodland, with deer among the trees."
+        },
+        {
+          "src": "img/games/bonsai-planet/shot_5.jpg",
+          "alt": "After an era ends you play one board as a fungus among the trees that lived."
+        },
+        {
+          "src": "img/games/bonsai-planet/shot_6.jpg",
+          "alt": "The planet, with the gauge for its air."
+        }
+      ],
+      "sections": [
+        {
+          "title": "What is in the game",
+          "list": [
+            "Twelve trees and three plants, and each plays its own way. A birch is cheap and seeds itself two tiles away, but a full-grown birch falls after five winters. An oak is slow and costly and casts the heaviest shade. Ivy grows to full size only on rock or on an old tree.",
+            "27 challenges. Stone lanterns light up when a tree grows beside them, a wild wood of another tree fights you for the ground, and a deer eats one small tree each spring unless you grow it bigger first.",
+            "Every era ends in a long winter, an ash fall or a great burn, and the way it ends sets the next age: an ice age with two winters a year, a dry age with two summers, a coal age, a flowering age or a stone age.",
+            "Seeds stay with you from planet to planet. In the nursery they buy new trees, upgrades and head starts.",
+            "A field book of 22 places to find, a shelf where every finished planet stands in a jar, and a free garden with no goal for when you just want to grow trees."
+          ]
+        },
+        {
+          "title": "How it plays",
+          "paragraphs": [
+            "One finger on a phone held upright, or a mouse on a PC. An era takes about six minutes and a planet is three eras, and the game saves as you go. You can't lose, but trees you lose slow you down, and a slow level earns fewer rings.",
+            "There are no ads and nothing to buy. Turn the sound on: every tap is a note, and there is music under it."
+          ]
+        }
+      ]
+    },
     "peregon": {
       "title": "Range Anxiety: Far East",
       "aka": "In Russian: «Расстояние смущает»",
@@ -935,66 +995,6 @@
         }
       ]
     },
-    "tree-to-planet": {
-      "title": "Tree to Planet",
-      "text": "Grow one tree into a forest, a continent and a planet. A season lasts two seconds, and winter kills the small ones. A puzzle for a phone held upright, in a closed test now.",
-      "tags": [
-        "Puzzle",
-        "Nature",
-        "Strategy"
-      ],
-      "seo_title": "Tree to Planet – a puzzle game that grows one tree into a planet",
-      "seo_description": "Grow one tree into a clearing, a forest, mountains, a continent and a planet. A season lasts two seconds, winter kills small trees that stand alone, and each of the twelve trees plays its own way. Made for a phone held upright. In a closed test.",
-      "closed_bar": "In a closed test on itch.io. Made for a phone held upright.",
-      "intro": [
-        "You start as one tree on a small island. A season passes every two seconds. Tap next to the tree to grow a branch, and tap a branch to grow it bigger. When the crown is full the camera pulls back, and the whole tree turns out to be one tile of a clearing.",
-        "The camera pulls back seven times, from the tree to a clearing, a forest, a woodland, mountains, a valley, a continent and a planet. Each level has its own trouble. Winter kills small trees that stand alone. Weeds in the forest choke a small tree in summer. The valley gets a fire or a flood every second year."
-      ],
-      "shots": [
-        {
-          "src": "img/games/tree-to-planet/shot_1.jpg",
-          "alt": "The mountains: pines up to the snow line, and dry ground at the foot."
-        },
-        {
-          "src": "img/games/tree-to-planet/shot_2.jpg",
-          "alt": "The valley, where a fire or a flood comes every second year."
-        },
-        {
-          "src": "img/games/tree-to-planet/shot_3.jpg",
-          "alt": "A continent. Each piece of it was a whole level."
-        },
-        {
-          "src": "img/games/tree-to-planet/shot_4.jpg",
-          "alt": "Winter in the woodland."
-        },
-        {
-          "src": "img/games/tree-to-planet/shot_5.jpg",
-          "alt": "The planet, with the gauge for its air."
-        },
-        {
-          "src": "img/games/tree-to-planet/shot_6.jpg",
-          "alt": "After an era ends you play one board as a fungus."
-        }
-      ],
-      "sections": [
-        {
-          "title": "What is in the test build",
-          "list": [
-            "Twelve trees, and each plays its own way. A birch is cheap and seeds itself two tiles away, but a full-grown birch falls after five winters. An oak is slow and costly and casts the heaviest shade.",
-            "Three eras to a planet, five or six minutes each. An era ends in a long winter or a great fire, and the next one starts with a different tree.",
-            "Seeds stay with you from planet to planet. In the nursery they buy new trees, upgrades and head starts.",
-            "A field book of 22 places to find, and a shelf where every finished planet stands in a jar.",
-            "You can’t lose, but trees you lose slow you down, and a slow level earns fewer rings."
-          ]
-        },
-        {
-          "title": "How it plays",
-          "paragraphs": [
-            "It is made for a phone held upright and one finger, and it plays on a PC with a mouse too. Every tap is a note, and there is music under it."
-          ]
-        }
-      ]
-    },
     "green-corner-rpg": {
       "title": "Green Corner RPG",
       "text": "Vladivostok, 1991. Come home from Japan with your first car, get it through the port and sell it on the Green Corner. Then the whole city is open: real streets, the traffic of the time and a lot to start from. A 3D role-playing game in the world of JDM Car Lot Tycoon. An early public test, free for Windows.",
@@ -1107,10 +1107,10 @@
       "When you tell us something is wrong, we fix it. The harbour log on the home page is where you can see it happen.",
       "We tell you what is made by a machine and what is made by a person. Always."
     ],
-    "letter_title": "How it is going (20 December 2026)",
+    "letter_title": "How it is going (21 December 2026)",
     "letter": [
       "Twenty games are in port now. Seven of them are on both Google Play and the App Store: Fire Season, Punch League, Orbital Jump Reloaded, JDM Car Lot Tycoon, VR Arcade Story, Stick vs. Weeds and Planetary Government. This week JDM Car Lot Tycoon got a Lite mode for slow phones on Android, and its Google Play page now reads in all seventeen languages the game speaks.",
-      "Three new games started this week. Car Dealership Tycoon is a used car lot in a small American town in 1984, and it plays free in your browser. Forest Dispatch is set in Karelia a thousand years ago: people bring you their troubles, and you decide which keeper of the forest or the water to turn to. Tree to Planet grows one tree into a forest, a continent and a planet on a phone held upright. The last two are in closed tests, and you can ask for a place.",
+      "Three new games started this week. Car Dealership Tycoon is a used car lot in a small American town in 1984, and it plays free in your browser. Forest Dispatch is set in Karelia a thousand years ago: people bring you their troubles, and you decide which keeper of the forest or the water to turn to. It is in a closed test, and you can ask for a place. Bonsai Planet came out on Google Play on 21 December and plays in the browser too: you grow one bonsai into a forest, a continent and a whole planet.",
       "Green Corner RPG changed the most. Its city is now the real Vladivostok built from the map, and the cars and the people were made again. The build in testing has four ways to start and a second act that runs from 1995 to 1998.",
       "Our two interns have reviewed five games since they joined in December, and every review changed the game. Forest Dispatch is Kseniya’s own idea, and we are building it with her.",
       "We opened a Discord server on 20 December. There is a channel for each of the bigger games, one for bugs and one in Russian. It is nearly empty, so the first people in will decide what it turns into.",
@@ -1668,7 +1668,7 @@
         "text": "Testing: run the lot for two weeks of game time and tell us where you got stuck."
       },
       {
-        "game": "tree-to-planet",
+        "game": "bonsai-planet",
         "text": "Testing on your phone: finish a planet and tell us which level lost you."
       },
       {

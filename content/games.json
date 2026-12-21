@@ -1,5 +1,30 @@
 [
   {
+    "id": "bonsai-planet",
+    "itch": "https://goldenharbourgames.itch.io/bonsai-planet",
+    "cover": "img/bonsai-planet.jpg",
+    "platforms": [
+      "android",
+      "browser",
+      "phone"
+    ],
+    "languages": [
+      "EN"
+    ],
+    "embed": 21570244,
+    "frame": [
+      450,
+      800
+    ],
+    "was": "tree-to-planet",
+    "google_play": "https://play.google.com/store/apps/details?id=com.goldenharbourgames.bonsaiplanet",
+    "trailer": "https://www.youtube.com/watch?v=oDgN9CtAj_k",
+    "trailer_poster": "img/games/bonsai-planet/trailer.jpg",
+    "shorts": "https://www.youtube.com/shorts/C8BKBA1_wXo",
+    "clip": "img/clips/bonsai-planet.mp4",
+    "new": true
+  },
+  {
     "id": "car-dealership-tycoon",
     "itch": "https://goldenharbourgames.itch.io/car-dealership-tycoon",
     "cover": "img/car-dealership-tycoon.jpg",
@@ -25,24 +50,6 @@
     ],
     "languages": [
       "RU",
-      "EN"
-    ],
-    "closed": true,
-    "frame": [
-      819,
-      650
-    ],
-    "soon": true
-  },
-  {
-    "id": "tree-to-planet",
-    "itch": "https://goldenharbourgames.itch.io/tree-to-planet",
-    "cover": "img/tree-to-planet.jpg",
-    "platforms": [
-      "browser",
-      "phone"
-    ],
-    "languages": [
       "EN"
     ],
     "closed": true,

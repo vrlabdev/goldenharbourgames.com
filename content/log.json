@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-21",
+    "game": "bonsai-planet",
+    "en": "Bonsai Planet is out on Google Play and plays free in the browser on itch.io. Grow one bonsai into a forest, a valley and a whole planet, with a new season every two seconds.",
+    "ru": "Bonsai Planet вышла в Google Play, а в браузере в неё можно играть бесплатно на itch.io. Из одного бонсая вырастают лес, долина и целая планета, и сезон сменяется каждые две секунды."
+  },
+  {
     "date": "2026-12-20",
     "game": null,
     "post": "three-new-games-and-a-discord",
@@ -20,9 +26,9 @@
   },
   {
     "date": "2026-12-19",
-    "game": "tree-to-planet",
-    "en": "Tree to Planet is in a closed test: one tree grows into a forest, a continent and a planet, on a phone held upright.",
-    "ru": "Tree to Planet в закрытом тесте: из одного дерева вырастают лес, континент и планета, на телефоне в вертикальном положении."
+    "game": "bonsai-planet",
+    "en": "We started a tree puzzle called Tree to Planet, now Bonsai Planet: one tree grows into a forest, a continent and a planet, on a phone held upright.",
+    "ru": "Мы начали головоломку про деревья Tree to Planet, теперь она называется Bonsai Planet: из одного дерева вырастают лес, континент и планета, на телефоне в вертикальном положении."
   },
   {
     "date": "2026-12-19",
