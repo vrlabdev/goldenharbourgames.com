@@ -1215,7 +1215,7 @@ function playPage(t, g) {
   };
 
   return shell(t, sub, {
-    title: c.seo_title || `${c.title} – Golden Harbour Games`,
+    title: c.seo_title || `${c.title} | Golden Harbour Games`,
     description: c.seo_description || c.text,
     ogDescription: c.text,
     ogTitle: c.title,
@@ -1510,7 +1510,7 @@ function labPage(t, x) {
     publisher: { '@type': 'Organization', name: 'Golden Harbour Games', url: SITE },
   };
   return shell(t, sub, {
-    title: `${c.title} – ${L.nav} – Golden Harbour Games`,
+    title: `${c.title} | ${L.nav} | Golden Harbour Games`,
     ogTitle: c.title,
     description: c.text,
     ogImage: shareImage(x.cover),
@@ -1649,7 +1649,7 @@ function postPage(t, x) {
     return `      <p>${rich(b.p)}</p>`;
   };
   return shell(t, sub, {
-    title: `${c.title} – ${g ? t.games[g.id].title + ' – ' : ''}Golden Harbour Games`,
+    title: `${c.title} | ${g ? t.games[g.id].title + ' | ' : ''}Golden Harbour Games`,
     ogTitle: c.title,
     description: c.description,
     ogImage: shareImage(x.cover),
@@ -1871,7 +1871,7 @@ function notFound() {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>404 – Golden Harbour Games</title>
+  <title>404 | Golden Harbour Games</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="/img/mark.svg" type="image/svg+xml">
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
