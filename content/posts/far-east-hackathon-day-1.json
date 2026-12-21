@@ -50,7 +50,7 @@
         "h": "Who does what"
       },
       {
-        "p": "The machine is Claude Code. It sits in the project folder, writes every line of the game, draws the pixel art and the shaders with code, runs the game without a window to test it, and puts each build where it can be played. It works in several copies at once: on Saturday morning three of them were redrawing ships, land and towns of the pirate game at the same time, each in its own copy of the project, while three more were inside the car game."
+        "p": "The machine is an AI tool. It sits in the project folder, writes every line of the game, draws the pixel art and the shaders with code, runs the game without a window to test it, and puts each build where it can be played. It works in several copies at once: on Saturday morning three of them were redrawing ships, land and towns of the pirate game at the same time, each in its own copy of the project, while three more were inside the car game."
       },
       {
         "p": "The human does not write code in this hackathon. What he does:"
@@ -133,7 +133,7 @@
         "alt": "One sale from the first look to the handshake."
       },
       {
-        "p": "On Saturday morning two outside opinions arrived. The friend from Vladivostok liked it and asked for prices in roubles, more variety in the cars, things only locals would recognise, and cars that do not drive through each other. The designer was harder on it: fonts, headings, far too much text. \"You can see it’s Claude.\""
+        "p": "On Saturday morning two outside opinions arrived. The friend from Vladivostok liked it and asked for prices in roubles, more variety in the cars, things only locals would recognise, and cars that do not drive through each other. The designer was harder on it: fonts, headings, far too much text, and you could tell an AI had made it."
       },
       {
         "p": "He is right, and it is the most useful sentence of the day. An AI left alone writes a paragraph where a person would draw an icon. So the machine drew six different interface styles on one page, and the human chose the fourth, the one made of pixels like the world under it. Roubles were settled in one word. Both are being built as this is written."
@@ -236,7 +236,7 @@
         "h": "Кто что делает"
       },
       {
-        "p": "Машина — это Claude Code. Она сидит в папке проекта, пишет каждую строчку игры, рисует пиксель-арт и шейдеры кодом, запускает игру без окна, чтобы её проверить, и кладёт каждую сборку туда, где в неё можно сыграть. Работает она сразу в несколько копий: в субботу утром три из них одновременно перерисовывали корабли, землю и города пиратской игры, каждая в своей копии проекта, а ещё три сидели в игре про машины."
+        "p": "Роль машины играет ИИ-инструмент. Она сидит в папке проекта, пишет каждую строчку игры, рисует пиксель-арт и шейдеры кодом, запускает игру без окна, чтобы её проверить, и кладёт каждую сборку туда, где в неё можно сыграть. Работает она сразу в несколько копий: в субботу утром три из них одновременно перерисовывали корабли, землю и города пиратской игры, каждая в своей копии проекта, а ещё три сидели в игре про машины."
       },
       {
         "p": "Человек на этом хакатоне код не пишет. Вот что он делает:"
@@ -319,7 +319,7 @@
         "alt": "Одна продажа от первого взгляда до рукопожатия."
       },
       {
-        "p": "В субботу утром пришли два мнения со стороны. Другу из Владивостока понравилось, и он попросил цены в рублях, больше разных машин, детали, которые узнают только местные, и чтобы машины не ездили друг сквозь друга. Дизайнер был строже: шрифты, заголовки, слишком много текста. «Видно, что это Claude»."
+        "p": "В субботу утром пришли два мнения со стороны. Другу из Владивостока понравилось, и он попросил цены в рублях, больше разных машин, детали, которые узнают только местные, и чтобы машины не ездили друг сквозь друга. Дизайнер был строже: шрифты, заголовки, слишком много текста, и сразу видно, что делал ИИ."
       },
       {
         "p": "Он прав, и это самая полезная фраза дня. ИИ, оставленный без присмотра, пишет абзац там, где человек нарисовал бы значок. Поэтому машина нарисовала на одной странице шесть разных стилей интерфейса, а человек выбрал четвёртый — тот, что сделан из пикселей, как мир под ним. Вопрос с рублями решился одним словом. И то и другое делается прямо сейчас, пока пишется этот текст."

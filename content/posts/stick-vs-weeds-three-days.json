@@ -31,7 +31,7 @@
         "p": "People call it vibe coding. The name undersells it. What we actually did was shrink the loop until a design decision took an hour."
       },
       {
-        "p": "One of us had the idea, the town and the sense of humour. He wrote down what the game was in a few pages. Claude wrote the code, built the models in Blender, painted the textures and generated the voices and the music with ElevenLabs. Then came the only step that matters: a build went on a phone, he played it, and he said what was wrong in one sentence. That sentence was the whole specification for the next build."
+        "p": "One of us had the idea, the town and the sense of humour. He wrote down what the game was in a few pages. AI tools wrote the code, built the models in Blender, painted the textures and generated the voices and the music. Then came the only step that matters: a build went on a phone, he played it, and he said what was wrong in one sentence. That sentence was the whole specification for the next build."
       },
       {
         "p": "The sentences, in order:"
@@ -141,7 +141,7 @@
         "p": "Это называют вайб-кодингом. Название слабее самого дела. На самом деле мы сжали круг так, что одно дизайнерское решение стало занимать час."
       },
       {
-        "p": "У одного из нас были идея, посёлок и чувство юмора. Он на нескольких страницах записал, что это за игра. Claude писал код, лепил модели в Blender, рисовал текстуры, а голоса и музыку делал через ElevenLabs. Дальше шёл единственный шаг, который что-то решает: сборка попадала на телефон, он играл и одной фразой говорил, что не так. Эта фраза и была всем техзаданием на следующую сборку."
+        "p": "У одного из нас были идея, посёлок и чувство юмора. Он на нескольких страницах записал, что это за игра. ИИ-инструменты писали код, лепили модели в Blender, рисовали текстуры и делали голоса и музыку. Дальше шёл единственный шаг, который что-то решает: сборка попадала на телефон, он играл и одной фразой говорил, что не так. Эта фраза и была всем техзаданием на следующую сборку."
       },
       {
         "p": "Фразы по порядку:"
