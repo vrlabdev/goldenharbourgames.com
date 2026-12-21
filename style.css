@@ -186,6 +186,11 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; m
   .closed-note .button { margin-left: 0; }
 }
 .stage-cover { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.38; }
+/* a poster is drawn for the frame with the name on it: shown whole, the Play button in the gap under
+   the name (40% of the height, the frame being 16:9 upright) */
+.stage.has-poster { place-items: start center; }
+.stage-cover.stage-poster { opacity: 1; }
+.stage.has-poster .stage-start { margin-top: calc(71% - 32px); }
 .stage-start {
   position: relative; display: inline-flex; align-items: center; gap: 12px;
   min-height: 64px; padding: 0 36px; border: 0; border-radius: 999px; cursor: pointer;

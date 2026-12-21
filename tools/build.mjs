@@ -4,7 +4,9 @@
 //                        upload that plays on the site (embed) with the shape it is drawn for (frame); optional
 //                        trailer (a video link; trailer_<lang> overrides it for that language; with trailer_poster[_<lang>] it also
 //                        sits at the top of the play page as a big poster that opens the film; a game's text block may carry
-//                        shots [{src, alt}], 1600x900, shown as a gallery under its intro) and shorts (a playlist, shown on the play page only); rustore (a RuStore page,
+//                        shots [{src, alt}], 1600x900, shown as a gallery under its intro); poster (optional: a picture the exact
+//                        shape of frame, 2x, name included, shown in the play frame before Play instead of the cropped cover and
+//                        the clip) and shorts (a playlist, shown on the play page only); rustore (a RuStore page,
 //                        shown only in languages whose JSON has a "rustore" label, i.e. Russian)
 //   content/skyline.svg  the two bridges drawn in About, shared by every language
 //   content/log.json     the harbour log: dated one-liners (en + ru) with an optional game id, newest first
@@ -1234,8 +1236,8 @@ ${g.closed || g.download ? `    <div data-game="${g.id}" class="closed-stage" st
       <img class="closed-cover" src="${up}${g.cover}" alt="" width="630" height="500">
       ${g.download ? `<p class="closed-note"><strong>${esc(p.download_title)}</strong> ${esc(p.download_note)} <a class="button" href="${g.itch}">${esc(p.download_button)}</a></p>` : `<p class="closed-note"><strong>${esc(p.closed_title)}</strong> ${esc(p.closed_note)} ${g.signup ? `<a class="button" href="#signup">${esc(t.signup.cta)}</a>` : `<a class="button" href="mailto:contact@goldenharbourgames.com?subject=${encodeURIComponent(p.closed_subject.replace('{game}', c.title))}">${esc(p.closed_button)}</a>`}</p>`}
     </div>
-` : `    <div data-game="${g.id}" class="stage${portrait ? ' portrait' : ''}" style="--fw: ${fw}; --fh: ${fh}" data-embed="${embedUrl(g)}" data-title="${esc(p.frame_title.replace('{game}', c.title))}">
-      <img class="stage-cover" src="${up}${g.cover}" alt="" width="630" height="500">${g.clip ? `
+` : `    <div data-game="${g.id}" class="stage${portrait ? ' portrait' : ''}${g.poster ? ' has-poster' : ''}" style="--fw: ${fw}; --fh: ${fh}" data-embed="${embedUrl(g)}" data-title="${esc(p.frame_title.replace('{game}', c.title))}">
+      ${g.poster ? `<img class="stage-cover stage-poster" src="${up}${g.poster}" alt="" width="${fw}" height="${fh}" fetchpriority="high">` : `<img class="stage-cover" src="${up}${g.cover}" alt="" width="630" height="500">`}${g.clip && !g.poster ? `
       <video class="stage-cover stage-clip" data-src="${up}${g.clip}" muted loop playsinline preload="none" aria-hidden="true" disablepictureinpicture></video>` : ''}
       <button type="button" class="stage-start">
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
