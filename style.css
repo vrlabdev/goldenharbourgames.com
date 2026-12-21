@@ -1154,3 +1154,10 @@ footer { font-size: 14.5px; }
 h1, h2 { overflow-wrap: break-word; hyphens: auto; }
 .press-facts dd { overflow-wrap: anywhere; }
 @media (max-width: 640px) { .game-head h1, .section h1 { font-size: clamp(26px, 7.6vw, 34px); } }
+
+/* closed beta sign-up on a game page: the home beta block's look, with tick boxes for the platforms */
+.game-page .signup { margin: 34px 0 0; }
+.signup .signup-hint { margin: 10px 0 0; max-width: 46em; font-size: 14.5px; color: var(--muted); }
+.signup .signup-where { margin-top: 18px; }
+.voice .beta-status.bad { color: #f2a08f; }
+.signup-form button[disabled] { opacity: 0.6; cursor: progress; }

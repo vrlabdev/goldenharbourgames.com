@@ -11,6 +11,16 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://goldenharbourgames.com/ru/"/>
   </url>
   <url>
+    <loc>https://goldenharbourgames.com/play/likhaya-rossiya/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goldenharbourgames.com/play/likhaya-rossiya/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://goldenharbourgames.com/ru/play/likhaya-rossiya/"/>
+  </url>
+  <url>
+    <loc>https://goldenharbourgames.com/ru/play/likhaya-rossiya/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goldenharbourgames.com/play/likhaya-rossiya/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://goldenharbourgames.com/ru/play/likhaya-rossiya/"/>
+  </url>
+  <url>
     <loc>https://goldenharbourgames.com/play/bonsai-planet/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://goldenharbourgames.com/play/bonsai-planet/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://goldenharbourgames.com/ru/play/bonsai-planet/"/>

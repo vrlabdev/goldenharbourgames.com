@@ -1,5 +1,23 @@
 [
   {
+    "id": "likhaya-rossiya",
+    "cover": "img/likhaya-rossiya.jpg",
+    "platforms": [
+      "windows",
+      "android"
+    ],
+    "languages": [
+      "RU"
+    ],
+    "closed": true,
+    "soon": true,
+    "signup": true,
+    "frame": [
+      1280,
+      720
+    ]
+  },
+  {
     "id": "bonsai-planet",
     "itch": "https://goldenharbourgames.itch.io/bonsai-planet",
     "cover": "img/bonsai-planet.jpg",

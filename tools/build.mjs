@@ -168,7 +168,7 @@ function voiceBlock(t, text, { up, g = null, title = t.voice.title, cls = '' } =
   return `<aside class="voice${cls ? ' ' + cls : ''}">
       <h2>${esc(title)}</h2>
 ${paras.map((x) => `      <p>${esc(x)}</p>`).join('\n')}
-      <p class="voice-links"><a class="button" href="mailto:${EMAIL}">${esc(v.email)}</a>${DISCORD ? ` <a class="button ghost" href="${DISCORD}">${esc(v.discord)} <span aria-hidden="true">↗</span></a>` : ''}${g ? ` <a class="button ghost" href="${g.itch}#comments">${esc(v.itch)} <span aria-hidden="true">↗</span></a>` : ''}${up !== undefined && !g ? ` <a class="button ghost" href="${up}${t.path}${LOGP}">${esc(v.log)} <span aria-hidden="true">→</span></a>` : ''}${up !== undefined && !/voice-home/.test(cls) ? ` <a class="button ghost" href="${up}${t.path}#beta">${esc(t.beta.voice)} <span aria-hidden="true">→</span></a>` : ''}</p>
+      <p class="voice-links"><a class="button" href="mailto:${EMAIL}">${esc(v.email)}</a>${DISCORD ? ` <a class="button ghost" href="${DISCORD}">${esc(v.discord)} <span aria-hidden="true">↗</span></a>` : ''}${g && g.itch ? ` <a class="button ghost" href="${g.itch}#comments">${esc(v.itch)} <span aria-hidden="true">↗</span></a>` : ''}${up !== undefined && !g ? ` <a class="button ghost" href="${up}${t.path}${LOGP}">${esc(v.log)} <span aria-hidden="true">→</span></a>` : ''}${up !== undefined && !/voice-home/.test(cls) ? ` <a class="button ghost" href="${g && g.signup ? '#signup' : `${up}${t.path}#beta`}">${esc(g && g.signup ? t.signup.cta : t.beta.voice)} <span aria-hidden="true">${g && g.signup ? '↑' : '→'}</span></a>` : ''}</p>
     </aside>`;
 }
 // Early beta testers: the reader types the address they want added and the button writes the email
@@ -220,6 +220,61 @@ ${b.text.map((x) => `      <p>${esc(x)}</p>`).join('\n')}
       </script>
     </aside>`;
 }
+// Closed beta sign-up on a game page ("signup": true in games.json): the reader's email and where
+// they want to play (any of Apple, Android, PC). It posts to the studio's own Google Form, so the
+// answers land in the studio's Google account (form + linked sheet, an email per sign-up). The
+// form's ids are fixed below; the checkbox values must stay the form's option texts exactly.
+// Without scripts the form stays hidden and the plain address below it does the job.
+const SIGNUP_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdmAEXXMCeG0v6ncKQ-XVGFv-JTy6repTFcArjwhk1Le8KRAg/formResponse';
+const SIGNUP_ENTRY = { email: 'entry.154981888', platform: 'entry.1999023985', game: 'entry.321996832', lang: 'entry.824617806' };
+const SIGNUP_PLATFORMS = [['Apple', 'apple'], ['Android', 'android'], ['PC', 'pc']];
+function signupBlock(t, g, up) {
+  const s = t.signup;
+  const c = t.games[g.id];
+  return `<aside class="voice beta signup" id="signup">
+      <h2>${esc(s.title)}</h2>
+${s.text.map((x) => `      <p>${esc(x)}</p>`).join('\n')}
+      <form class="beta-form signup-form" action="${SIGNUP_FORM}" method="post" novalidate data-game="${esc(c.title)}" data-lang="${t.lang}" data-sending="${esc(s.sending)}" data-done="${esc(s.done)}" data-failed="${esc(s.failed)}" data-pick="${esc(s.pick)}" data-mail="${esc(s.bad_email)}">
+        <label for="signup-email">${esc(s.label)}</label>
+        <div class="beta-row">
+          <input type="email" id="signup-email" name="email" required autocomplete="email" inputmode="email" placeholder="${esc(s.placeholder)}">
+          <button class="button" type="submit">${esc(s.button)}</button>
+        </div>
+        <p class="signup-hint">${esc(s.hint)}</p>
+        <fieldset class="beta-phone signup-where">
+          <legend>${esc(s.where)}</legend>
+${SIGNUP_PLATFORMS.map(([value, key]) => `          <label><input type="checkbox" name="platform" value="${value}"> <span>${esc(s[key])}</span></label>`).join('\n')}
+        </fieldset>
+        <p class="beta-status" role="status" aria-live="polite" hidden></p>
+      </form>
+      <p class="beta-note">${esc(s.note)} <a href="${up}${t.path}${PRIVACY}">${esc(s.privacy)}</a>. ${esc(s.mail)} <a href="mailto:${EMAIL}?subject=${encodeURIComponent(s.subject.replace('{game}', c.title))}">${EMAIL}</a></p>
+    </aside>`;
+}
+// Sends the sign-up as a plain form post. Google's answer is opaque to the page (no-cors), so a
+// resolved fetch counts as sent; only a network failure shows the error with the mail address.
+const signupScript = `<script>
+(function () {
+  var f = document.querySelector('.signup-form'); if (!f) return;
+  var d = f.dataset, st = f.querySelector('.beta-status'), btn = f.querySelector('button[type=submit]');
+  var mail = f.elements.email, boxes = [].slice.call(f.querySelectorAll('input[name=platform]'));
+  function say(x, bad) { st.textContent = x; st.hidden = false; st.classList.toggle('bad', !!bad); }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!mail.checkValidity() || !mail.value.trim()) { say(d.mail, true); mail.focus(); return; }
+    var picked = boxes.filter(function (b) { return b.checked; }).map(function (b) { return b.value; });
+    if (!picked.length) { say(d.pick, true); boxes[0].focus(); return; }
+    var body = new URLSearchParams();
+    body.append('${SIGNUP_ENTRY.email}', mail.value.trim());
+    picked.forEach(function (p) { body.append('${SIGNUP_ENTRY.platform}', p); });
+    body.append('${SIGNUP_ENTRY.game}', d.game);
+    body.append('${SIGNUP_ENTRY.lang}', d.lang);
+    btn.disabled = true; say(d.sending);
+    fetch(f.action, { method: 'POST', mode: 'no-cors', body: body }).then(function () {
+      f.reset(); say(d.done);
+    }, function () { say(d.failed, true); }).then(function () { btn.disabled = false; });
+  });
+})();
+</script>`;
 // itch's own page for one upload: the newest build pushed to that channel, made to sit in a frame.
 const goLabel = (t, g) => (g.embed ? t.play_here : t.about_game);
 const embedUrl = (g) => `https://itch.io/embed-upload/${g.embed}?color=0b1626`;
@@ -726,7 +781,7 @@ function page(t) {
               ` : ''}${g.app_store ? `<a class="itch-link" href="${g.app_store}">${esc(t.app_store)} <span aria-hidden="true">↗</span></a>
               ` : ''}${g.epic ? `<a class="itch-link" href="${g.epic}">${esc(t.epic)} <span aria-hidden="true">↗</span></a>
               ` : ''}${g.rustore && t.rustore ? `<a class="itch-link" href="${g.rustore}">${esc(t.rustore)} <span aria-hidden="true">↗</span></a>
-              ` : ''}<a class="itch-link" href="${g.itch}">${esc(t.on_itch)} <span aria-hidden="true">↗</span></a>${trailerOf(g, t) ? `
+              ` : ''}${g.itch ? `<a class="itch-link" href="${g.itch}">${esc(t.on_itch)} <span aria-hidden="true">↗</span></a>` : g.signup ? `<a class="itch-link" href="${playPath(g)}#signup">${esc(t.signup.cta)} <span aria-hidden="true">→</span></a>` : ''}${trailerOf(g, t) ? `
               <a class="itch-link" href="${trailerOf(g, t)}" data-video="${ytId(trailerOf(g, t))}">${esc(t.trailer)} <span aria-hidden="true">▶</span></a>` : ''}
             </p>
           </div>
@@ -1177,7 +1232,7 @@ function playPage(t, g) {
 
 ${g.closed || g.download ? `    <div data-game="${g.id}" class="closed-stage" style="--fw: ${fw}; --fh: ${fh}">
       <img class="closed-cover" src="${up}${g.cover}" alt="" width="630" height="500">
-      ${g.download ? `<p class="closed-note"><strong>${esc(p.download_title)}</strong> ${esc(p.download_note)} <a class="button" href="${g.itch}">${esc(p.download_button)}</a></p>` : `<p class="closed-note"><strong>${esc(p.closed_title)}</strong> ${esc(p.closed_note)} <a class="button" href="mailto:contact@goldenharbourgames.com?subject=${encodeURIComponent(p.closed_subject.replace('{game}', c.title))}">${esc(p.closed_button)}</a></p>`}
+      ${g.download ? `<p class="closed-note"><strong>${esc(p.download_title)}</strong> ${esc(p.download_note)} <a class="button" href="${g.itch}">${esc(p.download_button)}</a></p>` : `<p class="closed-note"><strong>${esc(p.closed_title)}</strong> ${esc(p.closed_note)} ${g.signup ? `<a class="button" href="#signup">${esc(t.signup.cta)}</a>` : `<a class="button" href="mailto:contact@goldenharbourgames.com?subject=${encodeURIComponent(p.closed_subject.replace('{game}', c.title))}">${esc(p.closed_button)}</a>`}</p>`}
     </div>
 ` : `    <div data-game="${g.id}" class="stage${portrait ? ' portrait' : ''}" style="--fw: ${fw}; --fh: ${fh}" data-embed="${embedUrl(g)}" data-title="${esc(p.frame_title.replace('{game}', c.title))}">
       <img class="stage-cover" src="${up}${g.cover}" alt="" width="630" height="500">${g.clip ? `
@@ -1201,7 +1256,7 @@ ${g.closed || g.download ? `    <div data-game="${g.id}" class="closed-stage" st
         ` : ''}${g.app_store ? `<a class="itch-link" href="${g.app_store}">${esc(p.app_store)} <span aria-hidden="true">↗</span></a>
         ` : ''}${g.epic ? `<a class="itch-link" href="${g.epic}">${esc(t.epic)} <span aria-hidden="true">↗</span></a>
         ` : ''}${g.rustore && p.rustore ? `<a class="itch-link" href="${g.rustore}">${esc(p.rustore)} <span aria-hidden="true">↗</span></a>
-        ` : ''}<a class="itch-link" href="${g.itch}">${esc(p.itch)} <span aria-hidden="true">↗</span></a>${trailerOf(g, t) ? `
+        ` : ''}${g.itch ? `<a class="itch-link" href="${g.itch}">${esc(p.itch)} <span aria-hidden="true">↗</span></a>` : ''}${trailerOf(g, t) ? `
         <a class="itch-link" href="${trailerOf(g, t)}" data-video="${ytId(trailerOf(g, t))}">${esc(t.trailer)} <span aria-hidden="true">▶</span></a>` : ''}${g.shorts ? `
         <a class="itch-link" href="${g.shorts}">${esc(t.shorts)} <span aria-hidden="true">↗</span></a>` : ''}
         <button type="button" class="share-btn" data-text="${esc(t.share.text.replace('{game}', c.title))}" data-copied="${esc(t.share.copied)}">
@@ -1219,7 +1274,8 @@ ${(c.intro || []).map((p) => `      <p class="text more">${esc(p)}</p>`).join('\
         <div><dt>${esc(t.languages_label)}</dt><dd>${g.languages.join(', ')}</dd></div>
       </dl>
     </div>
-${g.trailer_poster && trailerOf(g, t) ? `
+${g.signup ? `    ${signupBlock(t, g, up)}
+` : ''}${g.trailer_poster && trailerOf(g, t) ? `
     <figure class="post-figure post-video game-trailer">
       <a href="${trailerOf(g, t)}" data-video="${ytId(trailerOf(g, t))}"><img src="${up}${g['trailer_poster_' + t.lang] || g.trailer_poster}" alt="${esc(t.trailer)}: ${esc(c.title)}" width="1280" height="720" fetchpriority="high"><span class="post-play" aria-hidden="true">▶</span></a>
     </figure>
@@ -1323,7 +1379,7 @@ ${others.map((o) => `      <a class="more-card" href="${up}${t.path}${playPath(o
     }, function () { window.prompt('', location.href); });
   });
 })();
-</script>`,
+</script>` + (g.signup ? '\n' + signupScript : ''),
   });
 }
 
@@ -1895,7 +1951,7 @@ ${CF_BEACON}</head>
   <a class="brand" href="/"><img src="/img/mark.svg" alt="" width="40" height="40"><span class="wordmark"><b>Golden Harbour</b><small>Games</small></span></a>
   <div class="lost-langs"><div>
     <p id="go-note">Taking you to the game…</p>
-${(def ? games.filter((g) => g.id === def.g) : games).map((g) => `    <p><a class="button" href="${def ? '/' + playPath(g) : g.itch}">${esc(en.games[g.id].title)}</a></p>`).join('\n')}
+${(def ? games.filter((g) => g.id === def.g) : games).map((g) => `    <p><a class="button" href="${def || !g.itch ? '/' + playPath(g) : g.itch}">${esc(en.games[g.id].title)}</a></p>`).join('\n')}
   </div></div>
 </main>
 <script>
@@ -1915,7 +1971,7 @@ ${(def ? games.filter((g) => g.id === def.g) : games).map((g) => `    <p><a clas
       to = 'auto-play';
     } else if (ios && m.appstore) { dest = m.appstore; to = 'auto-appstore'; }
     else { dest = m.page; to = 'auto-page'; }
-  } else dest = m && (m[to] || m.itch);
+  } else dest = m && (m[to] || m.itch || m.page);
   if (!dest) { document.getElementById('go-note').textContent = 'Pick a game:'; return; }
   ghgEvent('link_open', { game: g, to: to, src: src || '(none)' });
   setTimeout(function () { location.replace(dest); }, 180);
